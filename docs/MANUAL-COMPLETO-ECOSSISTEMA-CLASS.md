@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.0.0  
+**Versão do manual:** 1.1.0  
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -26,14 +26,14 @@ Camadas complementares:
 |---|---:|---|---|
 | ClassAuthor | `1.22.0` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.1` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
-| ClassAcervo | `1.6.1` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.8.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
-| ClassNotlibro | `0.3.7` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/caderno-aula-lti-homologacao#readme) |
+| ClassAcervo | `1.7.0` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassPuente | `0.9.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
+| ClassNotlibro | `0.4.0` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.12.0` | Licenças, identidades e acessos | [Abrir](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.9.1` | Portal do ecossistema | Esta página e a própria interface |
+| ClassAtrium | `0.10.0` | Portal do ecossistema | Esta página e a própria interface |
 
 ## 3. Percurso de produção
 
@@ -65,3 +65,18 @@ O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Int
 ## 7. Manutenção deste manual
 
 O manual central registra o percurso e os endereços oficiais. Instruções operacionais detalhadas permanecem nos repositórios das ferramentas. Ao alterar versão, endereço ou função de uma aplicação, deve-se atualizar também esta tabela e o catálogo do ClassAtrium.
+
+## 8. Acesso, links diretos e licenciamento
+
+O ClassAtrium é o portal de entrada, mas não constitui sozinho uma barreira de segurança. Um endereço público pode ser salvo, compartilhado ou digitado diretamente. Por isso, a proteção definitiva deve existir também dentro de cada aplicação.
+
+O fluxo adotado é:
+
+1. o usuário entra no **ClassAtrium**;
+2. o **ClassClavis** confirma identidade, instituição, papel, licença e prazo;
+3. o ClassClavis emite uma concessão curta, assinada e destinada à ferramenta escolhida;
+4. a ferramenta valida assinatura, público, aplicação, permissões e expiração antes de liberar a interface;
+5. sem concessão válida, o acesso direto apresenta uma tela de entrada e retorna ao ClassAtrium;
+6. decisões permitidas e negadas são registradas para auditoria, sem armazenar senhas ou textos privados.
+
+Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. A exigência da concessão será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.

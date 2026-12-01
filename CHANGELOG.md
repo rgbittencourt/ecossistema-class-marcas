@@ -2,6 +2,17 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.3.0] — 2026-12-01
+
+### Adicionado
+
+- fluxo oficial de acesso ClassAtrium → ClassClavis → aplicação;
+- política de transição para proteção dos links diretos sem interromper a homologação.
+
+### Alterado
+
+- versões de ClassAcervo, ClassPuente, ClassNotlibro e ClassAtrium sincronizadas no Manual Completo.
+
 ## [1.2.1] — 2026-12-01
 
 ### Corrigido
