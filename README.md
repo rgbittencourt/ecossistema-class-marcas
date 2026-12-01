@@ -1,0 +1,55 @@
+# Marcas do Ecossistema Class
+
+Ícones, logotipos, pranchas e pacotes de implementação de todas as ferramentas do **Ecossistema Digital de Aprendizagem Class**, desenvolvido no INOVALAB (IFSC Campus Florianópolis-Continente).
+
+![As dez marcas do Ecossistema Class](ecossistema/ecossistema-familia.png)
+
+Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado creme, com uma única área acesa em coral. Cada ferramenta conta sua função dentro do arco.
+
+| Ferramenta | Função | Situação |
+|---|---|---|
+| ClassAtrium | Portal de entrada | Em implantação |
+| ClassClavis | Licenças, autorizações e acesso seguro | Em implantação |
+| ClassAuthor | Geração de aulas | Em uso |
+| ClassAtelier | Editor de aulas | Em uso |
+| ClassAcervo | Repositório e publicação | Em uso |
+| ClassNotlibro | Cadernos de anotações dos alunos | Em implantação |
+| ClassElenchos | Avaliações e rubricas | Projeto definido |
+| ClassGradus | Controle de notas | Projeto definido |
+| ClassSaga | Relatórios | Em implantação |
+| ClassPuente | Integrações, Moodle e LTI | Em implantação |
+
+## O que há aqui
+
+| Pasta | Conteúdo |
+|---|---|
+| [`ecossistema/`](ecossistema/) | Para cada uma das dez ferramentas, ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal. Também a assinatura "Ecossistema Class", a prancha da família e o catálogo [`ecossistema.json`](ecossistema/ecossistema.json), com nome, função, idioma, significado, situação e arquivos de cada ferramenta |
+| [`ferramentas/classclavis/`](ferramentas/classclavis/) | Pacote completo de implementação do ClassClavis: favicon, ícones de app e PWA, manifesto, logos em todas as versões, tokens e manual (`LEIA-ME.md`) |
+| [`ferramentas/classatrium/`](ferramentas/classatrium/) | Pacote completo de implementação do ClassAtrium, no mesmo formato |
+| [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis e do ClassAtrium (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
+| [`fonte/`](fonte/) | Os geradores que produzem todos os arquivos acima |
+
+Os pacotes `.zip` de implementação, prontos para enviar a quem vai aplicar a marca, estão na página de [Releases](../../releases).
+
+## Cores e tipografia
+
+| Cor | Valor | Papel |
+|---|---|---|
+| Azul-marinho | `#14213D` | O arco, a estrutura, "Class" |
+| Coral | `#E76F51` | A única área acesa |
+| Coral texto | `#BF4C34` | O nome da ferramenta, sobre fundo claro |
+| Amarelo | `#F4B942` | Objetos e luz (caneta, marca-texto, chave, janela iluminada) |
+| Creme | `#FFF8ED` | Quadrado do ícone e traços dentro do arco |
+| Papel | `#FBF6EC` | Fundo das páginas |
+
+O prefixo **Class** usa DM Sans ExtraBold (800, −0,04 em). O nome da ferramenta usa **Newsreader Italic** (400). Rótulos e subtítulos usam DM Mono em caixa-alta. As três fontes são do Google Fonts, com licença OFL. Em todos os SVGs de logotipo, o texto já está convertido em contornos.
+
+## Como regenerar
+
+Os scripts de `fonte/` rodam no Windows com Git Bash e PowerShell, e precisam do Microsoft Edge para gerar os PNGs. A conversão de texto em contornos usa Python com `fonttools` e `uharfbuzz` e os arquivos das fontes DM Sans, Newsreader Italic e DM Mono.
+
+- `fonte/classclavis/` e `fonte/classatrium/`: `simbolo.sh` desenha o símbolo, `gerar.sh` produz os SVGs e `entrega.sh` monta o pacote. `contornos.py` converte texto em contornos e `ico.ps1` monta o `favicon.ico`.
+- `fonte/classatrium/ecossistema.py`: gera as marcas das dez ferramentas e o catálogo.
+- `fonte/pranchas.py`: renderiza as pranchas de `pranchas/fonte/` como PNG.
+
+Os scripts foram escritos para a estrutura de pastas em que foram criados. Para rodá-los a partir deste repositório, pode ser preciso ajustar os caminhos.
