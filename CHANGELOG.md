@@ -2,6 +2,12 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.2.1] — 2026-12-01
+
+### Corrigido
+
+- versões do ClassClavis e do ClassAtrium sincronizadas no Manual Completo após suas novas publicações.
+
 ## [1.2.0] — 2026-12-01
 
 ### Adicionado
