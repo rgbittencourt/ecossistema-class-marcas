@@ -4,8 +4,8 @@ Use esta lista antes de publicar ou atualizar qualquer aplicação do Ecossistem
 
 ## Marca e cabeçalho
 
-- [ ] Usa o logotipo horizontal oficial em SVG.
-- [ ] O logotipo está legível e mantém sua proporção.
+- [ ] Usa a assinatura compacta do ClassAuthor: ícone 38px, `Class` 800, sufixo editorial leve e subtítulo 9px.
+- [ ] A assinatura está legível, mantém pesos e proporções e não usa o logotipo horizontal ampliado.
 - [ ] O cabeçalho é branco, compacto e possui filete inferior dourado.
 - [ ] Ações específicas seguem o padrão de botões.
 - [ ] Marca, ações, usuário e estado não se sobrepõem em nenhuma largura testada.
@@ -37,6 +37,16 @@ Use esta lista antes de publicar ou atualizar qualquer aplicação do Ecossistem
 - [ ] Contraste atende WCAG AA.
 - [ ] Zoom de 200% não elimina conteúdo ou funções.
 - [ ] Movimentos respeitam `prefers-reduced-motion`.
+
+## Tipografia, cartões e superfícies
+
+- [ ] O canvas usa o cinza-claro `#F4F5F6` do ClassAuthor.
+- [ ] Painéis são brancos; campos usam `#FBFCFD`.
+- [ ] Textos funcionais usam Inter/Segoe UI; títulos editoriais usam Georgia.
+- [ ] Tamanhos, pesos e entrelinhas seguem a escala definida no manual.
+- [ ] Cartões exibem ícone, nome e subtítulo em HTML legível.
+- [ ] Todas as ferramentas possuem subtítulo funcional, inclusive o ClassClavis.
+- [ ] Não há negrito excessivo, sombras decorativas ou raios exagerados em áreas de trabalho.
 
 ## Publicação
 

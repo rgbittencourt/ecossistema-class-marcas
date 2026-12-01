@@ -1,8 +1,9 @@
 # Padrão de interface do Ecossistema Class
 
-**Versão da norma:** 1.0.0  
-**Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC  
-**Referências visuais:** cabeçalho do ClassAuthor e rodapé do ClassSaga
+**Versão da norma:** 1.1.0<br>
+**Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC<br>
+**Referência integral de interface:** ClassAuthor<br>
+**Referência do rodapé institucional:** componente compartilhado entre ClassAuthor e ClassSaga
 
 ## 1. Finalidade
 
@@ -28,6 +29,8 @@ O padrão busca quatro resultados:
 
 ## 3. Identidade visual
 
+O **ClassAuthor é a referência integral de interface** para as aplicações do ecossistema. Isso inclui fundo, superfícies, tipografia, escala, peso, densidade, campos, botões, cabeçalho e hierarquia textual. As demais ferramentas podem organizar conteúdos diferentes, mas devem parecer integrantes do mesmo sistema.
+
 ### 3.1 Cores fundamentais
 
 | Token | Valor | Uso principal |
@@ -40,19 +43,47 @@ O padrão busca quatro resultados:
 | `--class-dourado` | `#D3B56E` | filetes do cabeçalho e rodapé |
 | `--class-creme` | `#FFF8ED` | fundo do ícone e superfícies claras especiais |
 | `--class-papel` | `#FBF6EC` | fundo geral das páginas |
+| `--class-canvas` | `#F4F5F6` | fundo de trabalho padrão, como no ClassAuthor |
+| `--class-superficie` | `#FFFFFF` | painéis, cartões, cabeçalho e modais |
+| `--class-campo` | `#FBFCFD` | campos de formulário e áreas secundárias |
 | `--class-borda` | `#E5DCCB` | bordas e divisórias |
+| `--class-borda-ui` | `#DFE4EA` | bordas funcionais da interface |
 | `--class-texto-2` | `#4A5263` | texto secundário |
+| `--class-texto-ui` | `#27384C` | texto funcional de alta legibilidade |
+| `--class-texto-suave` | `#7E8998` | explicações, metadados e ajuda |
 | `--class-sucesso` | `#27866D` | estado disponível ou conectado |
+
+O canvas de aplicações de trabalho deve usar `--class-canvas`. O creme permanece reservado à identidade da marca, ícones, materiais editoriais e destaques intencionais. Painéis de conteúdo usam branco e campos usam `--class-campo`.
 
 Não se deve criar uma nova tonalidade “parecida” quando um token já resolve a função. Variações necessárias devem ser registradas como novos tokens, com finalidade explícita.
 
-### 3.2 Tipografia
+### 3.2 Tipografia da marca
 
 - **DM Sans:** interface, botões, textos funcionais e a palavra `Class`.
 - **Newsreader:** títulos editoriais e o sufixo da ferramenta em itálico, como *Saga*, *Atrium* ou *Author*.
 - **DM Mono:** rótulos curtos, subtítulos da marca, metadados e identificadores.
 
 No logotipo tipográfico, `Class` usa DM Sans ExtraBold; o nome da aplicação usa Newsreader Italic e coral. Não se deve reproduzir o nome completo com uma única fonte ou um único peso.
+
+### 3.3 Tipografia da interface
+
+Para reproduzir a interface do ClassAuthor:
+
+- **Inter**, com fallback para Segoe UI e Arial: textos funcionais, botões, menus, formulários e tabelas;
+- **Georgia**, com fallback para Times New Roman: títulos editoriais, números de destaque e sufixos da assinatura compacta;
+- **DM Mono**, com fallback monoespaçado: rótulos, etapas, metadados técnicos e identificadores.
+
+| Elemento | Família | Tamanho de referência | Peso | Entrelinha |
+|---|---|---:|---:|---:|
+| texto-base | Inter | `12px` a `14px` | 400 | 1,45–1,70 |
+| rótulo de campo | Inter | `11px` | 600 | 1,35 |
+| ajuda/metadado | Inter | `9px` a `10px` | 400–500 | 1,50–1,65 |
+| botão | Inter | `10px` a `12px` | 600–700 | 1 |
+| título de painel | Inter | `13px` a `16px` | 600 | 1,20 |
+| título editorial | Georgia | `29px` a `42px` | 400 | 1,05–1,12 |
+| eyebrow/rótulo editorial | DM Mono | `9px` a `10px` | 500–600 | 1,20 |
+
+Títulos não devem ser artificialmente pesados. O contraste hierárquico do ClassAuthor vem da combinação de família, tamanho, espaço e cor — não do uso indiscriminado de negrito.
 
 ## 4. Cabeçalho compartilhado
 
@@ -61,22 +92,27 @@ O cabeçalho de referência é o do **ClassAuthor**.
 ### 4.1 Estrutura obrigatória
 
 1. superfície branca;
-2. marca horizontal oficial da aplicação, à esquerda;
+2. assinatura compacta da aplicação, à esquerda;
 3. ações específicas da aplicação, à direita;
 4. estado da sessão ou do serviço no extremo direito, quando aplicável;
 5. filete inferior dourado de `1px`;
-6. altura compacta e consistente, entre `68px` e `76px` em desktop.
+6. altura compacta e consistente de `68px` em desktop, admitindo até `72px` quando necessário.
 
 O cabeçalho PODE ser fixo ou aderente ao topo. Se for fixo, o conteúdo deve receber compensação de altura e nunca ficar encoberto.
 
-### 4.2 Marca no cabeçalho
+### 4.2 Assinatura compacta no cabeçalho
 
-- usar o arquivo `ecossistema/<aplicacao>/<aplicacao>-logo-horizontal.svg`;
-- altura visual recomendada entre `42px` e `54px`;
-- preservar proporção com `width: auto` e `object-fit: contain`;
-- oferecer texto alternativo com o nome e a função da aplicação;
-- nunca usar versão negativa sobre fundo branco;
-- nunca ampliar um PNG pequeno quando existir SVG.
+A composição de referência é exatamente a usada no ClassAuthor:
+
+1. ícone oficial quadrado de `38 × 38px`;
+2. espaço de `10px`;
+3. `Class` em Inter ExtraBold 800, `22px`, espaçamento `−0,045em`;
+4. sufixo da aplicação em Georgia Italic 400, `22px`, coral;
+5. subtítulo abaixo, em Inter, `9px`, cor suave.
+
+O conjunto deve ter altura visual aproximada de `42px`. A espessura de `Class` e a leveza do sufixo devem permanecer iguais em todas as aplicações. Não se deve ampliar o logotipo horizontal completo para simular um cabeçalho.
+
+O logotipo horizontal oficial continua obrigatório em comunicação, capas, documentação e cartões de catálogo. A assinatura compacta é a apresentação específica da interface da aplicação.
 
 ### 4.3 Ações
 
@@ -174,14 +210,32 @@ Não usar o símbolo transparente isolado como favicon. O quadrado creme arredon
 
 Quando uma tela lista ferramentas do ecossistema:
 
-- cada cartão deve exibir a marca oficial da aplicação;
+- cada cartão deve exibir o ícone oficial e uma assinatura HTML legível, com os mesmos pesos do cabeçalho;
 - nome, função e estado devem ser visualmente distintos;
 - estados como `Disponível`, `Piloto` ou `Em preparação` devem unir texto e cor;
 - todo cartão interativo precisa de foco visível e alvo de clique claro;
 - a descrição deve ser objetiva e ocupar espaço equivalente entre cartões;
-- não usar iniciais genéricas em lugar dos ícones oficiais.
+- não usar iniciais genéricas em lugar dos ícones oficiais;
+- não reduzir o logotipo horizontal completo até tornar seu subtítulo ilegível;
+- o subtítulo funcional deve ser texto HTML, nunca texto minúsculo preso dentro de uma imagem;
+- todas as aplicações devem apresentar subtítulo, inclusive o ClassClavis.
 
-## 8. Acessibilidade
+## 8. Superfícies e densidade
+
+- fundo geral de aplicações: `#F4F5F6`;
+- cabeçalho, painéis e modais: branco;
+- campos: `#FBFCFD`;
+- painel lateral de navegação: `#F9FAFB`;
+- bordas funcionais: `#DFE4EA`, normalmente `1px`;
+- raios funcionais: `5px` a `8px`; raios maiores ficam reservados a cartões editoriais;
+- sombras: discretas ou ausentes em áreas densas de trabalho;
+- espaçamento interno de painéis: `20px` a `24px` em desktop;
+- campos: altura mínima de `42px`;
+- botões de trabalho: altura mínima de `40px`.
+
+O padrão evita grandes fundos creme, sombras decorativas intensas e excesso de cartões arredondados em aplicações de trabalho. O resultado deve ser claro, técnico, leve e silencioso, como o ClassAuthor.
+
+## 9. Acessibilidade
 
 Toda aplicação deve:
 
@@ -194,7 +248,7 @@ Toda aplicação deve:
 - manter alvos de toque com pelo menos `44 × 44px` em interfaces móveis;
 - permitir zoom sem perda de conteúdo ou controles.
 
-## 9. Versionamento semântico
+## 10. Versionamento semântico
 
 Todas as aplicações e este repositório usam `MAJOR.MINOR.PATCH`:
 
@@ -212,7 +266,7 @@ Em cada publicação, devem ser atualizados juntos:
 
 Recursos sujeitos a cache, como favicon e folhas de estilo, podem receber consulta de versão (`?v=1.0.0`) sempre que necessário.
 
-## 10. Organização dos recursos
+## 11. Organização dos recursos
 
 ```text
 ecossistema/<aplicacao>/
@@ -228,7 +282,7 @@ padroes/interface/
 
 Novos arquivos devem usar nomes minúsculos, sem espaços e com hífens. O código de cada aplicação deve consumir a cópia publicada ou incorporar uma versão identificada desses recursos, evitando links frágeis para arquivos sem versão.
 
-## 11. Como aplicar
+## 12. Como aplicar
 
 1. localizar a marca oficial da aplicação em `ecossistema/`;
 2. importar `tokens.css` e `class-shell.css`, ou portar os mesmos tokens para o framework usado;
@@ -239,6 +293,6 @@ Novos arquivos devem usar nomes minúsculos, sem espaços e com hífens. O códi
 7. executar o [checklist de conformidade](CHECKLIST-DE-CONFORMIDADE.md);
 8. atualizar versão, histórico e etiqueta Git.
 
-## 12. Governança
+## 13. Governança
 
 Alterações neste padrão devem ser deliberadas, registradas no `CHANGELOG.md` e publicadas com nova versão semântica. Aplicações não devem criar unilateralmente outro cabeçalho, rodapé ou tratamento de marca sem que a necessidade seja documentada e incorporada ao padrão central.
