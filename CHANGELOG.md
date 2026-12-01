@@ -2,6 +2,13 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.3.1] — 2026-12-01
+
+### Corrigido
+
+- endereço do ClassClavis alterado do endpoint técnico de saúde para a interface web publicada;
+- versões do ClassClavis (`0.13.0`) e do ClassAtrium (`0.10.1`) sincronizadas no Manual Completo.
+
 ## [1.3.0] — 2026-12-01
 
 ### Adicionado

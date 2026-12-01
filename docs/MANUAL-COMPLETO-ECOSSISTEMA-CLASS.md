@@ -30,10 +30,10 @@ Camadas complementares:
 | ClassPuente | `0.9.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
 | ClassNotlibro | `0.4.0` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.12.0` | Licenças, identidades e acessos | [Abrir](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
+| ClassClavis | `0.13.0` | Licenças, identidades e acessos | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Administração](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.10.0` | Portal do ecossistema | Esta página e a própria interface |
+| ClassAtrium | `0.10.1` | Portal do ecossistema | Esta página e a própria interface |
 
 ## 3. Percurso de produção
 
