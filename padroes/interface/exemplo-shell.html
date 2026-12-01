@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClassSaga · Exemplo do padrão Class</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700;800&family=Newsreader:ital@1&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../ecossistema/classsaga/classsaga-icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="class-shell.css">
+  <style>
+    main { width: min(calc(100% - 32px), var(--class-largura)); min-height: 70vh; margin: 56px auto; }
+    .demo { padding: 40px; border: 1px solid var(--class-borda); border-radius: 18px; background: #fff; box-shadow: var(--class-sombra); }
+    h1 { max-width: 760px; margin: 0 0 14px; font: 400 clamp(2.5rem, 6vw, 5rem)/.95 var(--class-fonte-serif); }
+    p { max-width: 700px; color: var(--class-texto-2); font-size: 1.05rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <header class="class-header">
+    <div class="class-header__inner">
+      <a class="class-header__brand" href="#conteudo" aria-label="ClassSaga — Relatórios e trajetórias">
+        <img src="../../ecossistema/classsaga/classsaga-logo-horizontal.svg" alt="ClassSaga — Relatórios e trajetórias">
+      </a>
+      <nav class="class-header__actions" aria-label="Ações da aplicação">
+        <a class="class-button" href="#manual">Manual ↗</a>
+        <a class="class-button class-button--primary" href="#acervo">
+          <img src="../../ecossistema/classacervo/classacervo-icone.svg" alt="">
+          Abrir ClassAcervo ↗
+        </a>
+        <span class="class-status">Dados demonstrativos</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="demo">
+      <h1>Padrão compartilhado do Ecossistema Class.</h1>
+      <p>Este arquivo demonstra a composição de referência. Troque a marca, as ações, o estado, o nome da aplicação e a versão; preserve a estrutura, os créditos e os tokens.</p>
+    </section>
+  </main>
+
+  <footer class="class-footer">
+    <div class="class-footer__inner">
+      <span class="class-footer__item"><strong>Instituto Federal de Santa Catarina</strong> · Câmpus Florianópolis-Continente</span>
+      <span class="class-footer__separator" aria-hidden="true"></span>
+      <span class="class-footer__item"><span class="class-footer__label">Desenvolvido pelo</span> <strong>Prof. Rogério Bittencourt</strong></span>
+      <span class="class-footer__item"><strong>INOVALAB</strong></span>
+      <span class="class-footer__separator" aria-hidden="true"></span>
+      <span class="class-footer__item">O Class<span class="class-name">Saga</span> integra o Ecossistema Digital de Aprendizagem <span class="class-name">Class</span> · v1.0.0</span>
+      <span class="class-footer__separator" aria-hidden="true"></span>
+      <a class="class-footer__item" href="https://github.com/rgbittencourt">GitHub ↗</a>
+    </div>
+  </footer>
+</body>
+</html>

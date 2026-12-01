@@ -31,6 +31,16 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 
 Os pacotes `.zip` de implementação, prontos para enviar a quem vai aplicar a marca, estão na página de [Releases](../../releases).
 
+## Padrão compartilhado de interface
+
+O repositório também é a fonte oficial do padrão de interface usado em todas as aplicações:
+
+- [`docs/PADRAO-DE-INTERFACE.md`](docs/PADRAO-DE-INTERFACE.md): norma completa para cabeçalho, rodapé, favicons, logotipos, cartões, acessibilidade, responsividade e versionamento;
+- [`docs/CHECKLIST-DE-CONFORMIDADE.md`](docs/CHECKLIST-DE-CONFORMIDADE.md): lista de verificação antes de publicar;
+- [`padroes/interface/`](padroes/interface/): tokens CSS, componentes-base e exemplo funcional reutilizável.
+
+O cabeçalho toma o **ClassAuthor** como referência; o rodapé toma o **ClassSaga** como referência. Os créditos ao IFSC, ao INOVALAB e ao Prof. Rogério Bittencourt são obrigatórios. Toda evolução deve seguir Versionamento Semântico.
+
 ## Cores e tipografia
 
 | Cor | Valor | Papel |

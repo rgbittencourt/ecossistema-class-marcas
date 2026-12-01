@@ -1,0 +1,22 @@
+:root {
+  --class-marinho: #14213d;
+  --class-rodape: #15233e;
+  --class-coral: #e76f51;
+  --class-coral-texto: #bf4c34;
+  --class-amarelo: #f4b942;
+  --class-dourado: #d3b56e;
+  --class-creme: #fff8ed;
+  --class-papel: #fbf6ec;
+  --class-branco: #ffffff;
+  --class-borda: #e5dccb;
+  --class-texto-2: #4a5263;
+  --class-sucesso: #27866d;
+  --class-fonte-sans: "DM Sans", Inter, system-ui, sans-serif;
+  --class-fonte-serif: Newsreader, Georgia, serif;
+  --class-fonte-mono: "DM Mono", ui-monospace, monospace;
+  --class-largura: 1180px;
+  --class-cabecalho-altura: 72px;
+  --class-rodape-altura: 48px;
+  --class-raio: 12px;
+  --class-sombra: 0 8px 28px rgb(20 33 61 / 8%);
+}
