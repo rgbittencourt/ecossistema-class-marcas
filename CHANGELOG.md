@@ -2,6 +2,12 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.3.2] — 2026-12-01
+
+### Alterado
+
+- versões e padrão visual sincronizados para ClassAcervo 1.7.1, ClassPuente 0.9.1, ClassNotlibro 0.4.1, ClassClavis 0.13.1 e ClassAtrium 0.10.2.
+
 ## [1.3.1] — 2026-12-01
 
 ### Corrigido
