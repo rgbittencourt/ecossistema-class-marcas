@@ -1,0 +1,67 @@
+# Manual Completo do Ecossistema Class
+
+**Versão do manual:** 1.0.0  
+**Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
+
+Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
+
+## 1. Visão geral
+
+O ecossistema transforma uma intenção pedagógica em aulas publicadas, integradas ao Moodle, anotáveis, avaliáveis e acompanhadas por relatórios:
+
+`ClassAuthor → ClassAtelier → ClassAcervo → ClassPuente → Moodle`
+
+Camadas complementares:
+
+- **ClassNotlibro:** leitura ativa e anotações privadas;
+- **ClassElenchos:** criação de exercícios, quizzes e experiências interativas;
+- **ClassGradus:** atividades avaliativas, notas e integração acadêmica;
+- **ClassSaga:** relatórios e trajetórias de aprendizagem;
+- **ClassClavis:** identidade, licenças, concessões e auditoria;
+- **ClassAtrium:** porta de entrada para as ferramentas autorizadas.
+
+## 2. Ferramentas, versões e manuais
+
+| Ferramenta | Versão | Finalidade | Manual |
+|---|---:|---|---|
+| ClassAuthor | `1.22.0` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
+| ClassAtelier | `1.38.1` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
+| ClassAcervo | `1.6.1` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassPuente | `0.8.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
+| ClassNotlibro | `0.3.7` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/caderno-aula-lti-homologacao#readme) |
+| ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
+| ClassClavis | `0.11.1` | Licenças, identidades e acessos | [Abrir](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
+| ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
+| ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
+| ClassAtrium | `0.9.0` | Portal do ecossistema | Esta página e a própria interface |
+
+## 3. Percurso de produção
+
+1. No **ClassAuthor**, o professor planeja objetivos, percurso, fontes e estrutura da aula.
+2. A aula segue para o **ClassAtelier**, onde recebe acabamento visual e pode ter o ClassNotlibro habilitado.
+3. O **ClassAcervo** organiza o curso, publica os arquivos no GitHub e preserva os projetos editáveis.
+4. O **ClassPuente** prepara a integração com a sala Moodle, inclusive LTI quando necessário.
+5. O estudante acessa a aula. Se habilitado, o **ClassNotlibro** mantém suas anotações privadas.
+6. Interações pedagógicas alimentam o **ClassSaga**, sempre respeitando as regras de privacidade.
+7. Atividades criadas no **ClassElenchos** e administradas pelo **ClassGradus** completam o ciclo avaliativo.
+8. O **ClassClavis** controla quem pode acessar cada ferramenta; o **ClassAtrium** apresenta somente o que foi autorizado.
+
+## 4. Versionamento
+
+Todas as ferramentas usam Versionamento Semântico `MAJOR.MINOR.PATCH`. Pré-lançamentos usam sufixos como `-alpha.1` ou `-beta.1`. Cada publicação deve sincronizar código, rodapé, changelog, catálogo do ClassAtrium e etiqueta Git.
+
+## 5. Interface e identidade
+
+O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Interface](PADRAO-DE-INTERFACE.md) e o [Checklist de Conformidade](CHECKLIST-DE-CONFORMIDADE.md) antes de publicar qualquer alteração.
+
+## 6. Privacidade e dados
+
+- anotações textuais do estudante são privadas;
+- relatórios podem indicar tipo, momento e localização da interação sem expor o texto privado;
+- credenciais e tokens nunca devem aparecer em URLs públicas, repositórios ou relatórios;
+- coleta de eventos deve ser mínima, explicável e vinculada a uma finalidade pedagógica;
+- exclusão, retenção e manutenção devem ser documentadas por aplicação.
+
+## 7. Manutenção deste manual
+
+O manual central registra o percurso e os endereços oficiais. Instruções operacionais detalhadas permanecem nos repositórios das ferramentas. Ao alterar versão, endereço ou função de uma aplicação, deve-se atualizar também esta tabela e o catálogo do ClassAtrium.

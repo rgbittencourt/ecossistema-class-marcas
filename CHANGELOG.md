@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.2.0] — 2026-12-01
+
+### Adicionado
+
+- Manual Completo do Ecossistema Class como ponto central de orientação;
+- inventário de versões semânticas e links para manuais específicos;
+- fluxo integrado entre autoria, edição, publicação, Moodle, anotações, avaliações, relatórios e licenças.
+
 ## [1.1.0] — 2026-12-01
 
 ### Adicionado
