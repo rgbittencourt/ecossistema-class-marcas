@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.6.1
+**Versão do manual:** 1.7.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,7 +30,7 @@ Camadas complementares:
 | ClassPuente | `0.9.1` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
 | ClassNotlibro | `0.4.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.19.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.20.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
 | ClassAtrium | `0.13.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
@@ -91,10 +91,11 @@ O proprietário global pode editar, suspender, reativar ou revogar registros sem
 
 Para liberar ferramentas a uma instituição inteira, não é necessário cadastrar câmpus:
 
-1. cadastre a instituição e seus domínios;
-2. use **Importar lista da instituição** com um arquivo CSV UTF-8;
-3. emita uma licença de escopo **Instituição**;
-4. todos os membros institucionais ativos recebem as ferramentas escolhidas até a validade definida.
+1. cadastre a instituição e informe um ou mais domínios de e-mail reconhecidos;
+2. emita uma licença de escopo **Instituição**;
+3. toda pessoa ativa cuja identidade possua um e-mail pertencente a um desses domínios recebe as ferramentas escolhidas até a validade definida.
+
+Não existe importação de lista no cadastro da instituição. Os domínios podem ser separados por vírgula, ponto e vírgula ou espaço. O domínio é um critério de autorização depois que a identidade e o e-mail da pessoa forem conhecidos pelo ClassClavis; ele não substitui a autenticação nem permite que alguém obtenha acesso apenas digitando um endereço de e-mail.
 
 Se uma autorização antes valia somente para um câmpus e deve passar a valer para toda a instituição, emita uma licença de escopo **Instituição** e revogue a licença anterior de escopo **Câmpus**. Não é necessário excluir o câmpus nem retirar as pessoas de seus vínculos: membros de um câmpus também são membros da instituição.
 
@@ -106,6 +107,8 @@ Para limitar a concessão a uma unidade:
 2. importe a lista no cartão daquele câmpus;
 3. emita uma licença de escopo **Câmpus**;
 4. somente os membros ativos vinculados àquela unidade recebem a autorização.
+
+A importação CSV existe somente no escopo de câmpus, porque é nesse caso que o ClassClavis precisa distinguir quais pessoas daquela instituição pertencem à unidade autorizada.
 
 O CSV usa as colunas `nome,email,papel`. Os papéis preferenciais estão em português:
 

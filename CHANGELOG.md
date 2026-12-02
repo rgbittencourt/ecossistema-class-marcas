@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.7.0] — 2026-12-02
+
+### Atualizado
+
+- ClassClavis sincronizado com a versão 0.20.0;
+- instituições passaram a ser reconhecidas exclusivamente por um ou mais domínios de e-mail;
+- importação CSV reservada ao recorte opcional por câmpus;
+- documentadas a exclusão direta, a proteção do proprietário e a separação entre domínio e autenticação.
+
 ## [1.6.1] — 2026-12-02
 
 ### Atualizado
