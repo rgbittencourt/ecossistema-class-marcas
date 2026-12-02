@@ -1,5 +1,13 @@
 @import url("./tokens.css");
 
+@font-face {
+  font-family: "ClassFooterGeist";
+  src: url("https://rgbittencourt.github.io/classatelier/fonts/Geist-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 * { box-sizing: border-box; }
 html { color: var(--class-marinho); font-family: var(--class-fonte-sans); }
 body { margin: 0; min-height: 100vh; padding-bottom: var(--class-rodape-altura); background: var(--class-canvas); color: var(--class-texto-ui); font-size: 14px; line-height: 1.55; }
@@ -66,39 +74,43 @@ body { margin: 0; min-height: 100vh; padding-bottom: var(--class-rodape-altura);
   right: 0;
   bottom: 0;
   left: 0;
+  height: var(--class-rodape-altura);
   min-height: var(--class-rodape-altura);
-  border-top: 1px solid var(--class-dourado);
+  padding: 0 14px;
+  border-top: 2px solid var(--class-dourado);
   background: var(--class-rodape);
-  color: #fff;
+  color: #cbd5e4;
+  overflow: hidden;
 }
-.class-footer__inner { min-height: var(--class-rodape-altura); display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 11px; line-height: 1.25; }
-.class-footer__item { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
-.class-footer__separator { width: 1px; height: 20px; background: rgb(255 255 255 / 25%); }
-.class-footer__label { color: var(--class-amarelo); font-family: var(--class-fonte-mono); font-size: 9px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
-.class-footer strong { font-weight: 700; }
-.class-footer .class-name { font-family: var(--class-fonte-serif); font-style: italic; font-weight: 400; color: var(--class-coral); }
-.class-footer a { color: #fff; text-decoration: none; }
+.class-footer__inner { width: 100%; min-height: var(--class-rodape-altura); display: flex; align-items: center; justify-content: center; gap: 12px; font: 12px/1.2 "ClassFooterGeist", "Geist", -apple-system, "Segoe UI", system-ui, sans-serif; }
+.class-footer__item { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; }
+.class-footer__separator { width: 1px; height: 20px; flex: none; background: rgb(211 181 110 / 70%); }
+.class-footer__label { color: var(--class-dourado); font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.class-footer strong { color: #f8f5ec; font-weight: 600; }
+.class-footer .class-name { font-family: var(--class-fonte-serif); font-style: italic; font-weight: 400; color: #d85c3c; }
+.class-footer em { color: #cbd5e4; font-style: italic; }
+.class-footer a { color: #e1c986; font-weight: 400; text-decoration: none; }
 .class-footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .class-footer a:focus-visible { outline: 2px solid var(--class-amarelo); outline-offset: 3px; }
-.class-footer__mark { width: 19px; height: 19px; object-fit: contain; }
+.class-footer__ifsc { width: 22px; height: 26px; object-fit: contain; }
+.class-footer__inovalab { width: 66px; height: 26px; object-fit: contain; }
 
 @media (max-width: 900px) {
-  :root { --class-rodape-altura: 70px; }
   .class-header__actions .class-button:not(.class-button--primary) { display: none; }
-  .class-footer__inner { flex-wrap: wrap; align-content: center; gap: 4px 10px; padding-block: 7px; }
-  .class-footer__separator { display: none; }
 }
 
 @media (max-width: 620px) {
-  :root { --class-cabecalho-altura: 62px; --class-rodape-altura: 92px; }
+  :root { --class-cabecalho-altura: 62px; }
   .class-header__inner { width: min(calc(100% - 20px), var(--class-largura)); gap: 10px; }
   .class-header__icon { width: 34px; height: 34px; flex-basis: 34px; }
   .class-header__wordmark { font-size: 20px; }
   .class-status { display: none; }
   .class-button { min-height: 44px; padding-inline: 11px; }
-  .class-footer__inner { width: min(calc(100% - 20px), var(--class-largura)); font-size: 10px; text-align: center; }
-  .class-footer__item { white-space: normal; justify-content: center; }
+  .class-footer__inner { gap: 8px; font-size: 11px; }
+  .class-footer__label { display: none; }
 }
+
+@media (max-width: 1240px) { .class-footer__ecosystem-copy { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }

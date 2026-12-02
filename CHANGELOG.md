@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.3.3] — 2026-12-02
+
+### Alterado
+
+- barra inferior oficial consolidada a partir do ClassAtelier v1.38.2;
+- geometria, cores, logos, divisores, responsividade e tipografia documentados como contrato comum;
+- fonte funcional do rodapé isolada como `ClassFooterGeist`, evitando diferenças causadas pelas fontes internas dos aplicativos.
+
 ## [1.3.2] — 2026-12-01
 
 ### Alterado

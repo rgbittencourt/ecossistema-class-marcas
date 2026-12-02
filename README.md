@@ -39,7 +39,7 @@ O repositório também é a fonte oficial do padrão de interface usado em todas
 - [`docs/CHECKLIST-DE-CONFORMIDADE.md`](docs/CHECKLIST-DE-CONFORMIDADE.md): lista de verificação antes de publicar;
 - [`padroes/interface/`](padroes/interface/): tokens CSS, componentes-base e exemplo funcional reutilizável.
 
-O cabeçalho toma o **ClassAuthor** como referência; o rodapé toma o **ClassSaga** como referência. Os créditos ao IFSC, ao INOVALAB e ao Prof. Rogério Bittencourt são obrigatórios. Toda evolução deve seguir Versionamento Semântico.
+O cabeçalho toma o **ClassAuthor** como referência; a barra inferior toma o **ClassAtelier v1.38.2** como referência normativa. Os créditos ao IFSC, ao INOVALAB e aos desenvolvedores de cada aplicação são obrigatórios. Toda evolução deve seguir Versionamento Semântico.
 
 ## Cores e tipografia
 

@@ -1,9 +1,9 @@
 # Padrão de interface do Ecossistema Class
 
-**Versão da norma:** 1.1.0<br>
+**Versão da norma:** 1.2.0<br>
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC<br>
 **Referência integral de interface:** ClassAuthor<br>
-**Referência do rodapé institucional:** componente compartilhado entre ClassAuthor e ClassSaga
+**Referência da barra inferior institucional:** ClassAtelier v1.38.2
 
 ## 1. Finalidade
 
@@ -137,7 +137,7 @@ Quando houver autenticação, licença, sincronização ou ambiente de demonstra
 
 ## 5. Rodapé compartilhado
 
-O rodapé de referência é o do **ClassSaga**, derivado do padrão institucional usado no ClassAuthor.
+O padrão normativo é a barra inferior do **ClassAtelier v1.38.2**. Todos os aplicativos devem reproduzir suas dimensões, cores, tipografia, logos, divisores, alinhamento e comportamento responsivo; mudam somente o nome, a versão, o link e os desenvolvedores da aplicação.
 
 ### 5.1 Estrutura obrigatória
 
@@ -145,30 +145,42 @@ O rodapé deve apresentar, nesta ordem lógica:
 
 1. identificação do **Instituto Federal de Santa Catarina · Câmpus Florianópolis-Continente**;
 2. separador vertical;
-3. `DESENVOLVIDO PELO Prof. Rogério Bittencourt`;
+3. `DESENVOLVIDO PELO Prof. Rogério Bittencourt` ou `DESENVOLVIDO PELOS Profs. Nome & Nome`, conforme a autoria real do aplicativo;
 4. identificação do **INOVALAB**;
 5. separador vertical;
 6. `O ClassNome integra o Ecossistema Digital de Aprendizagem Class · vX.Y.Z`;
-7. link `GitHub ↗`, apontando para `https://github.com/rgbittencourt`.
+7. link `GitHub ↗`, apontando diretamente para o repositório do aplicativo.
 
 ### 5.2 Aparência
 
-- fundo azul-marinho `--class-rodape`;
-- filete superior dourado de `1px`;
-- textos brancos, creme ou azul muito claro;
-- corpo compacto, porém legível, normalmente entre `11px` e `12px`;
-- conteúdo centralizado em largura máxima comum às páginas;
-- separadores discretos, sem poluição visual.
+- altura total fixa de `38px`, incluindo a borda devido a `box-sizing: border-box`;
+- fundo azul-marinho `#14213D`;
+- filete superior dourado `#D3B56E`, contínuo, com `2px`;
+- preenchimento horizontal de `14px` e intervalo de `12px` entre os elementos;
+- conteúdo centralizado horizontal e verticalmente;
+- fonte funcional obrigatoriamente isolada como `ClassFooterGeist`, carregando o mesmo arquivo variável `Geist-VariableFont_wght.ttf` do ClassAtelier; isso impede que a tipografia interna de cada aplicativo altere visualmente peso, largura ou altura do rodapé;
+- corpo de `12px`, entrelinha `1.2`, cor normal `#CBD5E4`;
+- textos fortes em `#F8F5EC`, peso `600`;
+- rótulo `DESENVOLVIDO` em `10.5px`, peso `700`, caixa-alta, tracking `.14em` e cor `#D3B56E`;
+- marca do IFSC em `22 × 26px`;
+- assinatura horizontal do INOVALAB em `66 × 26px`;
+- dois divisores de `1 × 20px`, em `rgba(211,181,110,.7)`;
+- sufixo da aplicação e `Class` final em Georgia/Times New Roman, itálico, peso `400`, cor coral `#D85C3C`;
+- versão em itálico e cor `#CBD5E4`;
+- link `GitHub ↗` em `#E1C986`, peso `400`, sem sublinhado no repouso.
 
 No trecho editorial, o sufixo da aplicação e a palavra final `Class` devem usar Newsreader Italic em coral. Exemplos: `Class` + *Saga*; `Ecossistema Digital de Aprendizagem` + *Class*.
 
 ### 5.3 Fixação
 
-O rodapé PODE permanecer fixo na parte inferior quando isso favorecer uma aplicação de trabalho contínuo. Nesse caso:
+O rodapé DEVE permanecer fixo na parte inferior nas aplicações do ecossistema. Nesse caso:
 
 - o documento deve reservar espaço inferior igual ou maior que a altura do rodapé;
 - modais, barras de ferramentas e botões flutuantes não podem ficar escondidos atrás dele;
-- em telas pequenas, o rodapé pode se tornar estático ou crescer em altura para manter a leitura.
+- abaixo de `1240px`, a frase extensa do Ecossistema pode ser ocultada, preservando versão e GitHub;
+- abaixo de `1000px`, o texto institucional e o primeiro divisor podem ser ocultados;
+- abaixo de `700px`, a assinatura do INOVALAB e o segundo divisor podem ser ocultados, o intervalo passa a `8px`, o corpo a `11px` e o rótulo `DESENVOLVIDO` pode ser ocultado;
+- a barra não deve aparecer na impressão.
 
 ### 5.4 Créditos
 
