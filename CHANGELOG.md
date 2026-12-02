@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.8.0] — 2026-12-02
+
+### Atualizado
+
+- ClassClavis 0.21.0 preparado para entrega transacional de códigos por e-mail;
+- ClassAtrium 0.14.1 passou a ocultar integralmente o catálogo sem concessão válida;
+- documentada a separação entre e-mail de identidade e e-mail de entrega durante os testes.
+
 ## [1.7.0] — 2026-12-02
 
 ### Atualizado
