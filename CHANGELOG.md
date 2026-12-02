@@ -2,6 +2,12 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.3.4] — 2026-12-02
+
+### Alterado
+
+- Manual Completo sincronizado com o ClassNotlibro `0.4.2`, incluindo a aplicação do rodapé oficial na página institucional e na camada exibida sobre as aulas.
+
 ## [1.3.3] — 2026-12-02
 
 ### Alterado
