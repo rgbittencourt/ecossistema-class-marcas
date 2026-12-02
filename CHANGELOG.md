@@ -2,6 +2,12 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.4.2] — 2026-12-02
+
+### Atualizado
+
+- Manual Completo sincronizado com o ClassAtrium 0.12.1 após o reforço da separação entre capa e catálogo.
+
 ## [1.4.1] — 2026-12-02
 
 ### Atualizado
