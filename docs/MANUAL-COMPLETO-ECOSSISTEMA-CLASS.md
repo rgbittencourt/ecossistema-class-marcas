@@ -33,7 +33,7 @@ Camadas complementares:
 | ClassClavis | `0.14.0` | Licenças, identidades e acessos | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Administração](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.11.0` | Portal do ecossistema | Esta página e a própria interface |
+| ClassAtrium | `0.12.0` | Portal do ecossistema | Esta página e a própria interface |
 
 ## 3. Percurso de produção
 
