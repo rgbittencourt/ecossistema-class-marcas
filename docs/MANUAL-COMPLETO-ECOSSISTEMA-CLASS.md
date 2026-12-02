@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.1.0  
+**Versão do manual:** 1.5.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,10 +30,10 @@ Camadas complementares:
 | ClassPuente | `0.9.1` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
 | ClassNotlibro | `0.4.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.14.0` | Licenças, identidades e acessos | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Administração](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
+| ClassClavis | `0.15.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Administração](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.12.1` | Portal do ecossistema | Esta página e a própria interface |
+| ClassAtrium | `0.13.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -70,13 +70,15 @@ O manual central registra o percurso e os endereços oficiais. Instruções oper
 
 O ClassAtrium é o portal de entrada, mas não constitui sozinho uma barreira de segurança. Um endereço público pode ser salvo, compartilhado ou digitado diretamente. Por isso, a proteção definitiva deve existir também dentro de cada aplicação.
 
-O fluxo adotado é:
+O fluxo pessoal de homologação adotado é:
 
-1. o usuário entra no **ClassAtrium**;
-2. o **ClassClavis** confirma identidade, instituição, papel, licença e prazo;
-3. o ClassClavis emite uma concessão curta, assinada e destinada à ferramenta escolhida;
-4. a ferramenta valida assinatura, público, aplicação, permissões e expiração antes de liberar a interface;
-5. sem concessão válida, o acesso direto apresenta uma tela de entrada e retorna ao ClassAtrium;
-6. decisões permitidas e negadas são registradas para auditoria, sem armazenar senhas ou textos privados.
+1. o proprietário libera no **ClassClavis** uma pessoa, escolhe as ferramentas e define a validade;
+2. o ClassClavis exibe uma única vez um código pessoal e armazena somente seu hash irreversível;
+3. a pessoa informa o código na capa do **ClassAtrium**;
+4. o ClassClavis valida situação e prazo e emite uma concessão assinada de curta duração;
+5. o ClassAtrium apresenta somente as ferramentas autorizadas;
+6. decisões permitidas e negadas são registradas para auditoria, sem armazenar senhas, conteúdo pedagógico ou textos privados.
+
+O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não administra salas, turmas, aulas, avaliações, notas, anotações ou relatórios pedagógicos: controla exclusivamente quem pode acessar quais ferramentas e até quando.
 
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. A exigência da concessão será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.

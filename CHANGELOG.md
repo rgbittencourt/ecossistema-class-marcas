@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.5.0] — 2026-12-02
+
+### Atualizado
+
+- ClassClavis 0.15.0 definido estritamente como controlador de acesso às ferramentas, independente de Moodle ou AVA;
+- ClassAtrium 0.13.0 documentado com validação de código pessoal e catálogo autorizado;
+- descrito o fluxo real de autorização, hash do código e concessão temporária.
+
 ## [1.4.2] — 2026-12-02
 
 ### Atualizado
