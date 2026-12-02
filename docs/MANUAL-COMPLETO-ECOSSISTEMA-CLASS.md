@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.5.0
+**Versão do manual:** 1.6.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,7 +30,7 @@ Camadas complementares:
 | ClassPuente | `0.9.1` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
 | ClassNotlibro | `0.4.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.15.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Administração](https://github.com/rgbittencourt/classclavis/blob/main/docs/administracao.md) |
+| ClassClavis | `0.18.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
 | ClassAtrium | `0.13.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
@@ -82,3 +82,55 @@ O fluxo pessoal de homologação adotado é:
 O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não administra salas, turmas, aulas, avaliações, notas, anotações ou relatórios pedagógicos: controla exclusivamente quem pode acessar quais ferramentas e até quando.
 
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. A exigência da concessão será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
+
+## 9. Administração de acessos no ClassClavis
+
+O proprietário global pode editar, suspender, reativar ou revogar registros sem apagar o histórico de auditoria. O próprio proprietário é protegido: possui acesso global, integral e sem vencimento, não depende de licença e não pode ser suspenso pela interface.
+
+### Instituição inteira
+
+Para liberar ferramentas a uma instituição inteira, não é necessário cadastrar câmpus:
+
+1. cadastre a instituição e seus domínios;
+2. use **Importar lista da instituição** com um arquivo CSV UTF-8;
+3. emita uma licença de escopo **Instituição**;
+4. todos os membros institucionais ativos recebem as ferramentas escolhidas até a validade definida.
+
+### Somente um câmpus
+
+Para limitar a concessão a uma unidade:
+
+1. cadastre o câmpus dentro da instituição;
+2. importe a lista no cartão daquele câmpus;
+3. emita uma licença de escopo **Câmpus**;
+4. somente os membros ativos vinculados àquela unidade recebem a autorização.
+
+O CSV usa as colunas `nome,email,papel`. Os papéis preferenciais estão em português:
+
+- `professor` — docente ou formador;
+- `estudante` — aluno ou participante;
+- `gestor_campus` — responsável por uma unidade;
+- `gestor_instituicao` — responsável institucional;
+- `auditor` — consulta de registros autorizados.
+
+Exemplo:
+
+```csv
+nome,email,papel
+Maria da Silva,maria@ifsc.edu.br,professor
+João Souza,joao@ifsc.edu.br,estudante
+Ana Lima,ana@ifsc.edu.br,gestor_campus
+```
+
+As formas técnicas antigas (`teacher`, `student`, `campus_manager` e `institution_admin`) continuam aceitas apenas para compatibilidade.
+
+### Correções e revogações
+
+- **Instituições e câmpus:** editar nome e domínios; suspender ou reativar.
+- **Pessoas:** corrigir nome, e-mail, papel e vínculo; suspender ou reativar.
+- **Convites:** usar como modelo, revogar e gerar outro; um convite já compartilhado não é alterado silenciosamente.
+- **Acessos ao Atrium:** alterar ferramentas e validade ou revogar.
+- **Identidades externas:** vincular ou desvincular sem revelar o identificador original.
+- **Licenças:** alterar ferramentas e validade ou revogar. Para trocar o escopo ou destinatário, revogue e emita uma nova licença.
+
+Suspensão e revogação bloqueiam a autorização, mas preservam os registros necessários à segurança e à auditoria.
