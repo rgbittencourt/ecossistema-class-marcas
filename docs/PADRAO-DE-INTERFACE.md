@@ -1,6 +1,6 @@
 # Padrão de interface do Ecossistema Class
 
-**Versão da norma:** 1.2.0<br>
+**Versão da norma:** 1.3.0<br>
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC<br>
 **Referência integral de interface:** ClassAuthor<br>
 **Referência da barra inferior institucional:** ClassAtelier v1.38.2
@@ -85,7 +85,47 @@ Para reproduzir a interface do ClassAuthor:
 
 Títulos não devem ser artificialmente pesados. O contraste hierárquico do ClassAuthor vem da combinação de família, tamanho, espaço e cor — não do uso indiscriminado de negrito.
 
-## 4. Cabeçalho compartilhado
+## 4. Capa ou tela de entrada
+
+A capa do **ClassAuthor 1.22.1** é a referência oficial para telas iniciais, autenticação, identificação e abertura de espaços de trabalho. ClassAtrium e ClassClavis constituem as primeiras implementações derivadas deste padrão.
+
+### 4.1 Composição
+
+- canvas `#F4F5F6`, sem ornamentos ou gradientes;
+- contêiner central com largura máxima entre `1180px` e `1220px`;
+- grade de duas colunas: conteúdo editorial flexível à esquerda e cartão funcional de `360px` à direita;
+- espaçamento horizontal de `70px`, respiro superior de `72px` e inferior de `52px`;
+- abaixo de `900px`, a grade passa a uma coluna sem perda de conteúdo;
+- abaixo de `620px`, etapas passam a uma coluna e as margens laterais ficam em `12px`.
+
+### 4.2 Coluna editorial
+
+| Elemento | Especificação |
+|---|---|
+| eyebrow | DM Mono, `11px`, peso 500, caixa alta, `letter-spacing: .17em`, dourado `#9B793E` |
+| título | Georgia, peso 400, `clamp(46px, 4.3vw, 68px)`, entrelinha 1,06, marinho `#14213D` |
+| expressão em itálico | Georgia itálico, peso 400, dourado `#9A7941` |
+| introdução | Inter, `15px`, entrelinha 1,75, cinza `#677383`, máximo de 60 caracteres por linha |
+| etapas | três colunas, filete superior `#D6DCDF`, número em DM Mono e título em Inter `18px/700` |
+
+O título DEVE ser curto e editorial. O itálico dourado destaca apenas a segunda ideia; ele não substitui o nome oficial da aplicação nem deve dominar a composição.
+
+### 4.3 Cartão funcional
+
+- largura de `360px`, fundo branco, borda `#E3E4E1`, raio de `10px` e `28px` de preenchimento;
+- título em Georgia `32px/400`; descrição em Inter `11px`, entrelinha 1,6;
+- rótulos de campos em Inter `11px/700`;
+- campos e botões com `44px` de altura e raio de `6px`;
+- botão primário marinho, texto branco e ação indicada por seta à direita;
+- nota final separada por filete superior, em `10px`, para privacidade, identidade ou continuidade.
+
+O cartão contém a ação real da ferramenta: identificação no ClassAtrium, acesso seguro no ClassClavis, criação de projeto no ClassAuthor ou função equivalente. Não deve ser usado como mero elemento decorativo.
+
+### 4.4 Classes reutilizáveis
+
+O arquivo `padroes/interface/class-shell.css` oferece as classes `.class-entry`, `.class-entry__copy`, `.class-entry__steps` e `.class-entry__card`. Aplicações podem acrescentar nomes locais, mas não devem alterar proporções, famílias tipográficas, cores ou pontos de quebra sem registrar uma exceção nesta norma.
+
+## 5. Cabeçalho compartilhado
 
 O cabeçalho de referência é o do **ClassAuthor**.
 
@@ -135,7 +175,7 @@ Quando houver autenticação, licença, sincronização ou ambiente de demonstra
 - o cabeçalho nunca deve sobrepor nome, avatar, estado ou botões;
 - elementos podem quebrar em duas linhas, mas não podem sair da tela.
 
-## 5. Rodapé compartilhado
+## 6. Rodapé compartilhado
 
 O padrão normativo é a barra inferior do **ClassAtelier v1.38.2**. Todos os aplicativos devem reproduzir suas dimensões, cores, tipografia, logos, divisores, alinhamento e comportamento responsivo; mudam somente o nome, a versão, o link e os desenvolvedores da aplicação.
 
@@ -186,7 +226,7 @@ O rodapé DEVE permanecer fixo na parte inferior nas aplicações do ecossistema
 
 Os créditos são parte da identidade e da licença do Ecossistema Class. **Não devem ser removidos, ocultados, abreviados a ponto de perder significado, cobertos por outros elementos ou apresentados com contraste insuficiente.**
 
-## 6. Ícones, favicon e marcas de aplicação
+## 7. Ícones, favicon e marcas de aplicação
 
 ### 6.1 Favicon
 
@@ -218,7 +258,7 @@ Não usar o símbolo transparente isolado como favicon. O quadrado creme arredon
 - usar versão positiva em superfícies claras e negativa somente em superfícies escuras;
 - em catálogos e cartões de ferramentas, preferir o logotipo horizontal completo, nunca uma letra improvisada.
 
-## 7. Cartões de aplicações
+## 8. Cartões de aplicações
 
 Quando uma tela lista ferramentas do ecossistema:
 
@@ -232,7 +272,7 @@ Quando uma tela lista ferramentas do ecossistema:
 - o subtítulo funcional deve ser texto HTML, nunca texto minúsculo preso dentro de uma imagem;
 - todas as aplicações devem apresentar subtítulo, inclusive o ClassClavis.
 
-## 8. Superfícies e densidade
+## 9. Superfícies e densidade
 
 - fundo geral de aplicações: `#F4F5F6`;
 - cabeçalho, painéis e modais: branco;
@@ -247,7 +287,7 @@ Quando uma tela lista ferramentas do ecossistema:
 
 O padrão evita grandes fundos creme, sombras decorativas intensas e excesso de cartões arredondados em aplicações de trabalho. O resultado deve ser claro, técnico, leve e silencioso, como o ClassAuthor.
 
-## 9. Acessibilidade
+## 10. Acessibilidade
 
 Toda aplicação deve:
 
@@ -260,7 +300,7 @@ Toda aplicação deve:
 - manter alvos de toque com pelo menos `44 × 44px` em interfaces móveis;
 - permitir zoom sem perda de conteúdo ou controles.
 
-## 10. Versionamento semântico
+## 11. Versionamento semântico
 
 Todas as aplicações e este repositório usam `MAJOR.MINOR.PATCH`:
 
@@ -278,7 +318,7 @@ Em cada publicação, devem ser atualizados juntos:
 
 Recursos sujeitos a cache, como favicon e folhas de estilo, podem receber consulta de versão (`?v=1.0.0`) sempre que necessário.
 
-## 11. Organização dos recursos
+## 12. Organização dos recursos
 
 ```text
 ecossistema/<aplicacao>/
@@ -294,7 +334,7 @@ padroes/interface/
 
 Novos arquivos devem usar nomes minúsculos, sem espaços e com hífens. O código de cada aplicação deve consumir a cópia publicada ou incorporar uma versão identificada desses recursos, evitando links frágeis para arquivos sem versão.
 
-## 12. Como aplicar
+## 13. Como aplicar
 
 1. localizar a marca oficial da aplicação em `ecossistema/`;
 2. importar `tokens.css` e `class-shell.css`, ou portar os mesmos tokens para o framework usado;
@@ -305,6 +345,6 @@ Novos arquivos devem usar nomes minúsculos, sem espaços e com hífens. O códi
 7. executar o [checklist de conformidade](CHECKLIST-DE-CONFORMIDADE.md);
 8. atualizar versão, histórico e etiqueta Git.
 
-## 13. Governança
+## 14. Governança
 
 Alterações neste padrão devem ser deliberadas, registradas no `CHANGELOG.md` e publicadas com nova versão semântica. Aplicações não devem criar unilateralmente outro cabeçalho, rodapé ou tratamento de marca sem que a necessidade seja documentada e incorporada ao padrão central.

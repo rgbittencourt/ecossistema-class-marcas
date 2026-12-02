@@ -2,6 +2,18 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.4.0] — 2026-12-02
+
+### Adicionado
+
+- padrão oficial de capa e tela de entrada derivado do ClassAuthor 1.22.1;
+- especificações de composição, tipografia, cores, proporções, cartão funcional e responsividade;
+- classes reutilizáveis `.class-entry` no shell compartilhado.
+
+### Atualizado
+
+- Manual Completo sincronizado com ClassAtrium 0.11.0 e ClassClavis 0.14.0.
+
 ## [1.3.4] — 2026-12-02
 
 ### Alterado
