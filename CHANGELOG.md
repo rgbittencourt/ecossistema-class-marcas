@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.6.1] — 2026-12-02
+
+### Atualizado
+
+- ClassClavis sincronizado com a versão 0.19.0;
+- documentada a ampliação de licença de câmpus para instituição inteira;
+- documentada a exclusão administrativa protegida.
+
 ## [1.6.0] — 2026-12-02
 
 ### Atualizado

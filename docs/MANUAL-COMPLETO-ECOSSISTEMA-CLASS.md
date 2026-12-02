@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.6.0
+**Versão do manual:** 1.6.1
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,7 +30,7 @@ Camadas complementares:
 | ClassPuente | `0.9.1` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
 | ClassNotlibro | `0.4.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.18.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.19.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
 | ClassAtrium | `0.13.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
@@ -96,6 +96,8 @@ Para liberar ferramentas a uma instituição inteira, não é necessário cadast
 3. emita uma licença de escopo **Instituição**;
 4. todos os membros institucionais ativos recebem as ferramentas escolhidas até a validade definida.
 
+Se uma autorização antes valia somente para um câmpus e deve passar a valer para toda a instituição, emita uma licença de escopo **Instituição** e revogue a licença anterior de escopo **Câmpus**. Não é necessário excluir o câmpus nem retirar as pessoas de seus vínculos: membros de um câmpus também são membros da instituição.
+
 ### Somente um câmpus
 
 Para limitar a concessão a uma unidade:
@@ -126,11 +128,11 @@ As formas técnicas antigas (`teacher`, `student`, `campus_manager` e `instituti
 
 ### Correções e revogações
 
-- **Instituições e câmpus:** editar nome e domínios; suspender ou reativar.
-- **Pessoas:** corrigir nome, e-mail, papel e vínculo; suspender ou reativar.
+- **Instituições e câmpus:** editar nome e domínios; suspender, reativar ou excluir.
+- **Pessoas:** corrigir nome, e-mail, papel e vínculo; suspender, reativar ou excluir, exceto o proprietário global protegido.
 - **Convites:** usar como modelo, revogar e gerar outro; um convite já compartilhado não é alterado silenciosamente.
 - **Acessos ao Atrium:** alterar ferramentas e validade ou revogar.
 - **Identidades externas:** vincular ou desvincular sem revelar o identificador original.
 - **Licenças:** alterar ferramentas e validade ou revogar. Para trocar o escopo ou destinatário, revogue e emita uma nova licença.
 
-Suspensão e revogação bloqueiam a autorização, mas preservam os registros necessários à segurança e à auditoria.
+Suspensão e revogação bloqueiam a autorização, mas preservam os registros necessários à segurança e à auditoria. A exclusão administrativa oculta o cadastro operacional, revoga concessões relacionadas e mantém somente a trilha mínima de auditoria.
