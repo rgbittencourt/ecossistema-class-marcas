@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.10.0] — 2026-12-03
+
+### Atualizado
+
+- versões sincronizadas para ClassClavis `0.28.0`, ClassAtrium `0.15.1`, ClassPuente `0.10.5` e ClassNotlibro `0.6.1`;
+- migração assistida de atividades `legacy_unverified` pela Extensão ClassPuente `0.5.5` documentada;
+- validação da atividade legada oculta `141901` no curso-laboratório registrada sem acesso ao curso de produção;
+- envio real pelo Resend e limitação temporária do remetente `onboarding@resend.dev` documentados;
+- inventário do ecossistema atualizado em 3 de dezembro de 2026.
+
 ## [1.9.0] — 2026-12-03
 
 ### Atualizado

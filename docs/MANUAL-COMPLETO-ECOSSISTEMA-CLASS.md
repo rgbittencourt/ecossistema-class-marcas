@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.9.0
+**Versão do manual:** 1.10.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -27,13 +27,13 @@ Camadas complementares:
 | ClassAuthor | `1.22.1` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.10.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.6.0` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassPuente | `0.10.5` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassNotlibro | `0.6.1` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.27.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.28.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.15.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | `0.15.1` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -100,9 +100,22 @@ Para uma atividade nova:
 
 ClassSaga e ClassGradus são consumidores posteriores e independentes. O ClassSaga pode receber indicadores autorizados e o ClassGradus somente evidências avaliativas explicitamente definidas. Habilitar o ClassNotlibro não concede a nenhum deles acesso automático a textos privados, post-its ou desenhos.
 
-Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` durante a homologação. A migração deve ser explícita e testada em curso-laboratório antes de qualquer alteração em uma sala de produção.
+Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` até uma migração explícita. Desde a Extensão ClassPuente `0.5.5`, o professor pode abrir a configuração da ferramenta externa e usar **Migrar autorização com ClassPuente**. A extensão:
 
-## 10. Administração de acessos no ClassClavis
+1. recusa configurações parciais ou ambíguas;
+2. acrescenta somente `class_activity_id` e `classclavis_grant` aos parâmetros personalizados;
+3. preserva nome, conteúdo, notas, visibilidade e parâmetros anteriores;
+4. deixa o salvamento final sob controle do professor no formulário Moodle.
+
+O procedimento foi validado na atividade oculta `141901` do curso-laboratório `LAB-CADERNO-LTI-TGE-2026`. O ClassNotlibro abriu incorporado, a auditoria registrou a emissão e a verificação da autorização, e o curso de produção `PCT0111` não foi acessado.
+
+## 10. E-mail transacional na homologação
+
+O ClassClavis envia códigos reais pelo Resend. A chave permanece somente como segredo protegido no Worker e o modo obrigatório de entrega impede que um código seja tratado como enviado quando o provedor falha.
+
+Enquanto não houver um domínio próprio sob controle do projeto, o remetente de homologação permanece `ClassClavis <onboarding@resend.dev>`. Esse endereço serve apenas para testes controlados e não deve ser apresentado como remetente definitivo. A troca exige um domínio próprio, registros DNS verificados pelo Resend e atualização de `EMAIL_FROM`; o domínio institucional `ifsc.edu.br` só pode ser usado com participação da equipe responsável pelo DNS do IFSC.
+
+## 11. Administração de acessos no ClassClavis
 
 O proprietário global pode editar, suspender, reativar ou revogar registros sem apagar o histórico de auditoria. O próprio proprietário é protegido: possui acesso global, integral e sem vencimento, não depende de licença e não pode ser suspenso pela interface.
 
