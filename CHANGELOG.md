@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.11.3] — 2026-12-03
+
+### Atualizado
+
+- identificadores de entrega de e-mail aprovados por 180 dias;
+- cópia local aprovada pelo período letivo mais 365 dias, com exclusão antecipada e limpeza em dispositivos institucionais compartilhados;
+- marcações de exclusão e versões antigas aprovadas por 90 dias após sincronização confirmada;
+- explicações e limites técnicos documentados; exclusões automáticas continuam desativadas.
+
 ## [1.11.2] — 2026-12-03
 
 ### Atualizado
