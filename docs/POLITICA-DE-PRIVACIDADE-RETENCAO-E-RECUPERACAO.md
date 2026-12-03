@@ -1,9 +1,9 @@
 # Política de privacidade, retenção e recuperação do Ecossistema Class
 
-**Versão da minuta:** 0.2
+**Versão da minuta:** 0.3
 **Data:** 3 de dezembro de 2026  
 **Responsável pela proposta:** Prof. Rogério Bittencourt · INOVALAB — IFSC  
-**Situação:** parâmetros centrais aprovados para homologação; implementação técnica pendente; depende de nova aprovação antes do uso em produção
+**Situação:** parâmetros centrais e prazos técnicos do relatório aprovados para homologação; exclusão automática não ativada; depende de nova aprovação antes do uso em produção
 
 ## 1. Finalidade
 
@@ -58,15 +58,16 @@ O ClassClavis não possui campos para comentários, post-its ou escrita manuscri
 
 ## 5. Prazos para a homologação
 
-Os parâmetros centrais foram aprovados pelo responsável em 3 de dezembro de 2026. Os demais prazos continuam como proposta e precisam de decisão antes da implementação. Todos devem ser revistos antes da produção.
+Os parâmetros centrais e os seis prazos técnicos exibidos pelo relatório do ClassClavis foram aprovados pelo responsável em 3 de dezembro de 2026. Identificadores do provedor de e-mail, cópias locais e compactação continuam como proposta. Todos os prazos devem ser revistos antes da produção.
 
 | Dado | Prazo | Destino ao final | Situação |
 |---|---:|---|---|
-| desafio de login do proprietário | 30 dias após uso, substituição ou vencimento | excluir registro técnico; manter somente evento mínimo de auditoria | proposta |
-| sessão administrativa encerrada ou vencida | 90 dias | excluir hash e registro de sessão | proposta |
-| convite encerrado e autorização pessoal vencida ou revogada | 180 dias | excluir segredo e dados de entrega; preservar decisão mínima na auditoria | proposta |
+| desafio de login do proprietário | 30 dias após uso, substituição ou vencimento | excluir registro técnico; manter somente evento mínimo de auditoria | aprovado para homologação |
+| sessão administrativa encerrada ou vencida | 90 dias | excluir hash e registro de sessão | aprovado para homologação |
+| convite encerrado e autorização pessoal vencida ou revogada | 180 dias | excluir segredo e dados de entrega; preservar decisão mínima na auditoria | aprovado para homologação |
+| autorização de atividade vencida ou revogada | 180 dias | excluir a concessão persistente; preservar decisão mínima na auditoria | aprovado para homologação |
 | identificador da mensagem enviada pelo provedor | 180 dias | excluir quando não houver investigação aberta | proposta |
-| licenças, direitos e vínculos revogados | durante a homologação e até 180 dias após seu encerramento | exportar decisão necessária e excluir ou anonimizar registros não obrigatórios | proposta |
+| licenças, direitos e vínculos revogados | 180 dias após a revogação | excluir ou anonimizar registros não obrigatórios; preservar decisão mínima na auditoria | aprovado para homologação |
 | auditoria do ClassClavis | 18 meses | excluir ou agregar eventos sem identificação, salvo investigação ou obrigação aprovada | aprovado para homologação |
 | caderno privado do estudante | período letivo ativo mais 365 dias | oferecer exportação quando aplicável e excluir estado remoto e operações relacionadas | aprovado para homologação |
 | eventos detalhados do ClassNotlibro | período letivo ativo mais 365 dias | excluir detalhe; conservar somente agregado efetivamente anonimizado se houver finalidade aprovada | aprovado para homologação |
@@ -166,13 +167,58 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Regra de segurança:** se houver dúvida razoável sobre a possibilidade de reconhecer alguém, o dado deve continuar sendo tratado como pessoal e seguir o prazo dos eventos detalhados.
 
-### 6.8. Resumo dos valores
+### 6.8. Desafios de login: 30 dias
+
+**O que são:** registros temporários criados quando o proprietário pede um código por e-mail. O código aberto não é guardado; permanece apenas seu hash, a validade, as tentativas e a situação do envio.
+
+**Valor aprovado:** **30 dias** depois do uso, substituição ou vencimento. Esse tempo permite diagnosticar falhas recentes e tentativas abusivas sem conservar indefinidamente um registro que já não pode autenticar ninguém.
+
+**Ao final:** excluir o desafio técnico. O evento mínimo de auditoria segue seu próprio prazo de 18 meses e nunca deve conter o código.
+
+### 6.9. Sessões administrativas: 90 dias
+
+**O que são:** registros que representam uma entrada autenticada no painel do proprietário. O banco guarda somente o hash do segredo, além de criação, validade, último uso e revogação.
+
+**Valor aprovado:** **90 dias** depois do encerramento ou vencimento. O prazo ajuda a investigar acessos administrativos recentes e, ao mesmo tempo, limita a permanência de hashes que já não possuem utilidade operacional.
+
+**Ao final:** excluir o registro da sessão e seu hash. A decisão de emissão ou revogação permanece apenas na auditoria pelo prazo próprio.
+
+### 6.10. Convites e autorizações de acesso: 180 dias
+
+**O que são:** convites de ingresso e códigos pessoais usados para identificar alguém no ClassAtrium. Eles podem possuir e-mail de entrega, validade, situação e segredo armazenado somente como hash.
+
+**Valor aprovado:** **180 dias** depois do aceite, revogação ou vencimento. O período permite resolver dúvidas de acesso e entrega durante a homologação sem conservar indefinidamente códigos inutilizados.
+
+**Ao final:** excluir o segredo e os dados operacionais que deixaram de ser necessários. A identidade da pessoa, uma licença ainda válida e a auditoria não devem ser apagadas apenas porque um código antigo expirou.
+
+### 6.11. Autorizações de atividade: 180 dias
+
+**O que são:** concessões persistentes criadas pelo ClassPuente para permitir que uma atividade específica ofereça o ClassNotlibro. Elas relacionam pessoa, aplicação, atividade, capacidade, validade e revogação.
+
+**Valor aprovado:** **180 dias** depois do vencimento ou da revogação.
+
+**Ao final:** excluir a concessão persistente encerrada, preservando somente o evento mínimo de auditoria. Uma atividade ainda autorizada não entra no expurgo, mesmo que tenha sido criada há mais tempo.
+
+### 6.12. Licenças revogadas: 180 dias
+
+**O que são:** licenças e direitos que deixaram de conceder ferramentas porque foram revogados. Mantê-los temporariamente ajuda a explicar decisões recentes de acesso e a conferir a revogação.
+
+**Valor aprovado:** **180 dias** contados da revogação.
+
+**Ao final:** excluir ou anonimizar o que não for necessário, preservando na auditoria a decisão mínima pelo prazo de 18 meses. A licença global protegida do proprietário não faz parte desse expurgo.
+
+### 6.13. Resumo dos valores
 
 | Parâmetro | Valor aprovado | Em linguagem simples |
 |---|---:|---|
 | Cadernos | período letivo + 365 dias | guardar por um ano depois do fim da turma |
 | Eventos detalhados | período letivo + 365 dias | guardar o histórico detalhado pelo mesmo período |
 | Auditoria | 18 meses por evento | manter o histórico de segurança por um ano e meio |
+| Desafios de login | 30 dias após encerramento | guardar temporariamente o diagnóstico de códigos já inutilizados |
+| Sessões administrativas | 90 dias após encerramento | manter por três meses o histórico técnico da sessão encerrada |
+| Convites e autorizações de acesso | 180 dias após encerramento | manter por seis meses para esclarecer problemas recentes de acesso |
+| Autorizações de atividade | 180 dias após encerramento | manter por seis meses a concessão encerrada de uma atividade |
+| Licenças revogadas | 180 dias após revogação | manter por seis meses para explicar a decisão recente |
 | Backups | 90 dias | manter cópias diárias em rotação por três meses |
 | RPO | 24 horas | em uma recuperação, perder no máximo um dia de alterações |
 | RTO | até 2 dias úteis | recuperar e validar o serviço em até dois dias úteis |
@@ -268,7 +314,7 @@ Antes da produção, é necessário registrar:
 
 ### Etapa 1 — sem exclusão automática
 
-- aprovar ou ajustar os prazos desta minuta;
+- revisar antes da produção os prazos aprovados para homologação;
 - publicar aviso de privacidade simples para a homologação;
 - incluir exportação do caderno pelo estudante;
 - documentar fornecedores e responsáveis;
@@ -302,4 +348,4 @@ Foram aprovados para homologação em 3 de dezembro de 2026:
 6. permanência de agregados somente quando efetivamente anonimizados e protegidos contra reidentificação, inclusive em turmas pequenas;
 7. separação futura entre conteúdo privado, indicadores do ClassSaga e evidências do ClassGradus.
 
-Continuam pendentes de decisão os prazos técnicos para desafios, sessões, convites, identificadores de entrega, licenças revogadas, cópias locais e compactação de versões antigas. Até a implementação e os testes, permanecem válidas as regras atuais: dados controlados, nenhuma ampliação para produção, nenhuma exclusão automática ou em lote e nenhuma nova coleta pelo ClassSaga ou ClassGradus.
+Continuam pendentes de decisão somente os prazos dos identificadores de entrega do provedor de e-mail, das cópias locais e da compactação de versões antigas. Os demais prazos exibidos pelo relatório do ClassClavis foram aprovados para homologação. Até nova autorização para implementar o expurgo real, permanecem válidas as regras atuais: dados controlados, nenhuma ampliação para produção, nenhuma exclusão automática ou em lote e nenhuma nova coleta pelo ClassSaga ou ClassGradus.

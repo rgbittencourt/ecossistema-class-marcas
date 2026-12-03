@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.11.2] — 2026-12-03
+
+### Atualizado
+
+- desafios de login aprovados por 30 dias após encerramento;
+- sessões administrativas aprovadas por 90 dias após encerramento;
+- convites, autorizações de acesso, autorizações de atividade e licenças revogadas aprovados por 180 dias após encerramento ou revogação;
+- explicações em linguagem simples adicionadas para cada prazo técnico;
+- exclusão automática permanece desativada e depende de nova autorização explícita.
+
 ## [1.11.1] — 2026-12-03
 
 ### Atualizado
