@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.10.1] — 2026-12-03
+
+### Adicionado
+
+- estratégia de domínio e e-mail do Ecossistema Class;
+- recomendação principal de `ecossistemaclass.com.br` e alternativas de nome;
+- comparação entre Registro.br e Cloudflare Registrar;
+- organização recomendada de subdomínios, remetente transacional e governança de titularidade;
+- roteiro condicionado a nova autorização explícita antes de qualquer compra.
+
 ## [1.10.0] — 2026-12-03
 
 ### Atualizado

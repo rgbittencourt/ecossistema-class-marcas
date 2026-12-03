@@ -29,6 +29,11 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 | [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis e do ClassAtrium (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
 | [`fonte/`](fonte/) | Os geradores que produzem todos os arquivos acima |
 
+Documentos centrais:
+
+- [`docs/MANUAL-COMPLETO-ECOSSISTEMA-CLASS.md`](docs/MANUAL-COMPLETO-ECOSSISTEMA-CLASS.md): percurso, versões e responsabilidades das ferramentas;
+- [`docs/ESTRATEGIA-DE-DOMINIO-E-EMAIL.md`](docs/ESTRATEGIA-DE-DOMINIO-E-EMAIL.md): recomendação de nome, registrador, DNS, remetente e governança para um futuro domínio próprio.
+
 Os pacotes `.zip` de implementação, prontos para enviar a quem vai aplicar a marca, estão na página de [Releases](../../releases).
 
 ## Padrão compartilhado de interface

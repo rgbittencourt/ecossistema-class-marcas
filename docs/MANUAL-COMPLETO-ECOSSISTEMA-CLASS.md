@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.10.0
+**Versão do manual:** 1.10.1
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -114,6 +114,8 @@ O procedimento foi validado na atividade oculta `141901` do curso-laboratório `
 O ClassClavis envia códigos reais pelo Resend. A chave permanece somente como segredo protegido no Worker e o modo obrigatório de entrega impede que um código seja tratado como enviado quando o provedor falha.
 
 Enquanto não houver um domínio próprio sob controle do projeto, o remetente de homologação permanece `ClassClavis <onboarding@resend.dev>`. Esse endereço serve apenas para testes controlados e não deve ser apresentado como remetente definitivo. A troca exige um domínio próprio, registros DNS verificados pelo Resend e atualização de `EMAIL_FROM`; o domínio institucional `ifsc.edu.br` só pode ser usado com participação da equipe responsável pelo DNS do IFSC.
+
+A recomendação de nome, registrador, organização de subdomínios, titularidade e roteiro de implantação está registrada em [Estratégia de domínio e e-mail](ESTRATEGIA-DE-DOMINIO-E-EMAIL.md). Nenhuma compra foi autorizada ou realizada.
 
 ## 11. Administração de acessos no ClassClavis
 
