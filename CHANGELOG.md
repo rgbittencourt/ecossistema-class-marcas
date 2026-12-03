@@ -2,6 +2,17 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.11.1] — 2026-12-03
+
+### Atualizado
+
+- cadernos e eventos detalhados definidos para o período letivo mais 365 dias na homologação;
+- auditoria do ClassClavis definida em 18 meses;
+- backups definidos em 90 dias, com `RPO` de 24 horas e `RTO` de até dois dias úteis;
+- permanência de agregados condicionada à anonimização efetiva e à proteção contra reidentificação;
+- explicação didática de cada parâmetro, seu objetivo, início da contagem, exemplo e consequência operacional;
+- prazos técnicos ainda não aprovados mantidos explicitamente como proposta, sem ativar exclusão automática.
+
 ## [1.11.0] — 2026-12-03
 
 ### Adicionado

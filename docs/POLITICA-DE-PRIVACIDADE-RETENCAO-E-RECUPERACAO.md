@@ -1,9 +1,9 @@
 # Política de privacidade, retenção e recuperação do Ecossistema Class
 
-**Versão da minuta:** 0.1  
+**Versão da minuta:** 0.2
 **Data:** 3 de dezembro de 2026  
 **Responsável pela proposta:** Prof. Rogério Bittencourt · INOVALAB — IFSC  
-**Situação:** proposta técnica para homologação; depende de aprovação institucional antes do uso em produção
+**Situação:** parâmetros centrais aprovados para homologação; implementação técnica pendente; depende de nova aprovação antes do uso em produção
 
 ## 1. Finalidade
 
@@ -56,27 +56,129 @@ O ClassClavis não possui campos para comentários, post-its ou escrita manuscri
 | Evidência avaliativa | resposta ou produção escolhida para avaliação | não coletar antes de regra específica do ClassGradus |
 | Segredo | chaves, tokens, códigos e cookies de sessão | nunca registrar em auditoria, documentação, URL ou Git |
 
-## 5. Prazos propostos para a homologação
+## 5. Prazos para a homologação
 
-Os prazos abaixo são limites operacionais da homologação e devem ser revistos antes da produção.
+Os parâmetros centrais foram aprovados pelo responsável em 3 de dezembro de 2026. Os demais prazos continuam como proposta e precisam de decisão antes da implementação. Todos devem ser revistos antes da produção.
 
-| Dado | Prazo proposto | Destino ao final |
-|---|---:|---|
-| desafio de login do proprietário | 30 dias após uso, substituição ou vencimento | excluir registro técnico; manter somente evento mínimo de auditoria |
-| sessão administrativa encerrada ou vencida | 90 dias | excluir hash e registro de sessão |
-| convite encerrado e autorização pessoal vencida ou revogada | 180 dias | excluir segredo e dados de entrega; preservar decisão mínima na auditoria |
-| identificador da mensagem enviada pelo provedor | 180 dias | excluir quando não houver investigação aberta |
-| licenças, direitos e vínculos revogados | durante a homologação e até 180 dias após seu encerramento | exportar decisão necessária e excluir ou anonimizar registros não obrigatórios |
-| auditoria do ClassClavis | 12 meses | excluir ou agregar eventos sem identificação, salvo investigação ou obrigação aprovada |
-| caderno privado do estudante | período letivo ativo mais 180 dias | oferecer exportação quando aplicável e excluir estado remoto e operações relacionadas |
-| eventos detalhados do ClassNotlibro | período letivo ativo mais 180 dias | excluir detalhe; conservar somente agregado anonimizado se houver finalidade aprovada |
-| cópia local do navegador | até exclusão pelo estudante ou limpeza institucional do dispositivo | limpar chaves locais e operações pendentes |
-| marcações de exclusão e versões antigas de sincronização | 90 dias após a última sincronização confirmada | compactar definitivamente |
-| backup operacional | 30 dias em rotação | sobrescrever automaticamente |
+| Dado | Prazo | Destino ao final | Situação |
+|---|---:|---|---|
+| desafio de login do proprietário | 30 dias após uso, substituição ou vencimento | excluir registro técnico; manter somente evento mínimo de auditoria | proposta |
+| sessão administrativa encerrada ou vencida | 90 dias | excluir hash e registro de sessão | proposta |
+| convite encerrado e autorização pessoal vencida ou revogada | 180 dias | excluir segredo e dados de entrega; preservar decisão mínima na auditoria | proposta |
+| identificador da mensagem enviada pelo provedor | 180 dias | excluir quando não houver investigação aberta | proposta |
+| licenças, direitos e vínculos revogados | durante a homologação e até 180 dias após seu encerramento | exportar decisão necessária e excluir ou anonimizar registros não obrigatórios | proposta |
+| auditoria do ClassClavis | 18 meses | excluir ou agregar eventos sem identificação, salvo investigação ou obrigação aprovada | aprovado para homologação |
+| caderno privado do estudante | período letivo ativo mais 365 dias | oferecer exportação quando aplicável e excluir estado remoto e operações relacionadas | aprovado para homologação |
+| eventos detalhados do ClassNotlibro | período letivo ativo mais 365 dias | excluir detalhe; conservar somente agregado efetivamente anonimizado se houver finalidade aprovada | aprovado para homologação |
+| cópia local do navegador | até exclusão pelo estudante ou limpeza institucional do dispositivo | limpar chaves locais e operações pendentes | proposta |
+| marcações de exclusão e versões antigas de sincronização | 90 dias após a última sincronização confirmada | compactar definitivamente | proposta |
+| backup operacional | 90 dias em rotação | sobrescrever automaticamente | aprovado para homologação |
 
 Não se aplica retenção automática a um dado envolvido em incidente, contestação, obrigação legal ou solicitação em atendimento. A exceção deve possuir responsável, motivo, escopo e data de revisão.
 
-## 6. Direitos e procedimentos
+## 6. Entendendo os parâmetros aprovados
+
+Esta seção explica em linguagem simples o que foi decidido para a homologação. Os parâmetros não são todos a mesma coisa: **retenção** define por quanto tempo um dado permanece; **backup** define por quanto tempo uma cópia de segurança é guardada; **RPO** indica quanto dado recente pode ser perdido; **RTO** indica em quanto tempo se pretende restabelecer o serviço.
+
+### 6.1. Cadernos: período letivo mais 365 dias
+
+**O que é:** o caderno reúne destaques, comentários, post-its e desenhos particulares que o estudante produziu sobre uma aula.
+
+**Para que serve o prazo:** permite que o estudante retome o material depois do encerramento da disciplina, consulte anotações no período seguinte e tenha tempo para exportar seu conteúdo antes da exclusão.
+
+**Valor aprovado:** o caderno permanece durante todo o período letivo e por mais **365 dias** depois de seu encerramento.
+
+**Quando começa a contar:** a contagem começa na data oficial de encerramento do período letivo ou da oferta da turma, não na data do último acesso do estudante.
+
+**Exemplo:** se o período letivo terminar em 20 de dezembro de 2026, o prazo adicional termina em 20 de dezembro de 2027. Depois disso, o estado remoto do caderno e suas operações relacionadas poderão ser excluídos, salvo exceção formalmente registrada.
+
+**O que ainda precisa ser implementado:** identificação confiável da data de encerramento da turma, aviso prévio, exportação pelo estudante e rotina segura de exclusão.
+
+### 6.2. Eventos detalhados: período letivo mais 365 dias
+
+**O que são:** registros de interação, como início de sessão, tempo ativo estimado, criação ou exclusão de um destaque, reprodução de vídeo e abertura de recurso. Eles não devem conter o texto privado das anotações ou dos post-its.
+
+**Para que servem:** permitem formar relatórios pedagógicos, conferir o funcionamento do piloto e compreender como os recursos foram utilizados.
+
+**Valor aprovado:** permanecem durante o período letivo e por mais **365 dias**.
+
+**Quando começa a contar:** utiliza a mesma data oficial de encerramento aplicada ao caderno.
+
+**Ao final:** o detalhe identificável deve ser excluído. Somente um agregado efetivamente anonimizado poderá permanecer quando houver finalidade aprovada.
+
+**Atenção:** tempo ativo é uma estimativa baseada em página visível e interação recente. Não comprova leitura, aprendizagem ou presença contínua.
+
+### 6.3. Auditoria do ClassClavis: 18 meses
+
+**O que é:** histórico de decisões de segurança, como autorização permitida ou recusada, emissão e revogação de licença, uso de código e alteração administrativa.
+
+**Para que serve:** investigar incidentes, explicar por que um acesso foi concedido ou negado e demonstrar que ações administrativas foram registradas.
+
+**Valor aprovado:** **18 meses** a partir da data de cada evento.
+
+**Ao final:** o evento deve ser excluído ou transformado em informação sem identificação quando isso ainda tiver finalidade legítima. Eventos ligados a incidente ou obrigação formal podem permanecer durante a exceção documentada.
+
+**O que a auditoria não deve guardar:** senha, código de uso único em texto aberto, token, chave secreta, comentário, post-it, desenho ou conteúdo pedagógico privado.
+
+### 6.4. Backups: 90 dias
+
+**O que são:** cópias de segurança usadas para recuperar o sistema depois de falha, corrupção de banco, erro operacional ou incidente.
+
+**Para que servem:** permitem voltar a um estado anterior conhecido quando a base principal não puder ser utilizada com segurança.
+
+**Valor aprovado:** backups diários em rotação por **90 dias**. A cópia mais antiga deve expirar automaticamente quando completar esse prazo.
+
+**Consequência importante:** um dado excluído da base ativa pode continuar dentro de uma cópia de segurança até que ela complete 90 dias. O backup não deve ser consultado como banco comum nem usado para reintroduzir deliberadamente um dado já excluído. Se uma restauração legítima recuperar dados que deveriam estar apagados, a rotina de exclusão deve ser reaplicada.
+
+**Proteções necessárias:** criptografia, acesso restrito, inventário das cópias, data de expiração e teste periódico de restauração. Backups nunca devem ir para Git ou para links públicos.
+
+### 6.5. RPO: perda máxima de 24 horas
+
+**O que significa:** `RPO` é a sigla de *Recovery Point Objective*, ou objetivo de ponto de recuperação. Ele responde: **até quanto trabalho recente pode ser perdido se for necessário restaurar uma cópia?**
+
+**Valor aprovado:** no máximo **24 horas** de alterações.
+
+**Exemplo:** se ocorrer uma falha na terça-feira às 15h, a recuperação deve utilizar uma cópia que, em condições normais, não seja anterior a segunda-feira às 15h.
+
+**Como atender:** realizar backup pelo menos uma vez ao dia e monitorar se a cópia terminou corretamente. Fazer backup diário sem verificar falhas não garante o RPO.
+
+### 6.6. RTO: restauração em até dois dias úteis
+
+**O que significa:** `RTO` é a sigla de *Recovery Time Objective*, ou objetivo de tempo de recuperação. Ele responde: **quanto tempo o serviço pode levar para voltar depois que a recuperação for formalmente iniciada?**
+
+**Valor aprovado:** até **dois dias úteis**.
+
+**Exemplo:** se uma restauração for iniciada na segunda-feira útil, o objetivo é concluir a recuperação e a validação até quarta-feira. Feriados e fins de semana não entram na contagem.
+
+**O que significa “voltar”:** não basta o servidor responder. É necessário conferir banco, esquema, autenticação, autorizações e isolamento dos dados antes de liberar novamente o serviço.
+
+**Limite:** trata-se de um objetivo operacional para homologação, não de promessa absoluta. Dependências externas e incidentes graves devem ser registradas quando impedirem o cumprimento.
+
+### 6.7. Agregados anonimizados após o expurgo
+
+**O que são:** totais ou estatísticas que não permitem identificar uma pessoa, como quantidade geral de sessões por período ou uso total de uma ferramenta.
+
+**Decisão aprovada:** agregados podem permanecer depois da exclusão do detalhe somente quando forem **efetivamente anonimizados** e existir finalidade aprovada.
+
+**O que não basta:** retirar nome e e-mail não torna automaticamente um dado anônimo. Um registro com turma, horário, atividade rara e apenas um estudante ainda pode permitir reidentificação.
+
+**Proteções necessárias:** remover identificadores, reduzir precisão de datas, evitar combinações raras, impedir filtros que isolem uma pessoa e adotar um limite mínimo de participantes antes de exibir resultados. O limite numérico mínimo ainda deverá ser definido antes da implementação.
+
+**Regra de segurança:** se houver dúvida razoável sobre a possibilidade de reconhecer alguém, o dado deve continuar sendo tratado como pessoal e seguir o prazo dos eventos detalhados.
+
+### 6.8. Resumo dos valores
+
+| Parâmetro | Valor aprovado | Em linguagem simples |
+|---|---:|---|
+| Cadernos | período letivo + 365 dias | guardar por um ano depois do fim da turma |
+| Eventos detalhados | período letivo + 365 dias | guardar o histórico detalhado pelo mesmo período |
+| Auditoria | 18 meses por evento | manter o histórico de segurança por um ano e meio |
+| Backups | 90 dias | manter cópias diárias em rotação por três meses |
+| RPO | 24 horas | em uma recuperação, perder no máximo um dia de alterações |
+| RTO | até 2 dias úteis | recuperar e validar o serviço em até dois dias úteis |
+| Agregados | sem prazo fixado, quando efetivamente anônimos | conservar apenas estatísticas que não identifiquem pessoas |
+
+## 7. Direitos e procedimentos
 
 ### Estudante
 
@@ -97,7 +199,7 @@ O docente pode consultar indicadores da própria turma quando a finalidade estiv
 
 O proprietário do ClassClavis administra identidades, licenças e auditoria. Esse papel não concede acesso automático ao conteúdo privado do ClassNotlibro. Operações de exportação ou exclusão em lote devem exigir confirmação, cópia anterior quando cabível e registro de auditoria sem conteúdo privado.
 
-## 7. Exclusão
+## 8. Exclusão
 
 1. revogar sessões e concessões antes de remover dados operacionais;
 2. identificar exatamente instituição, turma, atividade, usuário e período envolvidos;
@@ -110,12 +212,12 @@ O proprietário do ClassClavis administra identidades, licenças e auditoria. Es
 
 O botão atual de limpeza do ClassNotlibro remove o estado do estudante na atividade autenticada. A exclusão administrativa por turma ou período ainda não está implementada e não deve ser improvisada diretamente no banco.
 
-## 8. Cópia de segurança e recuperação
+## 9. Cópia de segurança e recuperação
 
 ### Proposta para homologação
 
 - backup diário dos bancos com dados mutáveis;
-- retenção rotativa de 30 dias;
+- retenção rotativa de 90 dias;
 - criptografia em trânsito e em repouso pelo provedor;
 - armazenamento fora de repositórios Git e sem links públicos;
 - acesso limitado ao responsável técnico designado;
@@ -135,7 +237,7 @@ Antes de migração de banco, exclusão em lote ou mudança de esquema, deve ser
 6. registrar resultado, perda estimada e medidas corretivas;
 7. eliminar cópias temporárias criadas durante o procedimento.
 
-## 9. Incidentes
+## 10. Incidentes
 
 Em suspeita de acesso indevido, perda, alteração ou exposição:
 
@@ -149,7 +251,7 @@ Em suspeita de acesso indevido, perda, alteração ou exposição:
 
 O canal e os responsáveis institucionais para incidentes ainda precisam ser definidos antes da produção. A ANPD mantém orientações para [comunicação de incidente de segurança](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis).
 
-## 10. Responsabilidades ainda não definidas
+## 11. Responsabilidades ainda não definidas
 
 Antes da produção, é necessário registrar:
 
@@ -162,7 +264,7 @@ Antes da produção, é necessário registrar:
 - fornecedores, localização do tratamento e condições contratuais;
 - aprovação para uso de nome, e-mail e indicadores em relatórios docentes.
 
-## 11. Plano de implementação
+## 12. Plano de implementação
 
 ### Etapa 1 — sem exclusão automática
 
@@ -188,16 +290,16 @@ Antes da produção, é necessário registrar:
 - revisar acessibilidade e clareza dos avisos;
 - obter aprovação institucional antes de ampliar o piloto.
 
-## 12. Decisões necessárias
+## 13. Decisões registradas
 
-Esta minuta propõe, mas não aprova:
+Foram aprovados para homologação em 3 de dezembro de 2026:
 
-1. retenção do caderno por 180 dias após o período letivo;
+1. retenção do caderno por 365 dias após o período letivo;
 2. retenção de eventos detalhados pelo mesmo período;
-3. auditoria do ClassClavis por 12 meses;
-4. backups diários por 30 dias;
+3. auditoria do ClassClavis por 18 meses;
+4. backups diários em rotação por 90 dias;
 5. `RPO` de 24 horas e `RTO` de dois dias úteis;
-6. uso de agregados anonimizados após o expurgo do detalhe;
+6. permanência de agregados somente quando efetivamente anonimizados e protegidos contra reidentificação, inclusive em turmas pequenas;
 7. separação futura entre conteúdo privado, indicadores do ClassSaga e evidências do ClassGradus.
 
-Até aprovação, continuam válidas as regras atuais de homologação: dados controlados, nenhuma ampliação para produção, nenhuma exclusão em lote e nenhuma nova coleta pelo ClassSaga ou ClassGradus.
+Continuam pendentes de decisão os prazos técnicos para desafios, sessões, convites, identificadores de entrega, licenças revogadas, cópias locais e compactação de versões antigas. Até a implementação e os testes, permanecem válidas as regras atuais: dados controlados, nenhuma ampliação para produção, nenhuma exclusão automática ou em lote e nenhuma nova coleta pelo ClassSaga ou ClassGradus.
