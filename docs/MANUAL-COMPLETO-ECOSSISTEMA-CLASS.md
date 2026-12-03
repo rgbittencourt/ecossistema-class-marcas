@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.8.0
+**Versão do manual:** 1.9.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -24,16 +24,16 @@ Camadas complementares:
 
 | Ferramenta | Versão | Finalidade | Manual |
 |---|---:|---|---|
-| ClassAuthor | `1.22.0` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
-| ClassAtelier | `1.38.1` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
-| ClassAcervo | `1.7.1` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.9.1` | Integrar publicações ao Moodle e LTI | [Abrir](https://github.com/rgbittencourt/classpuente#readme) |
-| ClassNotlibro | `0.4.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
-| ClassSaga | `0.6.1` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.21.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassAuthor | `1.22.1` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
+| ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
+| ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassPuente | `0.10.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassNotlibro | `0.6.0` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
+| ClassClavis | `0.27.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.14.1` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | `0.15.0` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -85,7 +85,24 @@ O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não admini
 
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. A exigência da concessão será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
 
-## 9. Administração de acessos no ClassClavis
+## 9. Autorização de atividades ClassNotlibro
+
+A habilitação do caderno pertence à atividade preparada pelo ClassAtelier, publicada pelo ClassAcervo e instalada pelo ClassPuente. O estudante continua sendo identificado pelo Moodle através do LTI; ele não precisa apresentar uma licença individual a cada anotação.
+
+Para uma atividade nova:
+
+1. o ClassAtrium solicita ao ClassClavis uma concessão de cinco minutos, limitada ao público `classpuente` e à capacidade `activity.configure`;
+2. o ClassPuente entrega essa concessão localmente à Extensão ClassPuente, sem colocá-la no endereço do Moodle;
+3. a extensão cria um identificador único da atividade e solicita ao ClassClavis uma concessão persistente `notebook.enable`;
+4. `class_activity_id` e `classclavis_grant` são gravados como parâmetros personalizados da ferramenta externa;
+5. o Moodle inclui os parâmetros no lançamento LTI assinado;
+6. o ClassNotlibro revalida a concessão diretamente no ClassClavis antes de criar a sessão do estudante.
+
+ClassSaga e ClassGradus são consumidores posteriores e independentes. O ClassSaga pode receber indicadores autorizados e o ClassGradus somente evidências avaliativas explicitamente definidas. Habilitar o ClassNotlibro não concede a nenhum deles acesso automático a textos privados, post-its ou desenhos.
+
+Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` durante a homologação. A migração deve ser explícita e testada em curso-laboratório antes de qualquer alteração em uma sala de produção.
+
+## 10. Administração de acessos no ClassClavis
 
 O proprietário global pode editar, suspender, reativar ou revogar registros sem apagar o histórico de auditoria. O próprio proprietário é protegido: possui acesso global, integral e sem vencimento, não depende de licença e não pode ser suspenso pela interface.
 

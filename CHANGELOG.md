@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.9.0] — 2026-12-03
+
+### Atualizado
+
+- versões sincronizadas para ClassClavis `0.27.0`, ClassAtrium `0.15.0`, ClassPuente `0.10.0` e ClassNotlibro `0.6.0`;
+- fluxo de concessão curta `activity.configure` entre ClassAtrium, ClassClavis e ClassPuente documentado;
+- emissão segura de `class_activity_id` e `classclavis_grant` dentro do formulário Moodle registrada;
+- responsabilidades posteriores de ClassSaga e ClassGradus separadas do conteúdo privado do ClassNotlibro.
+
 ## [1.8.0] — 2026-12-02
 
 ### Atualizado
