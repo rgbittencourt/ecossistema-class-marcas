@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.10.1
+**Versão do manual:** 1.11.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -61,6 +61,8 @@ O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Int
 - credenciais e tokens nunca devem aparecer em URLs públicas, repositórios ou relatórios;
 - coleta de eventos deve ser mínima, explicável e vinculada a uma finalidade pedagógica;
 - exclusão, retenção e manutenção devem ser documentadas por aplicação.
+
+O inventário técnico, os prazos propostos para homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). O documento é uma minuta: não substitui aprovação institucional e não autoriza coleta nova.
 
 ## 7. Manutenção deste manual
 

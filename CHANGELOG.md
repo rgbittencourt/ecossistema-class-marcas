@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.11.0] — 2026-12-03
+
+### Adicionado
+
+- inventário de dados atuais do ClassClavis e do ClassNotlibro;
+- minuta central de privacidade, retenção, exclusão, backup, recuperação e incidentes;
+- prazos operacionais propostos para a homologação, explicitamente pendentes de aprovação;
+- separação entre conteúdo privado, indicadores do ClassSaga e evidências do ClassGradus;
+- plano de implementação sem exclusão automática ou ampliação de coleta nesta etapa.
+
 ## [1.10.1] — 2026-12-03
 
 ### Adicionado
