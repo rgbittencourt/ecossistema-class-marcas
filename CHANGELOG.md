@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.13.0] — 2026-12-03
+
+### Adicionado
+
+- ClassNotlibro sincronizado com a versão `0.8.0`;
+- exclusão antecipada do próprio caderno pelo estudante, limitada à atividade da sessão LTI autenticada e protegida pela confirmação literal `EXCLUIR MEU CADERNO`;
+- comprovante mínimo de exclusão por 18 meses, sem texto privado, post-it, desenho ou token;
+- evidência da validação real na atividade oculta `144412`: mensagem de sucesso e contadores zerados mesmo após recarregar.
+
+### Alterado
+
+- pendências da política reduzidas ao aviso prévio e à exclusão administrativa por turma ou período; a exclusão individual pelo titular já está implementada e validada.
+
 ## [1.12.1] — 2026-12-03
 
 ### Atualizado
