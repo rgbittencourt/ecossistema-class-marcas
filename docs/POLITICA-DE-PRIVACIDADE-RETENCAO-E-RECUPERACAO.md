@@ -44,6 +44,8 @@ A proposta segue os princípios de finalidade, adequação, necessidade, transpa
 
 O ClassClavis não possui campos para comentários, post-its ou escrita manuscrita. O ClassNotlibro mantém o texto privado no estado individual; relatórios exibem contagens, localização pedagógica e eventos, mas não o texto interno das anotações e post-its.
 
+**Contrato ClassSaga em preparação:** a versão `0.8.0` limita o contrato a indicadores explicitamente permitidos, descarta campos desconhecidos, texto destacado e URLs completas, rejeita e-mail como identidade pseudônima e reserva tentativas, evidências e notas ao futuro contrato do ClassGradus. A implementação não cria rota de ingestão nem armazenamento: `collectionEnabled` permanece `false`. Antes de qualquer coleta real, continuam pendentes de aprovação o conjunto inicial de eventos, o limiar de anonimização, o tratamento de turmas pequenas e os responsáveis pelos relatórios nominais.
+
 ## 4. Classificação
 
 | Classe | Exemplos | Regra principal |

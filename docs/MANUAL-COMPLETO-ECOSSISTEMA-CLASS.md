@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.19.1
+**Versão do manual:** 1.19.2
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -22,18 +22,18 @@ Camadas complementares:
 
 ## 2. Ferramentas, versões e manuais
 
-| Ferramenta | Versão | Finalidade | Manual |
-|---|---:|---|---|
-| ClassAuthor | `1.22.1` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
-| ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
-| ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.11.2` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.12.1` | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
-| ClassSaga | `0.6.3` publicada; `0.7.0` em preparação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
-| ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
-| ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
-| ClassAtrium | `0.15.1` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| Ferramenta | Versão | Situação | Finalidade | Manual |
+|---|---:|---|---|---|
+| ClassAuthor | `1.22.1` | Em produção | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
+| ClassAtelier | `1.38.2` | Em produção | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
+| ClassAcervo | `1.7.3` | Em produção | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassNotlibro | `0.12.1` | Em produção | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassSaga | demonstração `0.6.3`; backend inicial `0.7.0`; contrato `0.8.0` em preparação | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
+| ClassClavis | `0.30.0` | Em produção | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
+| ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
+| ClassAtrium | `0.15.1` | Em produção | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -42,8 +42,8 @@ Camadas complementares:
 3. O **ClassAcervo** organiza o curso, publica os arquivos no GitHub e preserva os projetos editáveis.
 4. O **ClassPuente** prepara a integração com a sala Moodle, inclusive LTI quando necessário.
 5. O estudante acessa a aula. Se habilitado, o **ClassNotlibro** mantém suas anotações privadas.
-6. Interações pedagógicas alimentam o **ClassSaga**, sempre respeitando as regras de privacidade.
-7. Atividades criadas no **ClassElenchos** e administradas pelo **ClassGradus** completam o ciclo avaliativo.
+6. Futuramente, indicadores pedagógicos autorizados poderão alimentar o **ClassSaga**, que ainda está no início da implementação.
+7. O **ClassElenchos**, já em produção, cria exercícios e quizzes; a administração posterior pelo **ClassGradus** ainda está no início da implementação.
 8. O **ClassClavis** controla quem pode acessar cada ferramenta; o **ClassAtrium** apresenta somente o que foi autorizado.
 
 ## 4. Versionamento

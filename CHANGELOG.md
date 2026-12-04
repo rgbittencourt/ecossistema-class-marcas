@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.19.2] — 2026-12-03
+
+### Documentado
+
+- ClassSaga `0.7.0` registrado como publicado e contrato minimizado `0.8.0` como preparação local;
+- separação explícita entre indicadores do ClassSaga e eventos avaliativos do ClassGradus;
+- ingestão, armazenamento e limiar de anonimização mantidos pendentes de aprovação.
+- situação corrigida: oito ferramentas em produção; somente ClassSaga e ClassGradus no início da implementação.
+
 ## [1.19.1] — 2026-12-03
 
 ### Documentado
