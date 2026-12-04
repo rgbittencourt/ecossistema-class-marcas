@@ -111,6 +111,12 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Proteções da simulação:** acesso exclusivo do docente da turma; escopo fixo na atividade autenticada; comprovantes antigos de exclusão fora da contagem operacional; nenhuma identificação de estudante; nenhum texto, post-it ou desenho; e ausência completa de rota administrativa destrutiva.
 
+**Cadastro confiável de datas:** desde o ClassNotlibro `0.11.0`, o `period_end` válido recebido dentro do lançamento LTI assinado é persistido em registro técnico separado, usando um usuário interno reservado que não representa pessoa. A simulação consulta esse cadastro. Não existe edição manual; data inválida rejeita o lançamento e atividade sem data não recebe registro.
+
+**Dados do cadastro:** curso, recurso LTI, identificador Class opcional, fim do período, data-limite, origem `signed_lti_custom_parameter` e data de registro. O cadastro não guarda identidade de estudante, conteúdo do caderno ou eventos pessoais e não entra nos relatórios pedagógicos.
+
+**Validação realizada:** a atividade oculta `144412`, no curso-laboratório `2695`, registrou o recurso `447`, o identificador `classnotlibro:1296e8dc-e2c2-4b06-86b8-68e4c7736980`, fim do período em `20/12/2026` e data-limite em `20/12/2027`, com origem mostrada como **LTI assinado**.
+
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
 **O que são:** registros de interação, como início de sessão, tempo ativo estimado, criação ou exclusão de um destaque, reprodução de vídeo e abertura de recurso. Eles não devem conter o texto privado das anotações ou dos post-its.

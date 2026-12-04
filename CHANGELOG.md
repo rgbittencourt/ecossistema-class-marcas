@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.16.0] — 2026-12-03
+
+### Adicionado
+
+- ClassNotlibro sincronizado com a versão `0.11.0`;
+- cadastro persistente de datas por atividade alimentado somente por lançamento LTI assinado;
+- consulta docente somente leitura e separada dos cadernos dos estudantes;
+- validação real do recurso `447`, com fim do período em `20/12/2026` e data-limite em `20/12/2027`.
+
+### Segurança
+
+- documentação registra ausência de edição manual, rejeição de datas inválidas e separação completa entre o cadastro técnico e o conteúdo privado.
+
 ## [1.15.0] — 2026-12-03
 
 ### Adicionado
