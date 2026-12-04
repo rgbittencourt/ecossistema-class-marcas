@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.17.0
+**Versão do manual:** 1.18.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -27,7 +27,7 @@ Camadas complementares:
 | ClassAuthor | `1.22.1` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.11.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassPuente | `0.11.2` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.1` | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
@@ -120,14 +120,14 @@ Para uma atividade nova:
 
 ClassSaga e ClassGradus são consumidores posteriores e independentes. O ClassSaga pode receber indicadores autorizados e o ClassGradus somente evidências avaliativas explicitamente definidas. Habilitar o ClassNotlibro não concede a nenhum deles acesso automático a textos privados, post-its ou desenhos.
 
-Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` até uma migração explícita. Desde a Extensão ClassPuente `0.5.5`, o professor pode abrir a configuração da ferramenta externa e usar **Migrar autorização com ClassPuente**. A extensão:
+Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` até uma migração explícita. Desde a Extensão ClassPuente `0.6.2`, o professor pode abrir a configuração da ferramenta externa e usar **Migrar atividade com ClassPuente** ou **Adicionar data com ClassPuente**. A extensão:
 
 1. recusa configurações parciais ou ambíguas;
-2. acrescenta somente `class_activity_id` e `classclavis_grant` aos parâmetros personalizados;
+2. acrescenta `class_activity_id`, `classclavis_grant` e `period_end` quando faltam autorização e data, ou somente `period_end` quando a autorização já existe;
 3. preserva nome, conteúdo, notas, visibilidade e parâmetros anteriores;
 4. deixa o salvamento final sob controle do professor no formulário Moodle.
 
-O procedimento foi validado na atividade oculta `141901` do curso-laboratório `LAB-CADERNO-LTI-TGE-2026`. O ClassNotlibro abriu incorporado, a auditoria registrou a emissão e a verificação da autorização, e o curso de produção `PCT0111` não foi acessado.
+O procedimento foi validado na atividade oculta `141901` do curso-laboratório `LAB-CADERNO-LTI-TGE-2026`. A Extensão `0.6.2` preservou o nome e a autorização, acrescentou exatamente um `period_end=2026-12-20` e deixou o salvamento sob confirmação do professor. Após salvar, o ClassNotlibro abriu incorporado e registrou o recurso LTI `430`, o identificador estável `classnotlibro:moodle-ifsc-edu-br:cm-141901` e o prazo até `20/12/2027`. A simulação consolidada passou de sete para seis atividades sem data oficial, com zero elegíveis e zero remoções. O curso de produção `PCT0111` não foi acessado.
 
 ## 10. E-mail transacional na homologação
 

@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.18.0] — 2026-12-03
+
+### Adicionado
+
+- ClassPuente sincronizado com `0.11.2` e Extensão ClassPuente com `0.6.2`;
+- migração controlada de `period_end` para atividades legadas já autorizadas;
+- validação real da atividade oculta `141901`, recurso LTI `430`, com prazo até `20/12/2027`.
+
+### Segurança
+
+- parâmetros e autorização existentes preservados, data validada e salvamento mantido sob confirmação do professor;
+- pendências sem data reduzidas de sete para seis, com zero exclusões.
+
 ## [1.17.0] — 2026-12-03
 
 ### Adicionado
