@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.23.0] — 2026-12-04
+
+### Adicionado
+
+- cartão NFC de acesso ao Ecossistema Class em dois modelos (A, azul-marinho Class; B, grafite INOVALAB), frente e verso, em `cartoes/ecossistema-class/`;
+- PDF de 4 páginas pronto para a gráfica, com 2 mm de sangria, e PNGs a 300 dpi no tamanho final e com sangria;
+- instruções para a gráfica (especificação, ordem das páginas, mensagem pronta e perguntas antes do pedido) no `LEIA-ME.md` do cartão;
+- gerador `fonte/cartoes.py` e código das faces em `cartoes/fonte/`.
+
 ## [1.22.0] — 2026-12-04
 
 ### Implementado

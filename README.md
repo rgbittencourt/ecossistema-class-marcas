@@ -27,6 +27,7 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 | [`ferramentas/classclavis/`](ferramentas/classclavis/) | Pacote completo de implementação do ClassClavis: favicon, ícones de app e PWA, manifesto, logos em todas as versões, tokens e manual (`LEIA-ME.md`) |
 | [`ferramentas/classatrium/`](ferramentas/classatrium/) | Pacote completo de implementação do ClassAtrium, no mesmo formato |
 | [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis e do ClassAtrium (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
+| [`cartoes/ecossistema-class/`](cartoes/ecossistema-class/) | Cartão NFC de acesso ao Ecossistema Class, modelos A e B: PDF pronto para a gráfica (com sangria), PNGs a 300 dpi e as [instruções para a gráfica](cartoes/ecossistema-class/LEIA-ME.md). Em `cartoes/fonte/`, o código de cada face |
 | [`fonte/`](fonte/) | Os geradores que produzem todos os arquivos acima |
 
 Documentos centrais:
@@ -67,5 +68,6 @@ Os scripts de `fonte/` rodam no Windows com Git Bash e PowerShell, e precisam do
 - `fonte/classclavis/` e `fonte/classatrium/`: `simbolo.sh` desenha o símbolo, `gerar.sh` produz os SVGs e `entrega.sh` monta o pacote. `contornos.py` converte texto em contornos e `ico.ps1` monta o `favicon.ico`.
 - `fonte/classatrium/ecossistema.py`: gera as marcas das dez ferramentas e o catálogo.
 - `fonte/pranchas.py`: renderiza as pranchas de `pranchas/fonte/` como PNG.
+- `fonte/cartoes.py`: gera as artes do cartão NFC do Ecossistema Class (PNG a 300 dpi e PDF para a gráfica) a partir de `cartoes/fonte/`.
 
 Os scripts foram escritos para a estrutura de pastas em que foram criados. Para rodá-los a partir deste repositório, pode ser preciso ajustar os caminhos.
