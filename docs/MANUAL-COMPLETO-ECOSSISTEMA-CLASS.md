@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.20.2
+**Versão do manual:** 1.21.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -27,13 +27,13 @@ Camadas complementares:
 | ClassAuthor | `1.22.1` | Em produção | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.2` | Em produção | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Em produção | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassPuente | publicada `0.11.2`; preparação local `0.12.0` | Em produção, com CAPA protegida em preparação | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | publicada `0.31.1`; preparação local `0.31.2` | Em produção, com catálogo corrigido em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | publicada `0.31.2`; preparação local `0.32.0` | Em produção, com validação de CAPAS em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | publicada `0.16.1`; preparação local `0.16.2` | Em produção, com card próprio corrigido em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | publicada `0.16.2`; preparação local `0.16.3` | Em produção, com catálogo sincronizado em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -110,6 +110,8 @@ O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não admini
 O usuário proprietário constitui a única exceção à validade temporal dos códigos pessoais: seu acesso ao ClassAtrium é global e sem vencimento. O segredo continua armazenado somente como hash, não pode ser recuperado em texto e permanece revogável. Professores e todas as demais pessoas continuam com data obrigatória.
 
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. O gateway de lançamento protege a entrada pelo ClassAtrium, mas não torna privada uma aplicação hospedada publicamente no GitHub Pages ou na Vercel. A proteção definitiva exige que cada ferramenta consuma e valide a concessão antes de liberar operações sensíveis. Essa exigência será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
+
+O ClassPuente é a primeira ferramenta integrada a essa segunda etapa. Sua CAPA apresenta a concessão curta ao ClassClavis e somente libera as funções de integração depois de confirmar assinatura, prazo, público, capacidade e licença vigente. O link direto mostra apenas a portaria. A extensão ainda realiza uma segunda validação antes de solicitar autorizações persistentes para atividades.
 
 ## 9. Autorização de atividades ClassNotlibro
 

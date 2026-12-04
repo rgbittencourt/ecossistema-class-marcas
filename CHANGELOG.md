@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.21.0] — 2026-12-04
+
+### Implementado
+
+- ClassPuente definido como primeira CAPA protegida pelo ClassClavis;
+- acesso direto limitado à portaria, com retorno ao ClassAtrium;
+- validação de assinatura, prazo, público, capacidade e licença vigente antes de liberar a interface;
+- segunda validação preservada nas operações sensíveis da extensão.
+
 ## [1.20.2] — 2026-12-03
 
 ### Corrigido
