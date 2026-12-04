@@ -123,6 +123,8 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Migração controlada de legado:** a Extensão ClassPuente `0.6.2` permite acrescentar `period_end` no formulário de uma atividade antiga, inclusive quando a autorização já existe. A data é validada, parâmetros anteriores são preservados e o Moodle não salva sem confirmação explícita do professor. Na validação da atividade oculta `141901`, o recurso `430` passou a ter data assinada e prazo até `20/12/2027`; as pendências sem data caíram de sete para seis, sem exclusão de dados.
 
+**Migração concluída no laboratório:** após autorização explícita, as outras seis atividades do curso-laboratório receberam a mesma data oficial. Os oito recursos `430`–`435`, `446` e `447` passaram a constar no cadastro assinado, todos dentro do prazo até `20/12/2027`. A simulação final confirmou zero pendências de data, zero dados elegíveis e zero remoções. O curso de produção não foi acessado.
+
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
 **O que são:** registros de interação, como início de sessão, tempo ativo estimado, criação ou exclusão de um destaque, reprodução de vídeo e abertura de recurso. Eles não devem conter o texto privado das anotações ou dos post-its.

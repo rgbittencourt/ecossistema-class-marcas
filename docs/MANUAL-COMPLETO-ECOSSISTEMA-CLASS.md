@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.18.0
+**Versão do manual:** 1.19.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -128,6 +128,10 @@ Atividades criadas antes desse contrato permanecem identificadas como `legacy_un
 4. deixa o salvamento final sob controle do professor no formulário Moodle.
 
 O procedimento foi validado na atividade oculta `141901` do curso-laboratório `LAB-CADERNO-LTI-TGE-2026`. A Extensão `0.6.2` preservou o nome e a autorização, acrescentou exatamente um `period_end=2026-12-20` e deixou o salvamento sob confirmação do professor. Após salvar, o ClassNotlibro abriu incorporado e registrou o recurso LTI `430`, o identificador estável `classnotlibro:moodle-ifsc-edu-br:cm-141901` e o prazo até `20/12/2027`. A simulação consolidada passou de sete para seis atividades sem data oficial, com zero elegíveis e zero remoções. O curso de produção `PCT0111` não foi acessado.
+
+Depois dessa validação individual, houve autorização explícita para migrar as seis atividades restantes do curso-laboratório: `141907`, `141908`, `141909`, `141910`, `141911` e `144396`. Cada formulário foi inspecionado, recebeu exatamente um `period_end=2026-12-20`, preservou nome e parâmetros anteriores e abriu o ClassNotlibro após salvar. As cinco atividades antigas sem autorização receberam uma autorização própria; a atividade `144396` preservou a autorização existente.
+
+Ao final, o cadastro assinado continha os oito recursos LTI `430`, `431`, `432`, `433`, `434`, `435`, `446` e `447`, todos dentro do prazo até `20/12/2027`. A simulação consolidada mostrou **zero atividades sem data oficial**, **zero atividades ou cadernos elegíveis** e **zero remoções**. O curso de produção não foi acessado.
 
 ## 10. E-mail transacional na homologação
 

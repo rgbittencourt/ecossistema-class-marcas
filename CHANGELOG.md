@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.19.0] — 2026-12-03
+
+### Validado
+
+- migração das seis atividades restantes do curso-laboratório com `period_end=2026-12-20`;
+- cadastro assinado completo para os recursos LTI `430`–`435`, `446` e `447`;
+- simulação consolidada final com zero atividades sem data oficial, zero elegíveis e zero remoções.
+
+### Segurança
+
+- migração executada somente após autorização explícita e limitada ao curso-laboratório;
+- nomes, parâmetros existentes e autorizações válidas foram preservados; o curso de produção não foi acessado.
+
 ## [1.18.0] — 2026-12-03
 
 ### Adicionado
