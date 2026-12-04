@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.20.0] — 2026-12-03
+
+### Implementado e documentado
+
+- contrato do gateway de lançamento entre ClassAtrium `0.16.0` e ClassClavis `0.31.0`;
+- nova decisão de licença a cada abertura de card, com URL oficial escolhida no servidor e concessão assinada de cinco minutos;
+- distinção explícita entre proteger o fluxo pelo portal e bloquear uma origem pública;
+- implantação gradual registrada: cada ferramenta ainda deverá validar a concessão antes de liberar suas operações sensíveis.
+
 ## [1.19.4] — 2026-12-03
 
 ### Corrigido

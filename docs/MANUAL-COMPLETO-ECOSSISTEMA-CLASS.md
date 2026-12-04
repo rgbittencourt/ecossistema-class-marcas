@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.19.4
+**Versão do manual:** 1.20.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,10 +30,10 @@ Camadas complementares:
 | ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.30.0` | Em produção | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | publicada `0.30.0`; preparação local `0.31.0` | Em produção, com gateway em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | `0.15.1` | Em produção | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | publicada `0.15.1`; preparação local `0.16.0` | Em produção, com gateway em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -62,7 +62,7 @@ O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Int
 - coleta de eventos deve ser mínima, explicável e vinculada a uma finalidade pedagógica;
 - exclusão, retenção e manutenção devem ser documentadas por aplicação.
 
-O inventário técnico, os prazos da homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). Todos os parâmetros da tabela foram aprovados para homologação. No ClassClavis `0.30.0`, somente desafios de login encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias podem ser expurgados, sempre por operação manual autenticada, confirmação explícita e backup anterior. As demais categorias permanecem em simulação. Não existe exclusão automática agendada. O documento não substitui aprovação institucional para produção e não autoriza coleta nova.
+O inventário técnico, os prazos da homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). Todos os parâmetros da tabela foram aprovados para homologação. No ClassClavis, somente desafios de login encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias podem ser expurgados, sempre por operação manual autenticada, confirmação explícita e backup anterior. As demais categorias permanecem em simulação. Não existe exclusão automática agendada. O documento não substitui aprovação institucional para produção e não autoriza coleta nova.
 
 O estudante não acessa ferramentas do Ecossistema Class. Ele assiste à aula no Moodle e, quando o professor habilita o ClassNotlibro, usa somente o caderno incorporado. A exportação JSON existente em versões anteriores foi removida no ClassNotlibro `0.12.2`.
 
@@ -97,13 +97,17 @@ O fluxo pessoal de homologação adotado é:
 3. a pessoa informa o código na capa do **ClassAtrium**;
 4. o ClassClavis valida situação e prazo e emite uma concessão assinada de curta duração;
 5. o ClassAtrium apresenta somente as ferramentas autorizadas;
-6. decisões permitidas e negadas são registradas para auditoria, sem armazenar senhas, conteúdo pedagógico ou textos privados.
+6. ao clicar em um card, o ClassAtrium solicita um novo lançamento ao ClassClavis;
+7. o ClassClavis recalcula a licença, escolhe o endereço oficial no catálogo central e emite uma concessão de cinco minutos destinada somente àquela ferramenta;
+8. decisões permitidas e negadas são registradas para auditoria, sem armazenar senhas, conteúdo pedagógico ou textos privados.
+
+O navegador não escolhe o endereço final: ele recebe do ClassClavis a URL oficial depois da nova decisão. A concessão é levada no fragmento do endereço, parte que não é enviada ao servidor de hospedagem, e deve ser retirada imediatamente pela aplicação de destino.
 
 Na homologação, o cadastro de acesso separa o **e-mail de identidade**, usado para reconhecimento institucional e licenças por domínio, do **e-mail de entrega**, usado somente para receber o código. Isso permite testar pessoas e permissões diferentes encaminhando todos os códigos para um único endereço controlado pelo proprietário. Em produção, os dois endereços normalmente serão iguais.
 
 O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não administra salas, turmas, aulas, avaliações, notas, anotações ou relatórios pedagógicos: controla exclusivamente quem pode acessar quais ferramentas e até quando.
 
-Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. A exigência da concessão será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
+Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. O gateway de lançamento protege a entrada pelo ClassAtrium, mas não torna privada uma aplicação hospedada publicamente no GitHub Pages ou na Vercel. A proteção definitiva exige que cada ferramenta consuma e valide a concessão antes de liberar operações sensíveis. Essa exigência será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
 
 ## 9. Autorização de atividades ClassNotlibro
 
