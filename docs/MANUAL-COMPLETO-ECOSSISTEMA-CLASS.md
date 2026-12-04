@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.19.2
+**Versão do manual:** 1.19.3
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -29,7 +29,7 @@ Camadas complementares:
 | ClassAcervo | `1.7.3` | Em produção | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.1` | Em produção | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
-| ClassSaga | demonstração `0.6.3`; backend inicial `0.7.0`; contrato `0.8.0` em preparação | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
+| ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.30.0` | Em produção | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
@@ -119,6 +119,8 @@ Para uma atividade nova:
 6. o ClassNotlibro revalida a concessão diretamente no ClassClavis antes de criar a sessão do estudante.
 
 ClassSaga e ClassGradus são consumidores posteriores e independentes. O ClassSaga pode receber indicadores autorizados e o ClassGradus somente evidências avaliativas explicitamente definidas. Habilitar o ClassNotlibro não concede a nenhum deles acesso automático a textos privados, post-its ou desenhos.
+
+O ClassSaga é exclusivamente docente. Estudantes nunca recebem sessão, tela, rota ou capacidade nessa ferramenta. Durante o prazo operacional, somente professor ou tutor com papel docente válido na própria turma pode consultar relatórios. Depois da retenção, agregados somente podem permanecer com pelo menos dez estudantes distintos; recortes internos exigem cinco e não podem permitir dedução por diferença. A aprovação desses parâmetros não ativa coleta nem armazenamento.
 
 Atividades criadas antes desse contrato permanecem identificadas como `legacy_unverified` até uma migração explícita. Desde a Extensão ClassPuente `0.6.2`, o professor pode abrir a configuração da ferramenta externa e usar **Migrar atividade com ClassPuente** ou **Adicionar data com ClassPuente**. A extensão:
 

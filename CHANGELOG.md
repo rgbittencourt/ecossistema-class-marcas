@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.19.3] — 2026-12-03
+
+### Aprovado
+
+- ClassSaga exclusivamente docente, sem sessão, tela ou rota para estudantes;
+- parâmetros conservadores do piloto, com mínimo de dez estudantes no agregado permanente e cinco em recortes internos;
+- atendimento aos direitos do estudante por canal institucional ou ferramenta de origem, sem acesso ao ClassSaga;
+- coleta, armazenamento e exclusão real mantidos desativados.
+
 ## [1.19.2] — 2026-12-03
 
 ### Documentado
