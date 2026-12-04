@@ -2,6 +2,13 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.19.1] — 2026-12-03
+
+### Documentado
+
+- ClassSaga `0.7.0` identificado como preparação local, sem confundi-lo com a versão `0.6.3` publicada;
+- continuidade preserva as dez ferramentas e não declara coleta real antes da aprovação das regras específicas.
+
 ## [1.19.0] — 2026-12-03
 
 ### Validado
