@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.12.0] — 2026-12-03
+
+### Atualizado
+
+- versões sincronizadas para ClassClavis `0.30.0`, ClassPuente `0.11.0` e ClassNotlibro `0.6.3`;
+- primeira etapa do expurgo real documentada como operação manual, autenticada, confirmada e limitada a desafios encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias;
+- backup anterior, execução com zero registros elegíveis e preservação integral da auditoria registrados;
+- demais categorias mantidas em `dry-run`, sem agendamento automático e dependentes de nova autorização explícita.
+
 ## [1.11.3] — 2026-12-03
 
 ### Atualizado

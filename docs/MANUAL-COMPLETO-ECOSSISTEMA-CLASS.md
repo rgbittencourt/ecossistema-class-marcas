@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.11.3
+**Versão do manual:** 1.12.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -27,10 +27,10 @@ Camadas complementares:
 | ClassAuthor | `1.22.1` | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.10.5` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.6.2` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassPuente | `0.11.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassNotlibro | `0.6.3` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.29.2` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Exercícios e quizzes | Em preparação |
 | ClassAtrium | `0.15.1` | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
@@ -62,7 +62,7 @@ O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Int
 - coleta de eventos deve ser mínima, explicável e vinculada a uma finalidade pedagógica;
 - exclusão, retenção e manutenção devem ser documentadas por aplicação.
 
-O inventário técnico, os prazos da homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). Todos os parâmetros da tabela foram aprovados para homologação. Os relatórios permanecem em simulação e nenhuma exclusão automática foi ativada. O documento não substitui aprovação institucional para produção e não autoriza coleta nova.
+O inventário técnico, os prazos da homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). Todos os parâmetros da tabela foram aprovados para homologação. No ClassClavis `0.30.0`, somente desafios de login encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias podem ser expurgados, sempre por operação manual autenticada, confirmação explícita e backup anterior. As demais categorias permanecem em simulação. Não existe exclusão automática agendada. O documento não substitui aprovação institucional para produção e não autoriza coleta nova.
 
 ## 7. Manutenção deste manual
 

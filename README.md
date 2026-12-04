@@ -33,7 +33,7 @@ Documentos centrais:
 
 - [`docs/MANUAL-COMPLETO-ECOSSISTEMA-CLASS.md`](docs/MANUAL-COMPLETO-ECOSSISTEMA-CLASS.md): percurso, versões e responsabilidades das ferramentas;
 - [`docs/ESTRATEGIA-DE-DOMINIO-E-EMAIL.md`](docs/ESTRATEGIA-DE-DOMINIO-E-EMAIL.md): recomendação de nome, registrador, DNS, remetente e governança para um futuro domínio próprio.
-- [`docs/POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md`](docs/POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md): inventário atual, prazos propostos, exclusão, backup, recuperação e decisões pendentes antes da produção.
+- [`docs/POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md`](docs/POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md): inventário atual, prazos aprovados para homologação, expurgo manual restrito, backup, recuperação e decisões pendentes antes da produção.
 
 Os pacotes `.zip` de implementação, prontos para enviar a quem vai aplicar a marca, estão na página de [Releases](../../releases).
 

@@ -183,6 +183,22 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Ao final:** excluir o registro da sessão e seu hash. A decisão de emissão ou revogação permanece apenas na auditoria pelo prazo próprio.
 
+#### 6.9.1. Como funciona o primeiro expurgo real
+
+O ClassClavis `0.30.0` implementa somente as duas categorias anteriores. O expurgo não roda sozinho em horário programado. O proprietário precisa estar autenticado, consultar os totais elegíveis, possuir uma cópia de segurança recente e confirmar expressamente a operação.
+
+Quando executado, o sistema:
+
+1. calcula a data de corte de 30 dias para desafios e de 90 dias para sessões;
+2. exclui apenas registros encerrados antes dessas datas;
+3. não exclui sessões ainda válidas, auditoria, pessoas, licenças, autorizações ou conteúdo pedagógico;
+4. registra na auditoria quantos desafios e quantas sessões foram removidos;
+5. não tenta automaticamente nenhuma outra categoria.
+
+Em 3 de dezembro de 2026, a primeira execução em homologação foi precedida por exportação do banco. Havia zero desafios e zero sessões elegíveis, de modo que nenhum registro foi apagado. A confirmação do painel e uma verificação operacional quase simultânea geraram dois eventos de auditoria, ambos com zero exclusões. Os dois foram preservados porque representam fielmente o que ocorreu e não expõem conteúdo privado.
+
+Se uma execução for repetida sem existirem novos registros elegíveis, ela remove zero registros e cria apenas uma nova evidência de auditoria. Isso torna a rotina segura para verificação, mas não dispensa conferir os totais nem fazer o backup antes de uma execução futura que possa realmente apagar dados.
+
 ### 6.10. Convites e autorizações de acesso: 180 dias
 
 **O que são:** convites de ingresso e códigos pessoais usados para identificar alguém no ClassAtrium. Eles podem possuir e-mail de entrega, validade, situação e segredo armazenado somente como hash.
@@ -339,7 +355,7 @@ Antes da produção, é necessário registrar:
 
 ## 12. Plano de implementação
 
-### Etapa 1 — sem exclusão automática
+### Etapa 1 — governança e transparência
 
 - revisar antes da produção os prazos aprovados para homologação;
 - publicar aviso de privacidade simples para a homologação;
@@ -349,7 +365,7 @@ Antes da produção, é necessário registrar:
 
 ### Etapa 2 — controles técnicos
 
-- implementar expurgo de desafios e sessões no ClassClavis;
+- manter operacional o expurgo manual de desafios e sessões no ClassClavis, já implantado e validado em homologação;
 - separar eventos analíticos do conteúdo privado no ClassNotlibro;
 - criar exportação e exclusão por titular, atividade, turma e período;
 - implementar compactação segura das operações sincronizadas;
@@ -375,4 +391,4 @@ Foram aprovados para homologação em 3 de dezembro de 2026:
 6. permanência de agregados somente quando efetivamente anonimizados e protegidos contra reidentificação, inclusive em turmas pequenas;
 7. separação futura entre conteúdo privado, indicadores do ClassSaga e evidências do ClassGradus.
 
-Todos os prazos desta minuta foram aprovados para homologação. Até nova autorização para implementar o expurgo real, permanecem válidas as regras atuais: dados controlados, nenhuma ampliação para produção, nenhuma exclusão automática ou em lote e nenhuma nova coleta pelo ClassSaga ou ClassGradus.
+Todos os prazos desta minuta foram aprovados para homologação. Em 3 de dezembro de 2026, foi autorizada e implantada somente a primeira etapa do expurgo real no ClassClavis `0.30.0`: desafios de login encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias. A operação é manual, exige sessão do proprietário, confirmação literal e backup anterior, e registra sua execução na auditoria. A primeira execução encontrou zero registros elegíveis e não apagou dados. Convites, autorizações, licenças revogadas, identificadores de entrega de e-mail e eventos de auditoria continuam apenas em `dry-run`; sua ativação depende de nova autorização explícita. Permanecem vedadas a ampliação para produção, a exclusão automática agendada e qualquer nova coleta pelo ClassSaga ou ClassGradus.
