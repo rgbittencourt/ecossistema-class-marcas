@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.22.0] — 2026-12-04
+
+### Implementado
+
+- sessão de aplicação de até oito horas no ClassClavis;
+- ClassAcervo definido como segunda CAPA administrativa protegida;
+- revalidação obrigatória antes de alterações no GitHub;
+- separação explícita entre a ferramenta de gestão licenciada e as páginas públicas de cursos e aulas.
+- tabela de fácil leitura para todos os tempos de acesso e referência canônica com início, finalidade, vencimento, retenção, RPO e RTO.
+
 ## [1.21.0] — 2026-12-04
 
 ### Implementado

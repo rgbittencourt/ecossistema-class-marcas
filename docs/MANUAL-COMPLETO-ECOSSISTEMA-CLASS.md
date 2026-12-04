@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.21.0
+**Versão do manual:** 1.22.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -26,14 +26,14 @@ Camadas complementares:
 |---|---:|---|---|---|
 | ClassAuthor | `1.22.1` | Em produção | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.38.2` | Em produção | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
-| ClassAcervo | `1.7.3` | Em produção | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassAcervo | publicada `1.7.3`; preparação local `1.8.0` | Em produção, com CAPA protegida em preparação | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.12.0` | Em produção, com CAPA protegida | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.32.0` | Em produção, com validação de CAPAS ativa | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | publicada `0.32.0`; preparação local `0.33.0` | Em produção, com sessões de aplicação em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | `0.16.3` | Em produção, com catálogo sincronizado | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | publicada `0.16.3`; preparação local `0.16.4` | Em produção, com catálogo sincronizado em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -109,9 +109,30 @@ O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não admini
 
 O usuário proprietário constitui a única exceção à validade temporal dos códigos pessoais: seu acesso ao ClassAtrium é global e sem vencimento. O segredo continua armazenado somente como hash, não pode ser recuperado em texto e permanece revogável. Professores e todas as demais pessoas continuam com data obrigatória.
 
+### Tabela dos tempos de acesso
+
+| Tempo | Valor | O que ele controla | O que acontece ao terminar |
+| --- | --- | --- | --- |
+| Código administrativo por e-mail | 10 minutos e um único uso | confirmação do e-mail do proprietário no ClassClavis | solicita-se outro código |
+| Sessão administrativa | 8 horas | painel do ClassClavis | é necessário autenticar-se de novo |
+| Código pessoal do proprietário | sem vencimento | entrada global no Atrium | não termina por data; pode ser revogado ou substituído |
+| Código pessoal comum | data escolhida pelo proprietário | identidade e acesso inicial de outra pessoa | deixa de gerar sessões |
+| Sessão do Atrium | 10 minutos | catálogo e corredor de lançamento | o catálogo é bloqueado até nova identificação |
+| Concessão para abrir ferramenta | 5 minutos | redirecionamento seguro até uma aplicação | a aplicação exige nova abertura pelo Atrium |
+| Handoff do Puente | 10 minutos | retorno de um redirecionamento incompleto | a intenção pendente é descartada |
+| Sessão própria de aplicação protegida | até 8 horas | jornada contínua dentro da ferramenta | a ferramenta deve ser aberta outra vez pelo Atrium |
+| Cache de leitura do Acervo | no máximo 60 segundos | reaproveitamento de verificação somente em leituras | ocorre nova verificação; alterações nunca usam o cache |
+| Autorização de atividade | data explícita; sugestão técnica de 30 dias | capacidade específica naquela atividade | o professor precisa renovar a autorização |
+
+Uma licença longa não cria uma sessão longa: ela apenas permite que novas sessões curtas sejam emitidas enquanto continuar ativa. A chave permanente do proprietário também não mantém uma aba autenticada eternamente; ela pode ser reutilizada para criar outra sessão curta. Os detalhes, o início de cada contagem e as regras de alteração estão em [Prazos, validades e janelas de segurança](https://github.com/rgbittencourt/classclavis/blob/main/docs/PRAZOS-E-VALIDADES.md).
+
+Se o proprietário perder a chave permanente, ela não pode ser lida novamente porque o banco guarda somente o hash. O procedimento correto é entrar administrativamente pelo código de e-mail de dez minutos, gerar outra chave para a mesma identidade, confirmar no Atrium que ela apresenta todas as ferramentas e então revogar a chave antiga. A nova chave continua sem vencimento por data; apenas as sessões derivadas permanecem temporárias.
+
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. O gateway de lançamento protege a entrada pelo ClassAtrium, mas não torna privada uma aplicação hospedada publicamente no GitHub Pages ou na Vercel. A proteção definitiva exige que cada ferramenta consuma e valide a concessão antes de liberar operações sensíveis. Essa exigência será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
 
 O ClassPuente é a primeira ferramenta integrada a essa segunda etapa. Sua CAPA apresenta a concessão curta ao ClassClavis e somente libera as funções de integração depois de confirmar assinatura, prazo, público, capacidade e licença vigente. O link direto mostra apenas a portaria. A extensão ainda realiza uma segunda validação antes de solicitar autorizações persistentes para atividades.
+
+O ClassAcervo é a segunda CAPA administrativa preparada. Ele troca a concessão de cinco minutos por uma sessão própria de até oito horas, guardada somente na aba. A licença é revalidada periodicamente e obrigatoriamente antes de qualquer alteração no GitHub. Essa proteção alcança a ferramenta de gestão; os endereços públicos das aulas e dos cursos continuam abertos para o Moodle e para os estudantes.
 
 ## 9. Autorização de atividades ClassNotlibro
 

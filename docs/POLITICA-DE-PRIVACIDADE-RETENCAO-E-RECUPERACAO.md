@@ -1,5 +1,7 @@
 # Política de privacidade, retenção e recuperação do Ecossistema Class
 
+> Os prazos de retenção abaixo não são prazos de login. Códigos, concessões e sessões técnicas estão explicados separadamente em [Prazos, validades e janelas de segurança](https://github.com/rgbittencourt/classclavis/blob/main/docs/PRAZOS-E-VALIDADES.md).
+
 **Versão da minuta:** 0.4
 **Data:** 3 de dezembro de 2026  
 **Responsável pela proposta:** Prof. Rogério Bittencourt · INOVALAB — IFSC  
