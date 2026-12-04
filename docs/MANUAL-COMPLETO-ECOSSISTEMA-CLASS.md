@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.20.1
+**Versão do manual:** 1.20.2
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,10 +30,10 @@ Camadas complementares:
 | ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | publicada `0.31.0`; preparação local `0.31.1` | Em produção, com acesso permanente do proprietário em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | publicada `0.31.1`; preparação local `0.31.2` | Em produção, com catálogo corrigido em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | publicada `0.16.0`; preparação local `0.16.1` | Em produção, com catálogo sincronizado em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | publicada `0.16.1`; preparação local `0.16.2` | Em produção, com card próprio corrigido em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 

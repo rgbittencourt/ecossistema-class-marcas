@@ -2,6 +2,13 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.20.2] — 2026-12-03
+
+### Corrigido
+
+- ClassAtrium registrado com logo, versão, descrição e manual no próprio catálogo;
+- ClassAtrium e ClassNotlibro classificados como `Disponível`, removendo o estado piloto desatualizado.
+
 ## [1.20.1] — 2026-12-03
 
 ### Alterado
