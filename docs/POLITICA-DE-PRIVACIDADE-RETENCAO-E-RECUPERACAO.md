@@ -105,6 +105,12 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **O que ainda precisa ser implementado:** exclusão administrativa segura por turma ou período. O aviso prévio e a exclusão individual pelo titular já estão implementados; a exclusão automática continua desativada.
 
+**Simulação administrativa disponível:** no ClassNotlibro `0.10.0`, o docente autenticado pode consultar uma simulação limitada à atividade LTI atual. O servidor usa a data `period_end` da própria atividade, calcula o prazo de período letivo mais 365 dias e devolve somente totais agregados. A resposta contém `mode: dry-run`, `deletesPerformed: 0` e `realDeletionAvailable: false`.
+
+**Por que o escopo inicial é a atividade:** cada atividade pode ter sua própria data oficial de encerramento. Aplicar uma única data presumida a toda a turma poderia classificar cadernos incorretamente. A ampliação para turma ou período dependerá de um cadastro confiável de datas por atividade.
+
+**Proteções da simulação:** acesso exclusivo do docente da turma; escopo fixo na atividade autenticada; comprovantes antigos de exclusão fora da contagem operacional; nenhuma identificação de estudante; nenhum texto, post-it ou desenho; e ausência completa de rota administrativa destrutiva.
+
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
 **O que são:** registros de interação, como início de sessão, tempo ativo estimado, criação ou exclusão de um destaque, reprodução de vídeo e abertura de recurso. Eles não devem conter o texto privado das anotações ou dos post-its.
@@ -309,7 +315,7 @@ O proprietário do ClassClavis administra identidades, licenças e auditoria. Es
 7. registrar quem autorizou, quando ocorreu, qual escopo foi removido e quando o backup expirará;
 8. nunca registrar no evento de auditoria o texto privado excluído.
 
-O botão `Excluir meu caderno` do ClassNotlibro `0.8.0` remove o conteúdo e os eventos pessoais do estudante somente na atividade autenticada, após confirmação literal, e preserva o comprovante mínimo por 18 meses. A exclusão administrativa por turma ou período ainda não está implementada e não deve ser improvisada diretamente no banco.
+O botão `Excluir meu caderno` do ClassNotlibro `0.8.0` remove o conteúdo e os eventos pessoais do estudante somente na atividade autenticada, após confirmação literal, e preserva o comprovante mínimo por 18 meses. O ClassNotlibro `0.10.0` acrescenta apenas a simulação administrativa por atividade, sem exclusão. A exclusão administrativa real por turma ou período ainda não está implementada e não deve ser improvisada diretamente no banco.
 
 ## 9. Cópia de segurança e recuperação
 

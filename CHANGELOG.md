@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.15.0] — 2026-12-03
+
+### Adicionado
+
+- ClassNotlibro sincronizado com a versão `0.10.0`;
+- simulação administrativa de expurgo limitada à atividade LTI autenticada;
+- explicação do escopo, dos totais agregados e das proteções obrigatórias;
+- validação real na atividade oculta `144412`, com prazo até `20/12/2027`, zero elegíveis e zero remoções.
+
+### Segurança
+
+- documentação explicita `dry-run`, `deletesPerformed: 0`, ausência de identificação de estudantes e inexistência de rota administrativa destrutiva.
+
 ## [1.14.0] — 2026-12-03
 
 ### Adicionado
