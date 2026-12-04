@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.17.0] — 2026-12-03
+
+### Adicionado
+
+- ClassNotlibro sincronizado com a versão `0.12.1`;
+- simulação consolidada de retenção por curso, ainda exclusivamente em `dry-run`;
+- validação real com oito atividades, sete sem data oficial, recurso `447` dentro do prazo e zero remoções.
+
+### Segurança
+
+- consulta consolidada limitada ao curso da sessão LTI docente, sem estudantes ou conteúdo privado;
+- registro técnico do cadastro de datas excluído da contagem de atividades pedagógicas.
+
 ## [1.16.0] — 2026-12-03
 
 ### Adicionado

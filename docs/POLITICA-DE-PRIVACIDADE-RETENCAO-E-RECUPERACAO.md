@@ -117,6 +117,10 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Validação realizada:** a atividade oculta `144412`, no curso-laboratório `2695`, registrou o recurso `447`, o identificador `classnotlibro:1296e8dc-e2c2-4b06-86b8-68e4c7736980`, fim do período em `20/12/2026` e data-limite em `20/12/2027`, com origem mostrada como **LTI assinado**.
 
+**Simulação consolidada do curso:** desde o ClassNotlibro `0.12.1`, o docente autenticado pode consultar todas as atividades encontradas na própria turma. A consulta mostra somente identificadores de atividade, situação do prazo e totais agregados. O curso vem da sessão LTI e não pode ser trocado por parâmetro livre. Nomes, identificadores de estudantes e conteúdo privado não fazem parte da resposta.
+
+**Validação consolidada:** no curso-laboratório foram encontradas oito atividades, sete sem data oficial e uma dentro do prazo até `20/12/2027`. Nenhuma atividade ou caderno estava elegível, nenhuma remoção ocorreu e o registro técnico do cadastro de datas foi explicitamente retirado da contagem pedagógica.
+
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
 **O que são:** registros de interação, como início de sessão, tempo ativo estimado, criação ou exclusão de um destaque, reprodução de vídeo e abertura de recurso. Eles não devem conter o texto privado das anotações ou dos post-its.

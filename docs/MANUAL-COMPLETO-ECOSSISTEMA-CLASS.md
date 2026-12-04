@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.16.0
+**Versão do manual:** 1.17.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -28,7 +28,7 @@ Camadas complementares:
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.11.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.11.0` | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassNotlibro | `0.12.1` | Anotações privadas, direitos do estudante e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
@@ -77,6 +77,10 @@ Em 3 de dezembro de 2026, a simulação foi validada na atividade oculta `144412
 Desde o ClassNotlibro `0.11.0`, cada lançamento LTI assinado que traz um `period_end` válido atualiza um cadastro técnico separado dos cadernos. O registro contém apenas curso, recurso LTI, identificador Class opcional, fim do período, data-limite, origem e data de atualização. Não contém estudante, anotação, post-it ou desenho. Datas inválidas bloqueiam o lançamento e datas ausentes não criam registro. Não existe formulário ou API para edição manual.
 
 O docente encontra a consulta em **Datas de retenção**. Em 3 de dezembro de 2026, a atividade oculta `144412` registrou o recurso `447`, o identificador estável `classnotlibro:1296e8dc-e2c2-4b06-86b8-68e4c7736980`, fim do período `20/12/2026`, data-limite `20/12/2027` e origem **LTI assinado**. A simulação administrativa passou a consultar esse cadastro persistente.
+
+Desde o ClassNotlibro `0.12.1`, o docente também pode abrir **Simular curso**. A página consolida todas as atividades encontradas na turma autenticada e separa as situações **Prazo vencido**, **Dentro do prazo** e **Sem data oficial**. Exibe apenas totais por atividade e do curso, não permite escolher outro curso por parâmetro e continua exclusivamente em `dry-run`, sem botão ou rota de exclusão.
+
+Na validação real do curso-laboratório, foram encontradas oito atividades: sete legadas sem data oficial e o recurso `447` dentro do prazo até `20/12/2027`. Havia zero atividades e cadernos elegíveis, e foram executadas zero remoções. A correção `0.12.1` garante que o registro técnico usado para guardar a data não seja contado como uma atividade pedagógica.
 
 ## 7. Manutenção deste manual
 
