@@ -71,7 +71,7 @@ Todos os parâmetros desta tabela foram aprovados pelo responsável em 3 de deze
 | identificador da mensagem enviada pelo provedor | 180 dias | excluir quando não houver investigação aberta | aprovado para homologação |
 | licenças, direitos e vínculos revogados | 180 dias após a revogação | excluir ou anonimizar registros não obrigatórios; preservar decisão mínima na auditoria | aprovado para homologação |
 | auditoria do ClassClavis | 18 meses | excluir ou agregar eventos sem identificação, salvo investigação ou obrigação aprovada | aprovado para homologação |
-| caderno privado do estudante | período letivo ativo mais 365 dias | oferecer exportação quando aplicável e excluir estado remoto e operações relacionadas | aprovado para homologação |
+| caderno privado do estudante | período letivo ativo mais 365 dias | excluir estado remoto e operações relacionadas; não oferecer exportação discente | aprovado para homologação |
 | eventos detalhados do ClassNotlibro | período letivo ativo mais 365 dias | excluir detalhe; conservar somente agregado efetivamente anonimizado se houver finalidade aprovada | aprovado para homologação |
 | cópia local do navegador | período letivo mais 365 dias, com exclusão antecipada pelo estudante | limpar chaves locais e operações pendentes; dispositivo institucional deve limpar na troca de usuário | aprovado para homologação |
 | marcações de exclusão e versões antigas de sincronização | 90 dias após a última sincronização confirmada | compactar definitivamente | aprovado para homologação |
@@ -87,7 +87,7 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **O que é:** o caderno reúne destaques, comentários, post-its e desenhos particulares que o estudante produziu sobre uma aula.
 
-**Para que serve o prazo:** permite que o estudante retome o material depois do encerramento da disciplina, consulte anotações no período seguinte e tenha tempo para exportar seu conteúdo antes da exclusão.
+**Para que serve o prazo:** permite que o estudante retome o material depois do encerramento da disciplina e consulte suas anotações no período seguinte antes da exclusão.
 
 **Valor aprovado:** o caderno permanece durante todo o período letivo e por mais **365 dias** depois de seu encerramento.
 
@@ -95,9 +95,9 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Exemplo:** se o período letivo terminar em 20 de dezembro de 2026, o prazo adicional termina em 20 de dezembro de 2027. Depois disso, o estado remoto do caderno e suas operações relacionadas poderão ser excluídos, salvo exceção formalmente registrada.
 
-**O que já foi implementado:** a atividade recebe `period_end`, o painel mostra a data-limite calculada, o estudante pode exportar seus dados em JSON desde o ClassNotlibro `0.7.0`, pode excluir antecipadamente somente o próprio caderno da atividade autenticada desde a versão `0.8.0` e recebe aviso prévio de vencimento desde a versão `0.9.0`.
+**O que já foi implementado:** a atividade recebe `period_end`, o painel mostra a data-limite calculada, o estudante pode excluir antecipadamente somente o próprio caderno da atividade autenticada desde a versão `0.8.0` e recebe aviso prévio de vencimento desde a versão `0.9.0`. A exportação JSON existente em versões anteriores foi removida na versão `0.12.2`.
 
-**Parâmetros do aviso:** o primeiro alerta começa quando faltam **90 dias** para a data-limite. Nos **últimos 30 dias**, a mensagem recebe destaque de urgência. O relatório autenticado calcula os dias restantes no servidor, e a interface orienta o estudante a exportar seus dados.
+**Parâmetros do aviso:** o primeiro alerta começa quando faltam **90 dias** para a data-limite. Nos **últimos 30 dias**, a mensagem recebe destaque de urgência. O relatório autenticado calcula os dias restantes no servidor. A interface não oferece exportação ao estudante.
 
 **O que esses parâmetros não fazem:** 90 e 30 dias não são novos prazos de retenção. Eles apenas controlam quando a comunicação aparece. O prazo do caderno continua sendo período letivo mais 365 dias. O aviso não apaga, não agenda exclusão e não envia conteúdo privado para terceiros.
 

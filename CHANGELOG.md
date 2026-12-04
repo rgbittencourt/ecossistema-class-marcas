@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.19.4] — 2026-12-03
+
+### Corrigido
+
+- estudante descrito como usuário somente da aula Moodle e do caderno incorporado quando habilitado pelo professor;
+- exportação discente removida do ClassNotlibro `0.12.2` e dos avisos de retenção;
+- relatórios do ClassNotlibro reafirmados como exclusivamente docentes, com bloqueio `403` para estudante.
+
 ## [1.19.3] — 2026-12-03
 
 ### Aprovado
