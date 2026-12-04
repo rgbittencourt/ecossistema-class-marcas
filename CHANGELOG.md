@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.12.1] — 2026-12-03
+
+### Atualizado
+
+- ClassNotlibro sincronizado com a versão `0.7.0`;
+- exportação pelo próprio estudante documentada como funcionalidade implantada e validada;
+- arquivo portátil descrito com conteúdo do caderno, eventos pessoais, contexto da atividade e prazo de retenção;
+- pendências da política reduzidas ao aviso prévio e à exclusão segura, sem acesso a cadernos de terceiros.
+
 ## [1.12.0] — 2026-12-03
 
 ### Atualizado

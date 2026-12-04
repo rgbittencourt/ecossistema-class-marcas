@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.12.0
+**Versão do manual:** 1.12.1
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -28,7 +28,7 @@ Camadas complementares:
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.11.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.6.3` | Anotações privadas sobre as aulas | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassNotlibro | `0.7.0` | Anotações privadas sobre as aulas, com exportação pelo estudante | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
@@ -63,6 +63,8 @@ O ClassAuthor é a referência integral de interface. Consulte o [Padrão de Int
 - exclusão, retenção e manutenção devem ser documentadas por aplicação.
 
 O inventário técnico, os prazos da homologação e os procedimentos de exclusão, backup, restauração e incidentes estão na [Política de privacidade, retenção e recuperação](POLITICA-DE-PRIVACIDADE-RETENCAO-E-RECUPERACAO.md). Todos os parâmetros da tabela foram aprovados para homologação. No ClassClavis `0.30.0`, somente desafios de login encerrados há mais de 30 dias e sessões administrativas encerradas há mais de 90 dias podem ser expurgados, sempre por operação manual autenticada, confirmação explícita e backup anterior. As demais categorias permanecem em simulação. Não existe exclusão automática agendada. O documento não substitui aprovação institucional para produção e não autoriza coleta nova.
+
+Desde o ClassNotlibro `0.7.0`, o próprio estudante pode baixar **seus dados** em JSON diretamente na aula autenticada. A exportação reúne destaques, anotações, post-its, desenhos, eventos pessoais, contexto da atividade e o prazo de retenção disponível. O arquivo é gerado no navegador da sessão LTI atual e não cria uma rota para consultar cadernos de outras pessoas.
 
 ## 7. Manutenção deste manual
 

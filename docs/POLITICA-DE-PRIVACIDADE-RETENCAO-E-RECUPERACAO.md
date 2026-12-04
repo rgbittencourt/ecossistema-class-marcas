@@ -93,7 +93,9 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Exemplo:** se o período letivo terminar em 20 de dezembro de 2026, o prazo adicional termina em 20 de dezembro de 2027. Depois disso, o estado remoto do caderno e suas operações relacionadas poderão ser excluídos, salvo exceção formalmente registrada.
 
-**O que ainda precisa ser implementado:** identificação confiável da data de encerramento da turma, aviso prévio, exportação pelo estudante e rotina segura de exclusão.
+**O que já foi implementado:** a atividade recebe `period_end`, o painel mostra a data-limite calculada e o estudante pode exportar seus dados em JSON no ClassNotlibro `0.7.0`.
+
+**O que ainda precisa ser implementado:** aviso prévio antes do vencimento e rotina segura de exclusão do caderno.
 
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
@@ -275,7 +277,7 @@ O estudante deve conseguir:
 
 - saber quais categorias de dados o ClassNotlibro guarda;
 - consultar o próprio caderno;
-- exportar o conteúdo quando o recurso for implantado;
+- exportar o próprio conteúdo diretamente na aula autenticada;
 - apagar o caderno de uma atividade;
 - solicitar correção de identificação compartilhada pelo Moodle, observadas as limitações do sistema de origem;
 - receber explicação clara de que tempo ativo é estimativa e não prova de leitura.
@@ -359,7 +361,7 @@ Antes da produção, é necessário registrar:
 
 - revisar antes da produção os prazos aprovados para homologação;
 - publicar aviso de privacidade simples para a homologação;
-- incluir exportação do caderno pelo estudante;
+- manter e testar a exportação do caderno já disponível ao estudante;
 - documentar fornecedores e responsáveis;
 - criar inventário de backups existentes e eliminar cópias sem prazo.
 
@@ -367,7 +369,7 @@ Antes da produção, é necessário registrar:
 
 - manter operacional o expurgo manual de desafios e sessões no ClassClavis, já implantado e validado em homologação;
 - separar eventos analíticos do conteúdo privado no ClassNotlibro;
-- criar exportação e exclusão por titular, atividade, turma e período;
+- implementar exclusão por titular, atividade, turma e período; a exportação individual pelo estudante já está disponível;
 - implementar compactação segura das operações sincronizadas;
 - registrar execução e falhas sem registrar conteúdo privado.
 
