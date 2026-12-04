@@ -2,6 +2,14 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.20.1] — 2026-12-03
+
+### Alterado
+
+- acesso pessoal do proprietário definido como global e sem vencimento;
+- código permanente continua irreversível no banco e revogável pela administração;
+- validade obrigatória preservada para professores e todas as demais pessoas.
+
 ## [1.20.0] — 2026-12-03
 
 ### Implementado e documentado

@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.20.0
+**Versão do manual:** 1.20.1
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -30,10 +30,10 @@ Camadas complementares:
 | ClassPuente | `0.11.2` | Em produção | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | publicada `0.30.0`; preparação local `0.31.0` | Em produção, com gateway em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | publicada `0.31.0`; preparação local `0.31.1` | Em produção, com acesso permanente do proprietário em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | publicada `0.15.1`; preparação local `0.16.0` | Em produção, com gateway em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | publicada `0.16.0`; preparação local `0.16.1` | Em produção, com catálogo sincronizado em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -106,6 +106,8 @@ O navegador não escolhe o endereço final: ele recebe do ClassClavis a URL ofic
 Na homologação, o cadastro de acesso separa o **e-mail de identidade**, usado para reconhecimento institucional e licenças por domínio, do **e-mail de entrega**, usado somente para receber o código. Isso permite testar pessoas e permissões diferentes encaminhando todos os códigos para um único endereço controlado pelo proprietário. Em produção, os dois endereços normalmente serão iguais.
 
 O ClassClavis é independente de Moodle e de qualquer outro AVA. Ele não administra salas, turmas, aulas, avaliações, notas, anotações ou relatórios pedagógicos: controla exclusivamente quem pode acessar quais ferramentas e até quando.
+
+O usuário proprietário constitui a única exceção à validade temporal dos códigos pessoais: seu acesso ao ClassAtrium é global e sem vencimento. O segredo continua armazenado somente como hash, não pode ser recuperado em texto e permanece revogável. Professores e todas as demais pessoas continuam com data obrigatória.
 
 Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. O gateway de lançamento protege a entrada pelo ClassAtrium, mas não torna privada uma aplicação hospedada publicamente no GitHub Pages ou na Vercel. A proteção definitiva exige que cada ferramenta consuma e valide a concessão antes de liberar operações sensíveis. Essa exigência será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
 
