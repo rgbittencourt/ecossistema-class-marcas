@@ -93,13 +93,17 @@ Esta seção explica em linguagem simples o que foi decidido para a homologaçã
 
 **Exemplo:** se o período letivo terminar em 20 de dezembro de 2026, o prazo adicional termina em 20 de dezembro de 2027. Depois disso, o estado remoto do caderno e suas operações relacionadas poderão ser excluídos, salvo exceção formalmente registrada.
 
-**O que já foi implementado:** a atividade recebe `period_end`, o painel mostra a data-limite calculada, o estudante pode exportar seus dados em JSON desde o ClassNotlibro `0.7.0` e pode excluir antecipadamente somente o próprio caderno da atividade autenticada desde a versão `0.8.0`.
+**O que já foi implementado:** a atividade recebe `period_end`, o painel mostra a data-limite calculada, o estudante pode exportar seus dados em JSON desde o ClassNotlibro `0.7.0`, pode excluir antecipadamente somente o próprio caderno da atividade autenticada desde a versão `0.8.0` e recebe aviso prévio de vencimento desde a versão `0.9.0`.
+
+**Parâmetros do aviso:** o primeiro alerta começa quando faltam **90 dias** para a data-limite. Nos **últimos 30 dias**, a mensagem recebe destaque de urgência. O relatório autenticado calcula os dias restantes no servidor, e a interface orienta o estudante a exportar seus dados.
+
+**O que esses parâmetros não fazem:** 90 e 30 dias não são novos prazos de retenção. Eles apenas controlam quando a comunicação aparece. O prazo do caderno continua sendo período letivo mais 365 dias. O aviso não apaga, não agenda exclusão e não envia conteúdo privado para terceiros.
 
 **Como funciona a exclusão individual:** exige a frase literal `EXCLUIR MEU CADERNO`; apaga conteúdo, eventos pessoais e cópia local somente no escopo plataforma + usuário + curso + atividade da sessão LTI atual; não abre consulta ou exclusão de cadernos de terceiros; e preserva por 18 meses apenas um comprovante mínimo com data, versão e totais, sem texto privado, post-it, desenho ou token. As rotas antigas sem confirmação retornam erro e não excluem dados.
 
 **Validação realizada:** em 3 de dezembro de 2026, a exclusão foi executada na atividade oculta `144412` do curso-laboratório. A interface confirmou o sucesso, os três contadores ficaram em zero e permaneceram zerados depois de recarregar a atividade. O curso de produção não foi acessado.
 
-**O que ainda precisa ser implementado:** aviso prévio antes do vencimento e exclusão administrativa segura por turma ou período. A exclusão individual pelo titular já está implementada e validada.
+**O que ainda precisa ser implementado:** exclusão administrativa segura por turma ou período. O aviso prévio e a exclusão individual pelo titular já estão implementados; a exclusão automática continua desativada.
 
 ### 6.2. Eventos detalhados: período letivo mais 365 dias
 
@@ -373,7 +377,7 @@ Antes da produção, é necessário registrar:
 
 - manter operacional o expurgo manual de desafios e sessões no ClassClavis, já implantado e validado em homologação;
 - separar eventos analíticos do conteúdo privado no ClassNotlibro;
-- manter a exclusão já implementada por titular e atividade e implementar, separadamente, a exclusão administrativa por turma e período; a exportação individual pelo estudante já está disponível;
+- manter o aviso prévio, a exportação e a exclusão já implementada por titular e atividade e implementar, separadamente, a exclusão administrativa por turma e período;
 - implementar compactação segura das operações sincronizadas;
 - registrar execução e falhas sem registrar conteúdo privado.
 

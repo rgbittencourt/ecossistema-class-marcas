@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.13.0
+**Versão do manual:** 1.14.0
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -28,7 +28,7 @@ Camadas complementares:
 | ClassAtelier | `1.38.2` | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.7.3` | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.11.0` | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
-| ClassNotlibro | `0.8.0` | Anotações privadas sobre as aulas, com exportação e exclusão antecipada pelo estudante | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
+| ClassNotlibro | `0.9.0` | Anotações privadas, exportação, exclusão antecipada e aviso prévio de vencimento | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | `0.6.3` | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
 | ClassClavis | `0.30.0` | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Avaliações e notas | Em preparação |
@@ -67,6 +67,8 @@ O inventário técnico, os prazos da homologação e os procedimentos de exclus�
 Desde o ClassNotlibro `0.7.0`, o próprio estudante pode baixar **seus dados** em JSON diretamente na aula autenticada. A exportação reúne destaques, anotações, post-its, desenhos, eventos pessoais, contexto da atividade e o prazo de retenção disponível. O arquivo é gerado no navegador da sessão LTI atual e não cria uma rota para consultar cadernos de outras pessoas.
 
 Desde o ClassNotlibro `0.8.0`, o estudante também pode excluir antecipadamente **somente o próprio caderno daquela atividade**. A operação exige a frase literal `EXCLUIR MEU CADERNO`, elimina o conteúdo e os eventos pessoais vinculados à sessão LTI autenticada e preserva por 18 meses apenas um comprovante mínimo com data, versão e totais apagados. Esse comprovante não contém texto de anotações, post-its, desenhos ou tokens. As rotas antigas sem confirmação foram bloqueadas. Em 3 de dezembro de 2026, o fluxo foi validado na atividade oculta `144412` do curso-laboratório: a mensagem de sucesso apareceu e os três contadores permaneceram em zero após recarregar a página.
+
+Desde o ClassNotlibro `0.9.0`, o estudante recebe um aviso prévio nos **90 dias anteriores** à data-limite do caderno e uma mensagem reforçada nos **últimos 30 dias**. O objetivo é oferecer tempo para usar **Exportar meus dados**. Esses números são janelas de comunicação: não alteram o prazo de retenção, não apagam o caderno e não ativam agendamento automático. Mesmo depois da data prevista, a mensagem continua informando que nenhuma exclusão automática está ativa enquanto a rotina administrativa por período não tiver sido aprovada e implantada.
 
 ## 7. Manutenção deste manual
 

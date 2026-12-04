@@ -2,6 +2,19 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.14.0] — 2026-12-03
+
+### Adicionado
+
+- ClassNotlibro sincronizado com a versão `0.9.0`;
+- aviso prévio nos 90 dias anteriores à data-limite do caderno;
+- reforço de urgência nos últimos 30 dias e orientação explícita para exportação;
+- explicação de que 90 e 30 dias são janelas de comunicação, não novos prazos de retenção.
+
+### Segurança
+
+- documentação mantém explícito que o aviso não executa nem agenda exclusão automática e não compartilha conteúdo privado.
+
 ## [1.13.0] — 2026-12-03
 
 ### Adicionado
