@@ -2,6 +2,17 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.28.0] — 2026-12-05
+
+### Adicionado
+
+- pranchas do ClassTilpass em `pranchas/classtilpass/`: logotipo principal, versões do logotipo (vertical, horizontal, monocromática, negativa e símbolo em uma cor), favicon e ícones de app, cores e tipografia; código em `pranchas/fonte/classtilpass-*.dc.html`;
+- `ecossistema/classtilpass/classtilpass-favicon.svg`: versão reduzida para 16 a 48 px, só com o arco e a peça.
+
+### Alterado
+
+- o código das pranchas de opções do ClassTilpass passa de `pranchas/fonte/` para `propostas/classtilpass/fonte/`, para não ser confundido com as pranchas oficiais.
+
 ## [1.27.0] — 2026-12-05
 
 ### Adicionado

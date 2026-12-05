@@ -4,9 +4,9 @@ O ClassTilpass adapta materiais, atividades e avaliações que já existem, por 
 
 ## Percurso
 
-1. **Opções A a F** (`pranchas/fonte/classtilpass-opcoes-A-F.dc.html`): primeira rodada de símbolos dentro da janela do ecossistema.
-2. **Opções G a L** (`pranchas/fonte/classtilpass-opcoes-G-L.dc.html`): segunda rodada.
-3. **Opção C refinada** (`pranchas/fonte/classtilpass-opcao-C.dc.html`): a ideia da peça de quebra-cabeça foi escolhida e redesenhada em três variações (C1, C2 e C3).
+1. **Opções A a F** (`fonte/classtilpass-opcoes-A-F.dc.html`): primeira rodada de símbolos dentro da janela do ecossistema.
+2. **Opções G a L** (`fonte/classtilpass-opcoes-G-L.dc.html`): segunda rodada.
+3. **Opção C refinada** (`fonte/classtilpass-opcao-C.dc.html`): a ideia da peça de quebra-cabeça foi escolhida e redesenhada em três variações (C1, C2 e C3).
 
 ## Escolha
 

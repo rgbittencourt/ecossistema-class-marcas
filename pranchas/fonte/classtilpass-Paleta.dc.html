@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>ClassTilpass — cores e tipografia</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&amp;family=DM+Sans:wght@400;500;800&amp;family=Newsreader:ital,wght@1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#BF4C34}a:hover{color:#14213D}
+</style>
+</helmet>
+<div style="width: 1440px; height: 720px; box-sizing: border-box; background: #fbf6ec; font-family: 'DM Sans', sans-serif; color: #14213D; padding: 64px 88px; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -0.03em">Cores e tipografia da família</h2>
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px"><div style="display:flex;flex-direction:column;gap:10px"><div style="height:120px;border-radius:14px;background:#14213D;"></div><p style="margin:0;font-size:18px;font-weight:800">Azul-marinho #14213D</p><p style="margin:0;font-size:14px;line-height:1.5;color:#2a3346">O arco. Igual em todas as marcas Class.</p></div><div style="display:flex;flex-direction:column;gap:10px"><div style="height:120px;border-radius:14px;background:#E76F51;"></div><p style="margin:0;font-size:18px;font-weight:800">Coral #E76F51</p><p style="margin:0;font-size:14px;line-height:1.5;color:#2a3346">A única área acesa: aqui, a peça de quebra-cabeça adaptada.</p></div><div style="display:flex;flex-direction:column;gap:10px"><div style="height:120px;border-radius:14px;background:#BF4C34;"></div><p style="margin:0;font-size:18px;font-weight:800">Coral texto #BF4C34</p><p style="margin:0;font-size:14px;line-height:1.5;color:#2a3346">O nome da ferramenta em itálico. Mais escuro para ler bem no creme.</p></div><div style="display:flex;flex-direction:column;gap:10px"><div style="height:120px;border-radius:14px;background:#F4B942;"></div><p style="margin:0;font-size:18px;font-weight:800">Amarelo #F4B942</p><p style="margin:0;font-size:14px;line-height:1.5;color:#2a3346">Objetos de outras marcas da família. Não entra no símbolo do ClassTilpass.</p></div><div style="display:flex;flex-direction:column;gap:10px"><div style="height:120px;border-radius:14px;background:#FFF8ED;border:1px solid #e5dccb"></div><p style="margin:0;font-size:18px;font-weight:800">Creme #FFF8ED</p><p style="margin:0;font-size:14px;line-height:1.5;color:#2a3346">Fundo do quadrado, caixilhos e contorno da peça.</p></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-top:28px;border-top:1px solid #e5dccb">
+<div style="display:flex;flex-direction:column;gap:8px"><p style="margin:0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">Class</p><p style="margin:0;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#4a5263">DM Sans ExtraBold 800 · espaçamento −0,04 em · azul-marinho</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><p style="margin:0;font-size:64px;line-height:1;font-family:Newsreader,Georgia,serif;font-style:italic;color:#BF4C34">Tilpass</p><p style="margin:0;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#4a5263">Newsreader Italic 400 · coral texto</p></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":720}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
