@@ -1,6 +1,6 @@
 # Padrão de interface do Ecossistema Class
 
-**Versão da norma:** 1.3.0<br>
+**Versão da norma:** 1.4.0<br>
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC<br>
 **Referência integral de interface:** ClassAuthor<br>
 **Referência da barra inferior institucional:** ClassAtelier v1.38.2
@@ -29,7 +29,7 @@ O padrão busca quatro resultados:
 
 ## 3. Identidade visual
 
-O **ClassAuthor é a referência integral de interface** para as aplicações do ecossistema. Isso inclui fundo, superfícies, tipografia, escala, peso, densidade, campos, botões, cabeçalho e hierarquia textual. As demais ferramentas podem organizar conteúdos diferentes, mas devem parecer integrantes do mesmo sistema.
+O **ClassAuthor `1.25.2` é a referência integral de interface** para as aplicações do ecossistema. Isso inclui fundo, superfícies, tipografia, escala, peso, densidade, campos, botões, cabeçalho e hierarquia textual. As demais ferramentas podem organizar conteúdos diferentes, mas devem parecer integrantes do mesmo sistema. A análise completa do desenho de produção está em [Referência de design do ClassAuthor](REFERENCIA-DESIGN-CLASSAUTHOR.md).
 
 ### 3.1 Cores fundamentais
 
@@ -87,7 +87,7 @@ Títulos não devem ser artificialmente pesados. O contraste hierárquico do Cla
 
 ## 4. Capa ou tela de entrada
 
-A capa do **ClassAuthor 1.22.1** é a referência oficial para telas iniciais, autenticação, identificação e abertura de espaços de trabalho. ClassAtrium e ClassClavis constituem as primeiras implementações derivadas deste padrão.
+A capa do **ClassAuthor 1.25.2** é a referência oficial para telas iniciais, autenticação, identificação e abertura de espaços de trabalho. ClassAtrium e ClassClavis constituem as primeiras implementações derivadas deste padrão.
 
 ### 4.1 Composição
 

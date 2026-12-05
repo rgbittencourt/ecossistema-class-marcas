@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.25.0] — 2026-12-05
+
+### Design de produção
+
+- promove o redesenho do ClassAuthor `1.25.2` a referência principal, sem identificação de teste;
+- registra avaliação visual, paleta, tipografia, escala, pesos, espaçamentos, formas, dimensões e comportamento responsivo;
+- diferencia o sistema visual compartilhado da arquitetura particular de cada ferramenta;
+- registra a consolidação futura das camadas CSS antes da atualização do ClassAtelier, ClassAcervo e demais aplicações;
+- atualiza a norma de interface para `1.4.0`.
+
 ## [1.24.0] — 2026-12-05
 
 ### Documentado e verificado
