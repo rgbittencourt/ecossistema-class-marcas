@@ -23,6 +23,7 @@ BLOBS = {  # imagem no canvas "Marcas — Ecossistema Class" → ícone local
     "971628bb8024904698c271f3fbafe26d": "classpuente",
     "791bbf4e2edeb62251053eb1cad06ca9": "classclavis",
     "b662c368b4911fef07e9e9b3f5af1053": "classatrium",
+    "05c2c218e846c68553145011180faa3d": "classtilpass",  # sem imagem no canvas: referência local
 }
 NOMES = {"Main": "1-principal", "Versoes": "2-versoes", "Favicon": "3-favicon-e-icones", "Paleta": "4-cores-e-tipografia"}
 

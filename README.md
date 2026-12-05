@@ -24,9 +24,10 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 
 | Pasta | Conteúdo |
 |---|---|
-| [`ecossistema/`](ecossistema/) | Para cada uma das onze ferramentas, ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal. Também a assinatura "Ecossistema Class", a prancha da família e o catálogo [`ecossistema.json`](ecossistema/ecossistema.json), com nome, função, idioma, significado, situação e arquivos de cada ferramenta |
+| [`ecossistema/`](ecossistema/) | Para cada uma das onze ferramentas, ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo, logotipo horizontal e favicon (SVG, ICO e PNG de 16, 32 e 48 px). Também a assinatura "Ecossistema Class", a prancha da família e o catálogo [`ecossistema.json`](ecossistema/ecossistema.json), com nome, função, idioma, significado, situação e arquivos de cada ferramenta |
 | [`ferramentas/classclavis/`](ferramentas/classclavis/) | Pacote completo de implementação do ClassClavis: favicon, ícones de app e PWA, manifesto, logos em todas as versões, tokens e manual (`LEIA-ME.md`) |
 | [`ferramentas/classatrium/`](ferramentas/classatrium/) | Pacote completo de implementação do ClassAtrium, no mesmo formato |
+| [`ferramentas/classtilpass/`](ferramentas/classtilpass/) | Pacote completo de implementação do ClassTilpass, no mesmo formato: favicon.ico, PNGs de 16, 32 e 48 px, apple-touch-icon de 180 px, ícones PWA comuns e maskable, manifesto, logotipos, tokens e manual |
 | [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis, do ClassAtrium e do [ClassTilpass](pranchas/classtilpass/) (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
 | [`cartoes/ecossistema-class/`](cartoes/ecossistema-class/) | Cartão NFC de acesso ao Ecossistema Class, modelos A e B: PDF pronto para a gráfica (com sangria), PNGs a 300 dpi e as [instruções para a gráfica](cartoes/ecossistema-class/LEIA-ME.md). Em `cartoes/fonte/`, o código de cada face |
 | [`propostas/`](propostas/) | Propostas em avaliação, que não substituem as marcas oficiais. Hoje: [as sete opções de símbolo do ClassElenchos, com a B escolhida](propostas/classelenchos/) e [o percurso de escolha do símbolo do ClassTilpass](propostas/classtilpass/) |
@@ -68,7 +69,9 @@ O prefixo **Class** usa DM Sans ExtraBold (800, −0,04 em). O nome da ferrament
 Os scripts de `fonte/` rodam no Windows com Git Bash e PowerShell, e precisam do Microsoft Edge para gerar os PNGs. A conversão de texto em contornos usa Python com `fonttools` e `uharfbuzz` e os arquivos das fontes DM Sans, Newsreader Italic e DM Mono.
 
 - `fonte/classclavis/` e `fonte/classatrium/`: `simbolo.sh` desenha o símbolo, `gerar.sh` produz os SVGs e `entrega.sh` monta o pacote. `contornos.py` converte texto em contornos e `ico.ps1` monta o `favicon.ico`.
-- `fonte/classatrium/ecossistema.py`: gera as marcas das dez ferramentas e o catálogo.
+- `fonte/classatrium/ecossistema.py`: gera as marcas das onze ferramentas e o catálogo.
+- `fonte/classtilpass/pacote.py`: gera o pacote completo do ClassTilpass em `ferramentas/classtilpass/` (usa Playwright com Chromium no lugar do Edge).
+- `fonte/favicons.py`: gera o `favicon.svg`, o `favicon.ico` (16, 32 e 48 px) e os PNGs de favicon de cada ferramenta em `ecossistema/<id>/` (Playwright com Chromium).
 - `fonte/pranchas.py`: renderiza as pranchas de `pranchas/fonte/` como PNG.
 - `fonte/cartoes.py`: gera as artes do cartão NFC do Ecossistema Class (PNG a 300 dpi e PDF para a gráfica) a partir de `cartoes/fonte/`.
 

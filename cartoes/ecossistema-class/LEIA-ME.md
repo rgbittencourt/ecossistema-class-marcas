@@ -4,8 +4,8 @@ Cartão por aproximação (NFC) que dá acesso ao **Ecossistema Digital de Apren
 
 | Modelo | Frente | Verso |
 |---|---|---|
-| **A**, azul-marinho Class | Assinatura "Ecossistema *Class*" e os ícones das dez ferramentas | Ícone do ClassAtrium, "Como usar" em três passos, logos do IFSC e do INOVALAB |
-| **B**, grafite INOVALAB | "Ecossistema *Class*" com a colmeia de dez hexágonos, três nas cores do INOVALAB | As dez ferramentas com ícone, nome e função; logos do IFSC e do INOVALAB |
+| **A**, azul-marinho Class | Assinatura "Ecossistema *Class*" e os ícones das onze ferramentas | Ícone do ClassAtrium, "Como usar" em três passos, logos do IFSC e do INOVALAB |
+| **B**, grafite INOVALAB | "Ecossistema *Class*" com a colmeia de onze hexágonos, três nas cores do INOVALAB | As onze ferramentas com ícone, nome e função; logos do IFSC e do INOVALAB |
 
 ![Modelo A, frente](modelo-a-frente.png) ![Modelo A, verso](modelo-a-verso.png)
 

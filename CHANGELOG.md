@@ -2,6 +2,22 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.30.0] — 2026-12-05
+
+### Adicionado
+
+- **pacote de implementação do ClassTilpass** em `ferramentas/classtilpass/`, no mesmo formato dos pacotes do ClassClavis e do ClassAtrium: `favicon.svg`, `favicon.ico` (16, 32 e 48 px), PNGs de favicon de 16, 32 e 48 px, `apple-touch-icon.png` de 180 px, ícones PWA de 192 e 512 px (`any` e `maskable`), `site.webmanifest`, `head.html`, `og-image.png`, logotipos horizontal e vertical (cores, monocromático e negativo, com texto em contornos), símbolos (cores, monocromático e negativo), tokens e `LEIA-ME.md`; gerador em `fonte/classtilpass/pacote.py`;
+- **favicon de todas as ferramentas** em `ecossistema/<id>/`: `<id>-favicon.svg`, `<id>-favicon.ico` e `<id>-favicon-{16,32,48}.png`, seguindo `docs/PADRAO-DE-INTERFACE.md` §6.1 (o quadrado creme arredondado com o símbolo, nunca o símbolo transparente isolado); gerador em `fonte/favicons.py`;
+- ClassTilpass na prancha geral `pranchas/marcas/marcas-do-ecossistema-class.png`.
+
+### Alterado
+
+- **cartões NFC** (modelos A e B, PNGs e PDF da gráfica): onze ferramentas, com o novo ícone do ClassElenchos e o ClassTilpass; colmeia do modelo B com onze hexágonos; lista do verso B em 6 + 5 linhas;
+- símbolo do ClassTilpass: o contorno creme da peça passa a existir só no encaixe interno e não ultrapassa mais a borda do arco (visível antes sobre fundos brancos ou transparentes); ícones, logotipo, prancha da família e pranchas do ClassTilpass regenerados;
+- pranchas do ClassTilpass: o favicon segue o padrão da família (quadrado creme), e o símbolo em uma cor sobre azul-marinho usa a peça creme com contorno azul;
+- prancha de opções do ClassElenchos (`propostas/classelenchos/classelenchos-opcoes-de-logo.png`) marca a opção B como escolhida;
+- `LEIA-ME.md` do pacote do ClassAtrium, do cartão NFC e o `README.md`: onze ferramentas, situação “Em planejamento” e arquivos de favicon.
+
 ## [1.29.0] — 2026-12-05
 
 ### Alterado
