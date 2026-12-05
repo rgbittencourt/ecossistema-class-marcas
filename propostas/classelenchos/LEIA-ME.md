@@ -2,7 +2,9 @@
 
 Sete propostas de símbolo para o **ClassElenchos** (avaliações; do grego *élenchos*, «exame socrático»), feitas em 5 de dezembro de 2026.
 
-**A marca oficial continua sendo a de [`ecossistema/classelenchos/`](../../ecossistema/classelenchos/)**: o sinal de interrogação dentro da janela, com o ponto aceso em coral. Nada aqui a substitui. São alternativas para comparação, guardadas para decisão.
+**Escolha: opção B**, aprovada em 5 de dezembro de 2026. Ela passou a ser a marca oficial em [`ecossistema/classelenchos/`](../../ecossistema/classelenchos/): a janela do ateliê intacta, com o «?» no painel aceso.
+
+A marca anterior (o sinal de interrogação ocupando a janela, com o ponto aceso em coral) ficou guardada em [`svg/classelenchos-marca-anterior-interrogacao.svg`](svg/classelenchos-marca-anterior-interrogacao.svg). As demais opções continuam aqui só como registro.
 
 ![As sete propostas](classelenchos-opcoes-de-logo.png)
 
@@ -18,6 +20,6 @@ Sete propostas de símbolo para o **ClassElenchos** (avaliações; do grego *él
 
 Todas usam a janela em arco e as cores da família (azul-marinho `#14213D`, creme `#FFF8ED`, coral `#E76F51`). Os SVGs são o ícone completo (quadrado creme de 128 unidades), em rascunho: ainda não têm a versão símbolo, os PNGs nos tamanhos de app nem o logotipo horizontal com texto em contornos. A opção G usa texto (Newsreader Italic) em vez de contorno.
 
-Se uma delas for escolhida, ela passa a `ecossistema/classelenchos/` com o conjunto completo de arquivos, e `ecossistema.json` e a prancha da família são atualizados.
+Com a escolha da opção B, `ecossistema/classelenchos/` recebeu o conjunto completo de arquivos (ícone, PNGs, símbolo e logotipo horizontal com texto em contornos), e a prancha da família foi atualizada.
 
 A prancha foi feita no canvas de design do Claude; o código está em [`pranchas/fonte/classelenchos-opcoes.dc.html`](../../pranchas/fonte/classelenchos-opcoes.dc.html).

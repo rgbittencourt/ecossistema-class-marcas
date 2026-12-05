@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.29.0] — 2026-12-05
+
+### Alterado
+
+- **nova marca oficial do ClassElenchos: opção B** (“painel aceso com pergunta”). A janela do ateliê fica intacta, com caixilhos em cruz, e o painel aceso coral traz um «?» creme. Substitui a marca anterior, em que o sinal de interrogação ocupava a janela;
+- `ecossistema/classelenchos/`: ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal regenerados;
+- prancha da família (`ecossistema-familia.svg/png`), prancha geral `pranchas/marcas/marcas-do-ecossistema-class.png` (com novo texto do ClassElenchos) e prancha principal do ClassTilpass, que mostra o ClassElenchos na família;
+- gerador `fonte/classatrium/ecossistema.py`: novo desenho do ClassElenchos;
+- `propostas/classelenchos/LEIA-ME.md`: registra a escolha da opção B; a marca anterior fica em `propostas/classelenchos/svg/classelenchos-marca-anterior-interrogacao.svg`.
+
 ## [1.28.0] — 2026-12-05
 
 ### Adicionado

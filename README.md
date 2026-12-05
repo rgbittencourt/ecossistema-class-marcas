@@ -29,7 +29,7 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 | [`ferramentas/classatrium/`](ferramentas/classatrium/) | Pacote completo de implementação do ClassAtrium, no mesmo formato |
 | [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis, do ClassAtrium e do [ClassTilpass](pranchas/classtilpass/) (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
 | [`cartoes/ecossistema-class/`](cartoes/ecossistema-class/) | Cartão NFC de acesso ao Ecossistema Class, modelos A e B: PDF pronto para a gráfica (com sangria), PNGs a 300 dpi e as [instruções para a gráfica](cartoes/ecossistema-class/LEIA-ME.md). Em `cartoes/fonte/`, o código de cada face |
-| [`propostas/`](propostas/) | Propostas em avaliação, que não substituem as marcas oficiais. Hoje: [sete alternativas de símbolo para o ClassElenchos](propostas/classelenchos/) e [o percurso de escolha do símbolo do ClassTilpass](propostas/classtilpass/) |
+| [`propostas/`](propostas/) | Propostas em avaliação, que não substituem as marcas oficiais. Hoje: [as sete opções de símbolo do ClassElenchos, com a B escolhida](propostas/classelenchos/) e [o percurso de escolha do símbolo do ClassTilpass](propostas/classtilpass/) |
 | [`fonte/`](fonte/) | Os geradores que produzem todos os arquivos acima |
 
 Documentos centrais:
