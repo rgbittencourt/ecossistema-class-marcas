@@ -2,6 +2,17 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.23.0] — 2026-12-05
+
+### Documentado e verificado
+
+- versões e estados publicados de ClassAuthor, ClassAtelier, ClassAcervo, ClassPuente, ClassClavis e ClassAtrium;
+- separação detalhada entre licença, credencial, concessão de abertura, sessão da aplicação, cache, retenção, RPO e RTO;
+- permanência exclusiva das sessões do proprietário e prazos temporários aplicáveis às demais pessoas;
+- fluxo atual das portarias, da tela “Validando seu acesso” e da navegação licenciada entre aplicações;
+- quatro capturas produzidas diretamente das aplicações publicadas em 5 de dezembro de 2026;
+- política de privacidade e recuperação atualizada para a versão `0.5`, mantendo período letivo + 365 dias, auditoria de 18 meses, backups de 90 dias, RPO de 24 horas e RTO de até dois dias úteis.
+
 ## [1.22.0] — 2026-12-04
 
 ### Implementado

@@ -1,6 +1,7 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.22.0
+**Versão do manual:** 1.23.0
+**Atualização:** 5 de dezembro de 2026
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -24,16 +25,16 @@ Camadas complementares:
 
 | Ferramenta | Versão | Situação | Finalidade | Manual |
 |---|---:|---|---|---|
-| ClassAuthor | `1.22.1` | Em produção | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
-| ClassAtelier | `1.38.2` | Em produção | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
-| ClassAcervo | publicada `1.7.3`; preparação local `1.8.0` | Em produção, com CAPA protegida em preparação | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
-| ClassPuente | `0.12.0` | Em produção, com CAPA protegida | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
+| ClassAuthor | `1.25.0` | Em produção, com acesso protegido | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
+| ClassAtelier | `1.40.2` | Em produção, com acesso protegido | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
+| ClassAcervo | `1.9.1` | Em produção, com área de gestão protegida | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
+| ClassPuente | `0.12.1` | Em produção, com acesso protegido | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | publicada `0.32.0`; preparação local `0.33.0` | Em produção, com sessões de aplicação em preparação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.38.3` | Em produção na homologação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | publicada `0.16.3`; preparação local `0.16.4` | Em produção, com catálogo sincronizado em preparação | Portal do ecossistema | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | `0.18.1` | Em produção | Portal do ecossistema e corredor de lançamento licenciado | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -114,25 +115,49 @@ O usuário proprietário constitui a única exceção à validade temporal dos c
 | Tempo | Valor | O que ele controla | O que acontece ao terminar |
 | --- | --- | --- | --- |
 | Código administrativo por e-mail | 10 minutos e um único uso | confirmação do e-mail do proprietário no ClassClavis | solicita-se outro código |
-| Sessão administrativa | 8 horas | painel do ClassClavis | é necessário autenticar-se de novo |
+| Sessão administrativa — proprietário | permanente | painel do ClassClavis | não termina automaticamente; somente encerramento deliberado ou resposta excepcional a incidente |
 | Código pessoal do proprietário | sem vencimento | entrada global no Atrium | não termina por data; pode ser revogado ou substituído |
 | Código pessoal comum | data escolhida pelo proprietário | identidade e acesso inicial de outra pessoa | deixa de gerar sessões |
-| Sessão do Atrium | 10 minutos | catálogo e corredor de lançamento | o catálogo é bloqueado até nova identificação |
+| Sessão do Atrium — proprietário | permanente | catálogo global e corredor de lançamento | não termina automaticamente e fica preservada no navegador do proprietário |
+| Sessão do Atrium — demais pessoas | 10 minutos | catálogo e corredor de lançamento | o catálogo é bloqueado até nova identificação |
 | Concessão para abrir ferramenta | 5 minutos | redirecionamento seguro até uma aplicação | a aplicação exige nova abertura pelo Atrium |
 | Handoff do Puente | 10 minutos | retorno de um redirecionamento incompleto | a intenção pendente é descartada |
-| Sessão própria de aplicação protegida | até 8 horas | jornada contínua dentro da ferramenta | a ferramenta deve ser aberta outra vez pelo Atrium |
+| Sessão própria de aplicação — proprietário | permanente | acesso global contínuo à ferramenta | não termina automaticamente |
+| Sessão própria de aplicação — demais pessoas | até 8 horas | jornada contínua dentro da ferramenta | a ferramenta deve ser aberta outra vez pelo Atrium |
 | Cache de leitura do Acervo | no máximo 60 segundos | reaproveitamento de verificação somente em leituras | ocorre nova verificação; alterações nunca usam o cache |
 | Autorização de atividade | data explícita; sugestão técnica de 30 dias | capacidade específica naquela atividade | o professor precisa renovar a autorização |
 
-Uma licença longa não cria uma sessão longa: ela apenas permite que novas sessões curtas sejam emitidas enquanto continuar ativa. A chave permanente do proprietário também não mantém uma aba autenticada eternamente; ela pode ser reutilizada para criar outra sessão curta. Os detalhes, o início de cada contagem e as regras de alteração estão em [Prazos, validades e janelas de segurança](https://github.com/rgbittencourt/classclavis/blob/main/docs/PRAZOS-E-VALIDADES.md).
+Para professores e demais pessoas, uma licença longa não transforma a sessão técnica em licença: ela permite novas sessões enquanto continuar ativa, e as operações sensíveis continuam revalidando a autorização. O proprietário é a única exceção. Sua credencial, sua sessão administrativa, sua sessão do Atrium e suas sessões próprias nas aplicações protegidas não vencem automaticamente. A concessão de abertura continua valendo apenas cinco minutos, inclusive para o proprietário, porque ela serve somente para transportar a autorização até a aplicação. Os detalhes, o início de cada contagem e as regras de alteração estão em [Prazos, validades e janelas de segurança](https://github.com/rgbittencourt/classclavis/blob/main/docs/PRAZOS-E-VALIDADES.md).
 
-Se o proprietário perder a chave permanente, ela não pode ser lida novamente porque o banco guarda somente o hash. O procedimento correto é entrar administrativamente pelo código de e-mail de dez minutos, gerar outra chave para a mesma identidade, confirmar no Atrium que ela apresenta todas as ferramentas e então revogar a chave antiga. A nova chave continua sem vencimento por data; apenas as sessões derivadas permanecem temporárias.
+Se o proprietário perder a credencial permanente, ela não pode ser lida novamente porque o banco guarda somente o hash. O procedimento correto é entrar administrativamente pelo código de e-mail de dez minutos e usar a substituição excepcional no ClassClavis. A nova credencial somente revoga as anteriores depois de ter sido entregue com sucesso. Tentativas comuns de gerar outra credencial são recusadas e não modificam a credencial vigente.
 
-Durante a homologação, os links diretos permanecem ativos para permitir testes e não quebrar integrações existentes. O gateway de lançamento protege a entrada pelo ClassAtrium, mas não torna privada uma aplicação hospedada publicamente no GitHub Pages ou na Vercel. A proteção definitiva exige que cada ferramenta consuma e valide a concessão antes de liberar operações sensíveis. Essa exigência será habilitada ferramenta por ferramenta, começando pelas áreas administrativas. Aulas públicas podem continuar abertas quando essa for uma decisão pedagógica; recursos privados, relatórios, gestão, publicação e dados de estudantes devem exigir autorização.
+Os endereços das aplicações podem permanecer públicos no GitHub Pages ou na Vercel, mas conhecer o endereço não concede acesso. ClassAuthor, ClassAtelier, ClassAcervo e ClassPuente já consomem e validam no ClassClavis a concessão recebida do ClassAtrium antes de liberar suas áreas protegidas. A abertura direta mostra apenas a portaria padronizada. Aulas e cursos deliberadamente publicados continuam abertos para o Moodle e para estudantes; gestão, autoria, publicação, integração, relatórios e demais operações sensíveis exigem autorização.
 
-O ClassPuente é a primeira ferramenta integrada a essa segunda etapa. Sua CAPA apresenta a concessão curta ao ClassClavis e somente libera as funções de integração depois de confirmar assinatura, prazo, público, capacidade e licença vigente. O link direto mostra apenas a portaria. A extensão ainda realiza uma segunda validação antes de solicitar autorizações persistentes para atividades.
+O ClassPuente valida a concessão curta `activity.configure` e somente libera as funções de integração depois de confirmar assinatura, prazo, público, capacidade e licença vigente. A extensão realiza nova validação antes de solicitar autorizações persistentes para atividades. O handoff de dez minutos conserva apenas o destino necessário para concluir um redirecionamento; não é licença nem sessão da ferramenta.
 
-O ClassAcervo é a segunda CAPA administrativa preparada. Ele troca a concessão de cinco minutos por uma sessão própria de até oito horas, guardada somente na aba. A licença é revalidada periodicamente e obrigatoriamente antes de qualquer alteração no GitHub. Essa proteção alcança a ferramenta de gestão; os endereços públicos das aulas e dos cursos continuam abertos para o Moodle e para os estudantes.
+ClassAuthor, ClassAtelier e ClassAcervo trocam a concessão de cinco minutos por uma sessão própria. Para o proprietário, essa sessão é permanente e fica em `localStorage`; para as demais pessoas, dura até oito horas e fica em `sessionStorage`, vinculada à aba. Operações sensíveis são revalidadas no servidor. No ClassAcervo, leituras podem reutilizar uma verificação por no máximo 60 segundos, mas qualquer alteração força validação imediata. Os endereços públicos de aulas e cursos continuam abertos para o Moodle e para estudantes.
+
+### Portaria padronizada para acesso direto
+
+Quando alguém digita ou salva o endereço de uma ferramenta protegida sem uma concessão válida, a aplicação não mostra a área de trabalho. Ela apresenta o logotipo da ferramenta, informa que o acesso é protegido pelo ClassClavis, explica que o endereço direto não concede licença e oferece o botão **Ir para o ClassAtrium**. As capturas abaixo foram produzidas nas aplicações publicadas em 5 de dezembro de 2026.
+
+#### ClassAuthor
+
+![Portaria de acesso do ClassAuthor](imagens/acesso-licenciado/classauthor-portaria.png)
+
+#### ClassAtelier
+
+![Portaria de acesso do ClassAtelier](imagens/acesso-licenciado/classatelier-portaria.png)
+
+#### ClassAcervo
+
+![Portaria de acesso do ClassAcervo](imagens/acesso-licenciado/classacervo-portaria.png)
+
+#### ClassPuente
+
+![Portaria de acesso do ClassPuente](imagens/acesso-licenciado/classpuente-portaria.png)
+
+Ao entrar por um card ou por um botão interno entre ferramentas, a tela **Validando seu acesso** pode aparecer durante a troca segura. Se a licença estiver vigente, a aplicação abre normalmente. Se a validação falhar, a área protegida continua fechada e a portaria orienta a voltar ao ClassAtrium. Botões internos entre ferramentas seguem a mesma verificação e não criam atalhos fora do licenciamento.
 
 ## 9. Autorização de atividades ClassNotlibro
 
