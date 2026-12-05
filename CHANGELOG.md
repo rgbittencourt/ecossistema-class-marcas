@@ -2,6 +2,20 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.27.0] — 2026-12-05
+
+### Adicionado
+
+- marca oficial do **ClassTilpass** (norueguês *tilpasse*, “adaptar”), ferramenta de adaptação de materiais, atividades e avaliações já existentes por barreira de aprendizagem: a janela do ecossistema com caixilhos em cruz e o quadrante inferior direito substituído por uma peça de quebra-cabeça coral, que se encaixa no lugar (opção C1);
+- `ecossistema/classtilpass/`: ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal (SVG com texto em contornos e PNG);
+- ClassTilpass no catálogo `ecossistema.json`, com a nova situação “Em planejamento”;
+- `propostas/classtilpass/`: registro das opções avaliadas (A a L e variações C1 a C3), com o código das pranchas em `pranchas/fonte/classtilpass-*.dc.html`.
+
+### Alterado
+
+- prancha da família (`ecossistema-familia.svg/png`) passa a ter onze ferramentas, em grade de 6 × 2;
+- gerador `fonte/classatrium/ecossistema.py`: desenho do ClassTilpass, situação “em-planejamento”, grade de 6 colunas e localização dos símbolos do ClassClavis e do ClassAtrium na estrutura deste repositório.
+
 ## [1.26.0] — 2026-12-05
 
 ### Adicionado

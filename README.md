@@ -2,7 +2,7 @@
 
 Ícones, logotipos, pranchas e pacotes de implementação de todas as ferramentas do **Ecossistema Digital de Aprendizagem Class**, desenvolvido no INOVALAB (IFSC Campus Florianópolis-Continente).
 
-![As dez marcas do Ecossistema Class](ecossistema/ecossistema-familia.png)
+![As onze marcas do Ecossistema Class](ecossistema/ecossistema-familia.png)
 
 Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado creme, com uma única área acesa em coral. Cada ferramenta conta sua função dentro do arco.
 
@@ -14,6 +14,7 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 | ClassAtelier | Editor de aulas | Em uso |
 | ClassAcervo | Repositório e publicação | Em uso |
 | ClassNotlibro | Cadernos de anotações dos alunos | Em implantação |
+| ClassTilpass | Adaptação de materiais, atividades e avaliações por barreira de aprendizagem | Em planejamento |
 | ClassElenchos | Avaliações e rubricas | Projeto definido |
 | ClassGradus | Controle de notas | Projeto definido |
 | ClassSaga | Relatórios | Em implantação |
@@ -23,12 +24,12 @@ Todas as marcas partem da mesma janela em arco azul-marinho sobre um quadrado cr
 
 | Pasta | Conteúdo |
 |---|---|
-| [`ecossistema/`](ecossistema/) | Para cada uma das dez ferramentas, ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal. Também a assinatura "Ecossistema Class", a prancha da família e o catálogo [`ecossistema.json`](ecossistema/ecossistema.json), com nome, função, idioma, significado, situação e arquivos de cada ferramenta |
+| [`ecossistema/`](ecossistema/) | Para cada uma das onze ferramentas, ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal. Também a assinatura "Ecossistema Class", a prancha da família e o catálogo [`ecossistema.json`](ecossistema/ecossistema.json), com nome, função, idioma, significado, situação e arquivos de cada ferramenta |
 | [`ferramentas/classclavis/`](ferramentas/classclavis/) | Pacote completo de implementação do ClassClavis: favicon, ícones de app e PWA, manifesto, logos em todas as versões, tokens e manual (`LEIA-ME.md`) |
 | [`ferramentas/classatrium/`](ferramentas/classatrium/) | Pacote completo de implementação do ClassAtrium, no mesmo formato |
 | [`pranchas/`](pranchas/) | As pranchas de apresentação em PNG: [Marcas do Ecossistema Class](pranchas/marcas/marcas-do-ecossistema-class.png) e as quatro pranchas do ClassClavis e do ClassAtrium (logotipo, versões, favicon e ícones, cores e tipografia). Em `pranchas/fonte/`, o código de cada prancha |
 | [`cartoes/ecossistema-class/`](cartoes/ecossistema-class/) | Cartão NFC de acesso ao Ecossistema Class, modelos A e B: PDF pronto para a gráfica (com sangria), PNGs a 300 dpi e as [instruções para a gráfica](cartoes/ecossistema-class/LEIA-ME.md). Em `cartoes/fonte/`, o código de cada face |
-| [`propostas/`](propostas/) | Propostas em avaliação, que não substituem as marcas oficiais. Hoje: [sete alternativas de símbolo para o ClassElenchos](propostas/classelenchos/) |
+| [`propostas/`](propostas/) | Propostas em avaliação, que não substituem as marcas oficiais. Hoje: [sete alternativas de símbolo para o ClassElenchos](propostas/classelenchos/) e [o percurso de escolha do símbolo do ClassTilpass](propostas/classtilpass/) |
 | [`fonte/`](fonte/) | Os geradores que produzem todos os arquivos acima |
 
 Documentos centrais:
