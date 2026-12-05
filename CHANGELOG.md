@@ -2,6 +2,13 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.26.0] — 2026-12-05
+
+### Adicionado
+
+- `propostas/classelenchos/`: sete propostas alternativas de símbolo para o ClassElenchos (A a G), em SVG, com prancha de comparação em PNG e `LEIA-ME.md`; a marca oficial em `ecossistema/classelenchos/` não muda;
+- código da prancha em `pranchas/fonte/classelenchos-opcoes.dc.html`.
+
 ## [1.25.0] — 2026-12-05
 
 ### Design de produção
