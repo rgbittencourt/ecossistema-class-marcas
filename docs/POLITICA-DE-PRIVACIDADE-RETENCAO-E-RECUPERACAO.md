@@ -2,14 +2,16 @@
 
 > Os prazos de retenção abaixo não são prazos de login. Códigos, concessões e sessões técnicas estão explicados separadamente em [Prazos, validades e janelas de segurança](https://github.com/rgbittencourt/classclavis/blob/main/docs/PRAZOS-E-VALIDADES.md).
 
-**Versão da minuta:** 0.4
-**Data:** 3 de dezembro de 2026  
+**Versão da minuta:** 0.5
+**Data:** 5 de dezembro de 2026
 **Responsável pela proposta:** Prof. Rogério Bittencourt · INOVALAB — IFSC  
 **Situação:** parâmetros centrais e prazos técnicos do relatório aprovados para homologação; exclusão automática não ativada; depende de nova aprovação antes do uso em produção
 
 ## 1. Finalidade
 
 Esta minuta organiza quais dados o Ecossistema Class trata, por que são necessários, quem pode acessá-los, por quanto tempo devem permanecer disponíveis e como devem ser excluídos ou recuperados.
+
+Os prazos desta política não limitam o acesso do proprietário. A credencial pessoal, a sessão administrativa, a sessão do ClassAtrium e as sessões próprias das ferramentas protegidas são permanentes exclusivamente para o proprietário. Os intervalos de 5 e 10 minutos usados na navegação são janelas técnicas para transportar e validar autorizações; não são retenção de dados nem duração da licença. Para as demais pessoas, continuam valendo a data da licença e os prazos de sessão definidos pelo ClassClavis.
 
 Ela não define sozinha a base legal aplicável ao IFSC, não substitui análise institucional de proteção de dados e não autoriza coleta nova. Prazos acadêmicos oficiais, guarda de notas e atendimento a estudantes devem ser confirmados pelo controlador institucional antes da produção.
 
