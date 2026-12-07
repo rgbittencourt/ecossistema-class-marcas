@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.26.0
+**Versão do manual:** 1.31.0
 **Atualização:** 5 de dezembro de 2026
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 

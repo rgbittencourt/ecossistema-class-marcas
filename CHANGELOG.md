@@ -2,7 +2,7 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
-## [1.26.0] — 2026-12-06
+## [1.31.0] — 2026-12-06
 
 ### ClassAuthor 2.0.0
 
@@ -10,6 +10,64 @@ Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR
 - preserva expressamente a compatibilidade com projetos, rascunhos e backups da série `1.x`;
 - atualiza o Manual Completo, a norma de interface e a referência detalhada de design;
 - sincroniza as versões ClassAtrium `0.18.3` e ClassClavis `0.38.5`.
+
+## [1.30.0] — 2026-12-05
+
+### Adicionado
+
+- **pacote de implementação do ClassTilpass** em `ferramentas/classtilpass/`, no mesmo formato dos pacotes do ClassClavis e do ClassAtrium: `favicon.svg`, `favicon.ico` (16, 32 e 48 px), PNGs de favicon de 16, 32 e 48 px, `apple-touch-icon.png` de 180 px, ícones PWA de 192 e 512 px (`any` e `maskable`), `site.webmanifest`, `head.html`, `og-image.png`, logotipos horizontal e vertical (cores, monocromático e negativo, com texto em contornos), símbolos (cores, monocromático e negativo), tokens e `LEIA-ME.md`; gerador em `fonte/classtilpass/pacote.py`;
+- **favicon de todas as ferramentas** em `ecossistema/<id>/`: `<id>-favicon.svg`, `<id>-favicon.ico` e `<id>-favicon-{16,32,48}.png`, seguindo `docs/PADRAO-DE-INTERFACE.md` §6.1 (o quadrado creme arredondado com o símbolo, nunca o símbolo transparente isolado); gerador em `fonte/favicons.py`;
+- ClassTilpass na prancha geral `pranchas/marcas/marcas-do-ecossistema-class.png`.
+
+### Alterado
+
+- **cartões NFC** (modelos A e B, PNGs e PDF da gráfica): onze ferramentas, com o novo ícone do ClassElenchos e o ClassTilpass; colmeia do modelo B com onze hexágonos; lista do verso B em 6 + 5 linhas;
+- símbolo do ClassTilpass: o contorno creme da peça passa a existir só no encaixe interno e não ultrapassa mais a borda do arco (visível antes sobre fundos brancos ou transparentes); ícones, logotipo, prancha da família e pranchas do ClassTilpass regenerados;
+- pranchas do ClassTilpass: o favicon segue o padrão da família (quadrado creme), e o símbolo em uma cor sobre azul-marinho usa a peça creme com contorno azul;
+- prancha de opções do ClassElenchos (`propostas/classelenchos/classelenchos-opcoes-de-logo.png`) marca a opção B como escolhida;
+- `LEIA-ME.md` do pacote do ClassAtrium, do cartão NFC e o `README.md`: onze ferramentas, situação “Em planejamento” e arquivos de favicon.
+
+## [1.29.0] — 2026-12-05
+
+### Alterado
+
+- **nova marca oficial do ClassElenchos: opção B** (“painel aceso com pergunta”). A janela do ateliê fica intacta, com caixilhos em cruz, e o painel aceso coral traz um «?» creme. Substitui a marca anterior, em que o sinal de interrogação ocupava a janela;
+- `ecossistema/classelenchos/`: ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal regenerados;
+- prancha da família (`ecossistema-familia.svg/png`), prancha geral `pranchas/marcas/marcas-do-ecossistema-class.png` (com novo texto do ClassElenchos) e prancha principal do ClassTilpass, que mostra o ClassElenchos na família;
+- gerador `fonte/classatrium/ecossistema.py`: novo desenho do ClassElenchos;
+- `propostas/classelenchos/LEIA-ME.md`: registra a escolha da opção B; a marca anterior fica em `propostas/classelenchos/svg/classelenchos-marca-anterior-interrogacao.svg`.
+
+## [1.28.0] — 2026-12-05
+
+### Adicionado
+
+- pranchas do ClassTilpass em `pranchas/classtilpass/`: logotipo principal, versões do logotipo (vertical, horizontal, monocromática, negativa e símbolo em uma cor), favicon e ícones de app, cores e tipografia; código em `pranchas/fonte/classtilpass-*.dc.html`;
+- `ecossistema/classtilpass/classtilpass-favicon.svg`: versão reduzida para 16 a 48 px, só com o arco e a peça.
+
+### Alterado
+
+- o código das pranchas de opções do ClassTilpass passa de `pranchas/fonte/` para `propostas/classtilpass/fonte/`, para não ser confundido com as pranchas oficiais.
+
+## [1.27.0] — 2026-12-05
+
+### Adicionado
+
+- marca oficial do **ClassTilpass** (norueguês *tilpasse*, “adaptar”), ferramenta de adaptação de materiais, atividades e avaliações já existentes por barreira de aprendizagem: a janela do ecossistema com caixilhos em cruz e o quadrante inferior direito substituído por uma peça de quebra-cabeça coral, que se encaixa no lugar (opção C1);
+- `ecossistema/classtilpass/`: ícone (SVG e PNG de 512, 192, 96 e 48 px), símbolo e logotipo horizontal (SVG com texto em contornos e PNG);
+- ClassTilpass no catálogo `ecossistema.json`, com a nova situação “Em planejamento”;
+- `propostas/classtilpass/`: registro das opções avaliadas (A a L e variações C1 a C3), com o código das pranchas em `pranchas/fonte/classtilpass-*.dc.html`.
+
+### Alterado
+
+- prancha da família (`ecossistema-familia.svg/png`) passa a ter onze ferramentas, em grade de 6 × 2;
+- gerador `fonte/classatrium/ecossistema.py`: desenho do ClassTilpass, situação “em-planejamento”, grade de 6 colunas e localização dos símbolos do ClassClavis e do ClassAtrium na estrutura deste repositório.
+
+## [1.26.0] — 2026-12-05
+
+### Adicionado
+
+- `propostas/classelenchos/`: sete propostas alternativas de símbolo para o ClassElenchos (A a G), em SVG, com prancha de comparação em PNG e `LEIA-ME.md`; a marca oficial em `ecossistema/classelenchos/` não muda;
+- código da prancha em `pranchas/fonte/classelenchos-opcoes.dc.html`.
 
 ## [1.25.0] — 2026-12-05
 

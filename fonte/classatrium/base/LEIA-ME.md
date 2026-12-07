@@ -87,7 +87,7 @@ Fontes do Google Fonts (licença OFL):
 
 ## 7. As marcas de todo o ecossistema (pasta `ecossistema/`)
 
-O ClassAtrium apresenta ao usuário as ferramentas que ele pode usar. Por isso o pacote traz as marcas das **dez ferramentas** do Ecossistema Class, todas no mesmo padrão: a janela em arco azul-marinho sobre o quadrado creme, com a função de cada uma desenhada dentro.
+O ClassAtrium apresenta ao usuário as ferramentas que ele pode usar. Por isso o pacote traz as marcas das **onze ferramentas** do Ecossistema Class, todas no mesmo padrão: a janela em arco azul-marinho sobre o quadrado creme, com a função de cada uma desenhada dentro.
 
 | Ordem | Ferramenta | Subtítulo na interface | Situação |
 |---|---|---|---|
@@ -97,10 +97,11 @@ O ClassAtrium apresenta ao usuário as ferramentas que ele pode usar. Por isso o
 | 4 | ClassAtelier | Editor de aulas | Em uso |
 | 5 | ClassAcervo | Repositório e publicação | Em uso |
 | 6 | ClassNotlibro | Cadernos de anotações | Em implantação |
-| 7 | ClassElenchos | Avaliações | Projeto definido |
-| 8 | ClassGradus | Notas | Projeto definido |
-| 9 | ClassSaga | Relatórios | Em implantação |
-| 10 | ClassPuente | Integrações | Em implantação |
+| 7 | ClassTilpass | Adaptação | Em planejamento |
+| 8 | ClassElenchos | Avaliações | Projeto definido |
+| 9 | ClassGradus | Notas | Projeto definido |
+| 10 | ClassSaga | Relatórios | Em implantação |
+| 11 | ClassPuente | Integrações | Em implantação |
 
 **Arquivos de cada ferramenta** (`ecossistema/<id>/`, por exemplo `ecossistema/classauthor/`):
 
@@ -110,16 +111,17 @@ O ClassAtrium apresenta ao usuário as ferramentas que ele pode usar. Por isso o
 | `<id>-icone-512.png`, `-192.png`, `-96.png`, `-48.png` | O mesmo ícone em PNG, com fundo transparente fora dos cantos |
 | `<id>-simbolo.svg` | Só a janela, sem o quadrado, para pôr sobre outro fundo claro |
 | `<id>-logo-horizontal.svg` / `.png` | Símbolo e nome, com o nome já em contornos |
+| `<id>-favicon.svg`, `<id>-favicon.ico`, `<id>-favicon-16.png`, `-32.png`, `-48.png` | Favicon de cada ferramenta (o `.ico` traz 16, 32 e 48 px), para links e atalhos do portal |
 
-**Catálogo `ecossistema/ecossistema.json`:** lista as dez ferramentas na ordem acima. Para cada uma traz `id`, `nome`, `subtitulo`, `funcao`, `idioma`, `significado`, `status` (`em-uso`, `em-implantacao` ou `projeto-definido`), `statusRotulo` e os caminhos de todos os arquivos. Também traz as cores da família. O portal pode montar a tela de ferramentas lendo esse arquivo.
+**Catálogo `ecossistema/ecossistema.json`:** lista as onze ferramentas na ordem acima. Para cada uma traz `id`, `nome`, `subtitulo`, `funcao`, `idioma`, `significado`, `status` (`em-uso`, `em-implantacao`, `projeto-definido` ou `em-planejamento`), `statusRotulo` e os caminhos de todos os arquivos. Também traz as cores da família. O portal pode montar a tela de ferramentas lendo esse arquivo.
 
 - **O que o portal mostra:** só as ferramentas que o ClassClavis autorizou para o usuário. O catálogo descreve todas, e quem decide o acesso é o ClassClavis.
-- **Ferramentas ainda não disponíveis:** use `statusRotulo` como selo discreto no cartão ("Em implantação", "Projeto definido"), ou esconda essas ferramentas, conforme a regra de acesso.
-- **Nomes difíceis de ler:** mostre sempre o `subtitulo` junto do nome, principalmente para ClassElenchos (Avaliações) e ClassSaga (Relatórios).
+- **Ferramentas ainda não disponíveis:** use `statusRotulo` como selo discreto no cartão ("Em implantação", "Projeto definido", "Em planejamento"), ou esconda essas ferramentas, conforme a regra de acesso.
+- **Nomes difíceis de ler:** mostre sempre o `subtitulo` junto do nome, principalmente para ClassElenchos (Avaliações), ClassTilpass (Adaptação) e ClassSaga (Relatórios).
 
 **Assinatura e prancha do ecossistema:**
 
 - `ecossistema-class-assinatura.svg` / `.png` e a versão `-negativa`: a assinatura "Ecossistema *Class*", em DM Sans ExtraBold com "Class" em Newsreader Italic coral, como no canvas de marcas. O ecossistema não tem símbolo próprio. Quem o representa é a família de janelas.
-- `ecossistema-familia.svg` / `.png` (1600 × 1000): as dez marcas lado a lado, com nome e subtítulo. Serve para página "sobre", apresentações e documentação.
+- `ecossistema-familia.svg` / `.png` (1600 × 1000): as onze marcas lado a lado, com nome e subtítulo. Serve para página "sobre", apresentações e documentação.
 
 O Uhuu! (quiz ao vivo) e o Interlúdio (atividades H5P) se integram ao ecossistema, mas são ferramentas próprias, fora da família Class. Por isso não estão neste pacote.

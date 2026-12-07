@@ -1,7 +1,7 @@
 {
   "ecossistema": "Ecossistema Digital de Aprendizagem Class",
   "desenvolvimento": "INOVALAB · IFSC Campus Florianópolis-Continente",
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-05",
   "cores": {
     "marinho": "#14213D",
     "coral": "#E76F51",
@@ -150,8 +150,31 @@
       }
     },
     {
-      "id": "classelenchos",
+      "id": "classtilpass",
       "ordem": 7,
+      "nome": "ClassTilpass",
+      "prefixo": "Class",
+      "palavra": "Tilpass",
+      "subtitulo": "Adaptação",
+      "funcao": "Adaptação de materiais, atividades e avaliações já existentes por barreira de aprendizagem, com fonte para cada mudança",
+      "idioma": "norueguês",
+      "significado": "adaptar (tilpasse)",
+      "status": "em-planejamento",
+      "statusRotulo": "Em planejamento",
+      "arquivos": {
+        "icone_svg": "ecossistema/classtilpass/classtilpass-icone.svg",
+        "icone_png_512": "ecossistema/classtilpass/classtilpass-icone-512.png",
+        "icone_png_192": "ecossistema/classtilpass/classtilpass-icone-192.png",
+        "icone_png_96": "ecossistema/classtilpass/classtilpass-icone-96.png",
+        "icone_png_48": "ecossistema/classtilpass/classtilpass-icone-48.png",
+        "simbolo_svg": "ecossistema/classtilpass/classtilpass-simbolo.svg",
+        "logo_horizontal_svg": "ecossistema/classtilpass/classtilpass-logo-horizontal.svg",
+        "logo_horizontal_png": "ecossistema/classtilpass/classtilpass-logo-horizontal.png"
+      }
+    },
+    {
+      "id": "classelenchos",
+      "ordem": 8,
       "nome": "ClassElenchos",
       "prefixo": "Class",
       "palavra": "Elenchos",
@@ -174,7 +197,7 @@
     },
     {
       "id": "classgradus",
-      "ordem": 8,
+      "ordem": 9,
       "nome": "ClassGradus",
       "prefixo": "Class",
       "palavra": "Gradus",
@@ -197,7 +220,7 @@
     },
     {
       "id": "classsaga",
-      "ordem": 9,
+      "ordem": 10,
       "nome": "ClassSaga",
       "prefixo": "Class",
       "palavra": "Saga",
@@ -220,7 +243,7 @@
     },
     {
       "id": "classpuente",
-      "ordem": 10,
+      "ordem": 11,
       "nome": "ClassPuente",
       "prefixo": "Class",
       "palavra": "Puente",
