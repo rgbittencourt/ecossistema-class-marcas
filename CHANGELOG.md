@@ -2,6 +2,15 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.26.0] — 2026-12-06
+
+### ClassAuthor 2.0.0
+
+- registra o ClassAuthor `2.0.0` como nova geração da interface;
+- preserva expressamente a compatibilidade com projetos, rascunhos e backups da série `1.x`;
+- atualiza o Manual Completo, a norma de interface e a referência detalhada de design;
+- sincroniza as versões ClassAtrium `0.18.3` e ClassClavis `0.38.5`.
+
 ## [1.25.0] — 2026-12-05
 
 ### Design de produção

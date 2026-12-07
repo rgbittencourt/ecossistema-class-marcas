@@ -1,6 +1,6 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.25.0
+**Versão do manual:** 1.26.0
 **Atualização:** 5 de dezembro de 2026
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
@@ -25,7 +25,7 @@ Camadas complementares:
 
 | Ferramenta | Versão | Situação | Finalidade | Manual |
 |---|---:|---|---|---|
-| ClassAuthor | `1.25.2` | Em produção, com acesso protegido e design principal consolidado | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
+| ClassAuthor | `2.0.0` | Em produção, com acesso protegido e design principal consolidado | Planejar e gerar aulas | [Abrir](https://classauthor.vercel.app/manual/index.html#author) |
 | ClassAtelier | `1.40.2` | Em produção, com acesso protegido | Editar, compor e finalizar aulas | [Abrir](https://rgbittencourt.github.io/classatelier/manual/) |
 | ClassAcervo | `1.9.1` | Em produção, com área de gestão protegida | Organizar e publicar materiais | [Abrir](https://rgbittencourt.github.io/classacervo/manual/) |
 | ClassPuente | `0.12.1` | Em produção, com acesso protegido | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |

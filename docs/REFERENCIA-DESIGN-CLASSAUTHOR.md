@@ -1,6 +1,6 @@
 # Referência de design do ClassAuthor
 
-**Aplicação observada:** ClassAuthor `1.25.2`  
+**Aplicação observada:** ClassAuthor `2.0.0`
 **Situação:** interface principal de produção  
 **Registro:** 5 de dezembro de 2026  
 **Finalidade:** documentar o desenho criado inicialmente como proposta pelo ManusAI e adotado como referência para a evolução visual do Ecossistema Class.
@@ -8,6 +8,8 @@
 ## 1. Decisão
 
 O redesenho não é mais uma experiência paralela. Ele é a interface principal do ClassAuthor. A aplicação não deve apresentar “teste”, “nova proposta” ou expressão equivalente no título da aba, na capa, no cabeçalho, no rodapé ou nos manuais.
+
+A numeração `2.0.0` comunica uma nova geração da experiência do produto. Ela não rompe os dados anteriores: projetos, rascunhos e backups da série `1.x` permanecem compatíveis e não precisam de conversão manual.
 
 Essa decisão promove o desenho visual, mas não obriga ClassAtelier, ClassAcervo ou outra ferramenta a copiar a estrutura do ClassAuthor. O que será compartilhado é o sistema visual: cores, famílias tipográficas, hierarquia, densidade, campos, botões, cartões, estados, cabeçalho, rodapé e comportamento responsivo. A arquitetura de cada tela continuará adequada à função da ferramenta.
 
