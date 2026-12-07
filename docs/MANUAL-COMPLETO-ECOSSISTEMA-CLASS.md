@@ -1,7 +1,7 @@
 # Manual Completo do Ecossistema Class
 
-**Versão do manual:** 1.31.0
-**Atualização:** 5 de dezembro de 2026
+**Versão do manual:** 1.32.0
+**Atualização:** 6 de dezembro de 2026
 **Responsável:** Prof. Rogério Bittencourt · INOVALAB — IFSC
 
 Este é o ponto central de orientação do Ecossistema Digital de Aprendizagem Class. Ele organiza o percurso completo e encaminha aos manuais específicos, que permanecem próximos ao código de cada aplicação para evoluírem junto com ela.
@@ -31,10 +31,10 @@ Camadas complementares:
 | ClassPuente | `0.12.1` | Em produção, com acesso protegido | Integrar publicações ao Moodle e LTI | [Abrir](https://rgbittencourt.github.io/classpuente/public/) |
 | ClassNotlibro | `0.12.2` | Em produção | Caderno privado incorporado à aula e retenção por atividade validada pelo LTI | [Abrir](https://github.com/rgbittencourt/classnotlibro#readme) |
 | ClassSaga | demonstração `0.6.3`; contrato docente `0.8.1` | Início da implementação | Relatórios e trajetórias | [Abrir](https://github.com/rgbittencourt/classsaga/blob/main/docs/MANUAL-USO.md) |
-| ClassClavis | `0.38.3` | Em produção na homologação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
+| ClassClavis | `0.39.0` | Em produção na homologação | Autorizar quem pode usar cada ferramenta e até quando | [Abrir aplicação](https://classclavis-homologacao.rogerio-bittencourt-1a9.workers.dev/) · [Fluxo operacional](https://github.com/rgbittencourt/classclavis/blob/main/docs/FLUXO-OPERACIONAL.md) |
 | ClassGradus | `0.1.0-alpha.1` | Início da implementação | Avaliações e notas | Em preparação |
 | ClassElenchos | `0.1.0-alpha.1` | Em produção | Exercícios e quizzes | Em produção |
-| ClassAtrium | `0.18.1` | Em produção | Portal do ecossistema e corredor de lançamento licenciado | [Abrir](https://rgbittencourt.github.io/classatrium/) |
+| ClassAtrium | `0.19.0` | Em produção | Portal do ecossistema e corredor de lançamento licenciado | [Abrir](https://rgbittencourt.github.io/classatrium/) |
 
 ## 3. Percurso de produção
 
@@ -49,7 +49,21 @@ Camadas complementares:
 
 ## 4. Versionamento
 
-Todas as ferramentas usam Versionamento Semântico `MAJOR.MINOR.PATCH`. Pré-lançamentos usam sufixos como `-alpha.1` ou `-beta.1`. Cada publicação deve sincronizar código, rodapé, changelog, catálogo do ClassAtrium e etiqueta Git.
+Todas as ferramentas usam Versionamento Semântico `MAJOR.MINOR.PATCH`. Pré-lançamentos usam sufixos como `-alpha.1` ou `-beta.1`. Cada publicação deve sincronizar código, rodapé, changelog e etiqueta Git.
+
+### 4.1 Versões automáticas nos cards do ClassAtrium
+
+Desde o ClassAtrium `0.19.0` e o ClassClavis `0.39.0`, não é mais necessário editar manualmente o card depois de publicar uma nova versão de uma ferramenta:
+
+1. ao abrir o portal, o ClassAtrium solicita ao ClassClavis somente as ferramentas licenciadas;
+2. o ClassClavis consulta, em paralelo, a página ou o endpoint oficial publicado por cada aplicação;
+3. a versão encontrada é devolvida junto com o catálogo autorizado e aparece no card correspondente;
+4. enquanto o portal permanecer aberto, o Atrium consulta novamente a cada **cinco minutos**;
+5. o ClassClavis mantém cache pelo mesmo período, evitando consultas excessivas;
+6. se uma aplicação ou o GitHub estiver temporariamente indisponível, o card conserva a última versão conhecida no catálogo, sem desaparecer e sem impedir o acesso;
+7. ClassGradus e ClassElenchos já possuem fontes previstas e passarão a atualizar automaticamente quando suas publicações estiverem disponíveis.
+
+O intervalo de cinco minutos é somente o prazo de atualização visual da versão. Ele não é validade de licença, credencial, concessão ou sessão e não altera nenhum dos prazos de segurança descritos neste manual. A versão automática também não concede acesso: o card continua aparecendo apenas quando o ClassClavis confirma que aquela ferramenta pertence à licença da pessoa.
 
 ## 5. Interface e identidade
 

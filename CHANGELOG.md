@@ -2,6 +2,16 @@
 
 Este repositório adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.32.0] — 2026-12-06
+
+### Versões automáticas no ClassAtrium
+
+- documenta a consulta automática da versão publicada por cada aplicação;
+- explica a atualização dos cards na entrada e a cada cinco minutos;
+- diferencia o cache visual de cinco minutos dos prazos de licença, credencial, concessão e sessão;
+- registra o fallback para a última versão conhecida quando uma fonte estiver indisponível;
+- sincroniza ClassAtrium `0.19.0` e ClassClavis `0.39.0`.
+
 ## [1.31.0] — 2026-12-06
 
 ### ClassAuthor 2.0.0
